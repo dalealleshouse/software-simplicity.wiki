@@ -28,3 +28,7 @@
 - Understanding Software: Max Kanat-Alexander on simplicity, coding, and how to
     suck less as a programmer, Max Kanat-Alexander
     (https://www.amazon.com/gp/product/B075V9S57B/ref=kinw_myk_ro_title)
+- Technical Debt in Large Systems: Understanding the cost of software
+    complexity, Dan Sturtevant
+    (http://sdm.mit.edu/news/news_articles/webinar_050613/sturtevant_050613.pdf)
+    
