@@ -9,14 +9,15 @@ Complexity has many undesirable side effects:
         deficiencies." - Tony Hoare
 - Complex software is _confusing_
     * Increased probability of misuse
-- Complex software is _brittle_
     * Increased cycle time
-    * The global effects of localized changes isn't clear
+- Complex software is _brittle_
+    * The global effects of localized changes aren't clear
 - **Most Importantly** - Complex software is **RIGID**
     * Robert Martin often states, "The primary responsibility of software is
         that it remain **soft** (as in malleable)
     * The primary advantage to agile development is being able to pivot quickly,
         the only way to achieve this is via simplicity
+- So on, and so on, ad nauseam
 
 More disturbingly, complexity has pernicious consequences that aren't
 immediately apparent
@@ -27,3 +28,12 @@ immediately apparent
     * 310% increase in defect density
     * 10X increase in employee turnover
 
+The most detestable wickedness, the most horrid cruelties, and the greatest
+miseries, that have afflicted the human race have had their origin in this thing
+called [software complexity] - Thomas Paine
+    * Not an exact quote but I'm pretty sure that's what he meant...
+
+> ### Key Concept:
+>
+> Software complexity is a serious dilemma that increases cost, defects, and
+> employee turnover.
