@@ -31,7 +31,6 @@ immediately apparent
 The most detestable wickedness, the most horrid cruelties, and the greatest
 miseries, that have afflicted the human race have had their origin in this thing
 called [software complexity] - Thomas Paine
-
 - Not an exact quote but I'm pretty sure that's what he meant...
 
 > ### Key Concept:
