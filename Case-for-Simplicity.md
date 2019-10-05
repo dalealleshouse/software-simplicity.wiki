@@ -16,17 +16,26 @@ Pretty much every software engineering luminary espouses simplicity:
 
 Why is Complexity bad?
 
-- Decreased reliability
+- Complex software is not reliable
     * "Bugs most commonly come from somebody's failure to reduce complexity" -
         Max Kanat-Alexander
-   * When something is complex, it's far to easy to misuse it
-- Complex software is _Rigid_ and _Brittle_
-    * Increased development time/cost
+    * I conclude that there are two ways of constructing a software design: One
+        way is to make it so simple that there are obviously no deficiencies and
+        the other way is to make it so complicated that there are no obvious
+        deficiencies.— Tony Hoare
+- Complex software is difficult to understand
+    * Increased probability of misuse
+- Complex software is _brittle_
     * Increased cycle time
+    * The global effects of localized changes isn't clear
+- **Most Importantly** - Complex software is **RIGID**
+    * Robert Martin often states, "The primary responsibility of software is
+        that it remain **soft** (as in malleable)
+    * The primary advantage to agile development is being able to pivot quickly
 
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers. This is single most important concept to master in
-order to be become a _10 X Engineer_.
+order to be become a _10X Engineer_.
 
 > ### Axiom #1 of software engineering:
 >
