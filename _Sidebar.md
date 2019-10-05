@@ -1,2 +1,3 @@
 - [[Home]]
 - [[Introduction]]
+- [[Case for Simplicity]]
