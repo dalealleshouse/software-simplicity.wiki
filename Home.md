@@ -1,7 +1,7 @@
 # Software Simplicity/Complexity Workshop
 
 if (you == Optimist)  
-    echo "Welcome to the **Software Simplicity** Workshop"
+        echo "Welcome to the **Software Simplicity** Workshop"
 
 if (you == Pessimist)  
     echo "Welcome to the **Software Complexity** Workshop"
