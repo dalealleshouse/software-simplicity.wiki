@@ -1,0 +1,30 @@
+- A Complexity Measure, T.J. McCabe
+    (https://ieeexplore.ieee.org/abstract/document/1702388)
+- No Silver Bullet - Essence and Accidents of Software Engineering, Fred Brooks
+    (https://ieeexplore.ieee.org/document/1663532)
+- Out of the Tar Pit, Ben Moseley and Peter Marks
+    (http://curtclifton.net/papers/MoseleyMarks06a.pdf)
+- The Problem With Software: Why Smart Engineers Write Bad Code, Adam Barr
+    (https://www.amazon.com/gp/product/B07HYM9WFM/ref=kinw_myk_ro_title)
+- Clean Code, Robert C. Martin
+    (https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/ref=sr_1_2)
+- Agile Software Development, Principals, Patterns, and Practices, Robert Martin
+    (https://www.amazon.com/Software-Development-Principles-Patterns-Practices/dp/0135974445/ref=sr_1_1)
+- Extreme Programming Explained: Embrace Change, 2nd Edition, Kent Beck
+    (https://www.amazon.com/Extreme-Programming-Explained-Embrace-Change/dp/0321278658)
+- A Philosophy of Software Design, John Ousterhout
+    (https://www.amazon.com/gp/product/B07N1XLQ7D/ref=kinw_myk_ro_title)
+- Taming Complexity, Jack Ganssle
+    (http://www.ganssle.com/articles/cyclomaticcomplexity.html)
+- Software Defect Prevention Using McCabe's Complexity Metric, Hewlett-Packard
+    Journal, William T. Ward
+    (http://www.hpl.hp.com/hpjournal/pdfs/IssuePDFs/1989-04.pdf)
+- The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for
+    Processing Information," Psychological Review, 63 (1956), 81-97
+- Unskilled and Unaware of It: How Difficulties in Recognizing One's Own
+    Incompetence Lead to Inflated Self-Assessments, Justin Kruger and David
+    Dunning
+    (https://psycnet.apa.org/doiLanding?doi=10.1037%2F0022-3514.77.6.1121)
+- Understanding Software: Max Kanat-Alexander on simplicity, coding, and how to
+    suck less as a programmer, Max Kanat-Alexander
+    (https://www.amazon.com/gp/product/B075V9S57B/ref=kinw_myk_ro_title)
