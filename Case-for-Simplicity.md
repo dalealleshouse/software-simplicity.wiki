@@ -1,4 +1,4 @@
-Pretty much every software engineering luminary espouses simplicity:
+## Pretty much every software engineering luminary espouses simplicity:
 
 - [Software design is] a craft… and it has a lot to do with valuing simplicity
     over complexity — Barbara Liskov
@@ -13,6 +13,14 @@ Pretty much every software engineering luminary espouses simplicity:
     either. An investment in simplicity, is often the better choice because it
     will facilitate all future attempts to understand the system — attempts of
     any kind. - Ben Moseley and Peter Marks
+
+## Why is Complexity bad?
+- Decreased reliability
+    * "Bugs most commonly come from somebody's failure to reduce complexity" -
+        Max Kanat-Alexander
+   * When something is complex, it's far to easy to misuse it
+- Complex software is _Rigid_ and _Brittle_
+    * Increased development time/cost
 
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers.
