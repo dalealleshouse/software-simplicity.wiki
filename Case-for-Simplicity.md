@@ -16,8 +16,8 @@ Pretty much every software engineering luminary espouses simplicity:
 
 Personal observations:
 
-- Every _enduring_ system that I've ever created was developed with a incessant
-    focus on simplicity
+- Every _enduring_ system that I've ever contributed to was developed with a
+    incessant focus on simplicity
 - The most successful engineers I've ever worked with were tenacious advocates
     of simplicity
 
