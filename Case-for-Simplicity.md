@@ -14,6 +14,9 @@ Pretty much every software engineering luminary espouses simplicity:
     will facilitate all future attempts to understand the system — attempts of
     any kind. - Ben Moseley and Peter Marks
 
+The relentless pursuit of simplicity is what separates average engineers from
+extraordinary engineers.
+
 > ### Axiom #1 of software engineering:
 >
 > Every software professional's primary goal should be to create the simplest
