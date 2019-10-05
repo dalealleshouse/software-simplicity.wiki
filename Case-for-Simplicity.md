@@ -21,7 +21,6 @@ Why is Complexity bad?
    * When something is complex, it's far to easy to misuse it
 - Complex software is _Rigid_ and _Brittle_
     * Increased development time/cost
-    * Errors that are difficult to impossible to test
 
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers.

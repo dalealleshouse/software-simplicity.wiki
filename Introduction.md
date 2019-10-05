@@ -19,7 +19,7 @@ So... go ahead and introduce yourselves already!
 >
 > Rate yourself on the following 5 point Likert scale:
 >
-> 1 = Is software complexity a even a real thing?  
+> 1 = Is software complexity even a real thing?  
 > ...  
 > 5 = I'm a software complexity expert and should be teaching this workshop.
 > 
