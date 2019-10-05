@@ -9,7 +9,7 @@ Illustrious career full of adventurous intrigue
 One year assignment at KREL
 
 - Twitter: @HumpbackFreak
-- Blog: [http://www.hideoushumpbackfreak.com]
+- Blog: (http://www.hideoushumpbackfreak.com)[http://www.hideoushumpbackfreak.com]
 
 # Who are you?
 
