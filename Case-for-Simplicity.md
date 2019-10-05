@@ -39,8 +39,8 @@ order to be become a _10X Engineer_.
 
 > ### Axiom #1 of software engineering:
 >
-> Every software professional's primary goal should be to create the simplest
-> software possible.
+> Every software professional's primary goal should be to create the _simplest
+> solution possible_ that -meets the current need_.
 
 > ### Discussion Questions:
 >
