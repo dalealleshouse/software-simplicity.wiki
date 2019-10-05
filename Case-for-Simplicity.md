@@ -19,10 +19,10 @@ Why is Complexity bad?
 - Complex software is not reliable
     * "Bugs most commonly come from somebody's failure to reduce complexity" -
         Max Kanat-Alexander
-    * I conclude that there are two ways of constructing a software design: One
+    * "I conclude that there are two ways of constructing a software design: One
         way is to make it so simple that there are obviously no deficiencies and
         the other way is to make it so complicated that there are no obvious
-        deficiencies.— Tony Hoare
+        deficiencies." - Tony Hoare
 - Complex software is difficult to understand
     * Increased probability of misuse
 - Complex software is _brittle_
