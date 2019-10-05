@@ -1,1 +1,3 @@
-Welcome to the software-simplicity wiki!
+# Software Simplicity
+
+[Next ->|Introduction]
