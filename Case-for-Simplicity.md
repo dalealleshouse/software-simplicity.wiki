@@ -16,14 +16,14 @@ Pretty much every software engineering luminary espouses simplicity:
 
 Why is Complexity bad?
 
-- Complex software is not reliable
+- Complex software is _unreliable_
     * "Bugs most commonly come from somebody's failure to reduce complexity" -
         Max Kanat-Alexander
     * "I conclude that there are two ways of constructing a software design: One
         way is to make it so simple that there are obviously no deficiencies and
         the other way is to make it so complicated that there are no obvious
         deficiencies." - Tony Hoare
-- Complex software is difficult to understand
+- Complex software is _confusing_
     * Increased probability of misuse
 - Complex software is _brittle_
     * Increased cycle time
@@ -31,7 +31,8 @@ Why is Complexity bad?
 - **Most Importantly** - Complex software is **RIGID**
     * Robert Martin often states, "The primary responsibility of software is
         that it remain **soft** (as in malleable)
-    * The primary advantage to agile development is being able to pivot quickly
+    * The primary advantage to agile development is being able to pivot quickly,
+        the only way to achieve this is via simplicity
 
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers. This is single most important concept to master in
