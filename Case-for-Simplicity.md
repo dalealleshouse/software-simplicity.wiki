@@ -13,3 +13,15 @@ Pretty much every software engineering luminary espouses simplicity:
     either. An investment in simplicity, is often the better choice because it
     will facilitate all future attempts to understand the system — attempts of
     any kind. - Ben Moseley and Peter Marks
+
+> ### Axiom #1 of software engineering:
+>
+> Every software professional's primary goal should be to create the simplest
+> software possible.
+
+> ### Discussion Questions:
+>
+> Do you feel as if complexity is a rampant problem? If so, why?
+>
+> Do you feel that you have in-depth knowledge about software complexity and how
+> to manage it? If so, what is the source of your knowledge.
