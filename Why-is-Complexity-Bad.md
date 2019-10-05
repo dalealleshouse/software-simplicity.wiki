@@ -1,3 +1,5 @@
+Complexity has many undesirable side effects:
+
 - Complex software is _unreliable_
     * "Bugs most commonly come from somebody's failure to reduce complexity" -
         Max Kanat-Alexander
