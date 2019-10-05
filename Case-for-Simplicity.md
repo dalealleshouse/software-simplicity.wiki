@@ -15,15 +15,18 @@ Pretty much every software engineering luminary espouses simplicity:
     any kind. - Ben Moseley and Peter Marks
 
 Why is Complexity bad?
+
 - Decreased reliability
     * "Bugs most commonly come from somebody's failure to reduce complexity" -
         Max Kanat-Alexander
    * When something is complex, it's far to easy to misuse it
 - Complex software is _Rigid_ and _Brittle_
     * Increased development time/cost
+    * Increased cycle time
 
 The relentless pursuit of simplicity is what separates average engineers from
-extraordinary engineers.
+extraordinary engineers. This is single most important concept to master in
+order to be become a _10 X Engineer_.
 
 > ### Axiom #1 of software engineering:
 >
