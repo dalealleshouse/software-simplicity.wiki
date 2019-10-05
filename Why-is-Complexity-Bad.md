@@ -18,8 +18,8 @@ Complexity has many undesirable side effects:
     * The primary advantage to agile development is being able to pivot quickly,
         the only way to achieve this is via simplicity
 
-More disturbingly, complexity has pernicious effects that aren't immediately
-apparent
+More disturbingly, complexity has pernicious consequences that aren't
+immediately apparent
 
 - According to "Technical Debt in Large Systems: Understanding the cost of
      complexity” by Dan Sturtevant; over the life of a system, complexity costs:
