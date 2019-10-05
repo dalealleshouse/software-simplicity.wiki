@@ -44,7 +44,7 @@ order to be become a _10X Engineer_.
 
 > ### Discussion Questions:
 >
-> Do you feel as if complexity is a rampant problem? If so, why?
+> Do you feel as if complexity is a rampant problem? Why or why not?
 >
 > Do you feel that you have in-depth knowledge about software complexity and how
 > to manage it? If so, what is the source of your knowledge.
