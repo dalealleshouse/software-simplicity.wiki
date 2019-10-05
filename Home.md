@@ -1,3 +1,3 @@
 # Software Simplicity
 
-[Next ->|Introduction]
+[[Next ->|Introduction]]
