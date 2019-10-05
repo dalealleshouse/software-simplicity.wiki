@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Introduction]]
 - [[Case for Simplicity]]
+- [[Why is Complexity Bad]]
