@@ -14,6 +14,13 @@ Pretty much every software engineering luminary espouses simplicity:
     will facilitate all future attempts to understand the system — attempts of
     any kind. - Ben Moseley and Peter Marks
 
+Personal observations:
+
+- Every _enduring_ system that I've ever created was developed with a incessant
+    focus on simplicity
+- The most successful engineers I've ever worked with were tenacious advocates
+    of simplicity
+
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers. This is single most important concept to master in
 order to be become a _10X Engineer_.
