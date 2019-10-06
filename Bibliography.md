@@ -31,4 +31,5 @@
 - Technical Debt in Large Systems: Understanding the cost of software
     complexity, Dan Sturtevant
     (http://sdm.mit.edu/news/news_articles/webinar_050613/sturtevant_050613.pdf)
-    
+- A Theory of cognitive dissonance, L. Festinger
+    (https://www.sup.org/books/title/?id=3850)

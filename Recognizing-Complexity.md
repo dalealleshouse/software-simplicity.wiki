@@ -32,7 +32,12 @@ Why is complexity difficult to recognize?
     operation(someObject, data);
     ```
 - Familiarity is often conflated with simplicity
-- Justice Potter's definition of pornography: "I know it when I see it"
+- Cognitive Dissonance - mental discomfort experienced by a person who holds two
+    or more contradictory ideas which is triggered when a belief clashes with
+    evidence
+    * "I have mastered complexity" vs. evidence of complex code
+
+Justice Potter's definition of pornography: "I know it when I see it"
 
 Will you really know complexity when you see it?
 
