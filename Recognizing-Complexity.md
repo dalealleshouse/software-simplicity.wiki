@@ -24,6 +24,13 @@ of years.
 
 Why is complexity difficult to recognize?
 - On a micro-level, simplicity is somewhat subjective
+    ``` JavaScript
+    someObject.operation(data);
+    ```
+    vs.
+    ``` JavaScript
+    operation(someObject, data);
+    ```
 - Familiarity is often conflated with simplicity
 - Justice Potter's definition of pornography: "I know it when I see it"
 
