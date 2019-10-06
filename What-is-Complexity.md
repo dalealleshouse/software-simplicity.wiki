@@ -44,7 +44,7 @@ Two Types of Complexity:
 >    problem domain. This is the absolute worst type of accidental complexity
 >    because it adds *NO* value to the solution.
 > </details>
->
+
 > Is it possible to completely eliminate accidental complexity?
 > - Yes
 > - No
