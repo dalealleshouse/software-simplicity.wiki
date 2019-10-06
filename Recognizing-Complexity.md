@@ -5,12 +5,18 @@ they have created
     prevent it.
 - Avoiding complexity seems simple, so it is often approached with hubris
 - "People tend to hold overly favorable views of their abilities in many social
-    and intellectual domains." Dunning-Kruger Effect
+    and intellectual domains." - Dunning-Kruger Effect
+
+<details>
+    <summary>Supplementary</summary>
+Dunning-Kruger really isn't a new revelation. It's been well known for thousands
+of years.
 - "The fool doth think he is wise, but the wise man knows himself to be a fool."
     William Shakespeare 
 - "although I do not suppose that either of us knows anything really beautiful
     and good, I am better off than he is – for he knows nothing, and thinks that
     he knows. I neither know nor think that I know" Plato's Socrates
+</details>
 
 
 Simplicity is somewhat subjective
