@@ -11,6 +11,7 @@ if (you.outlook == Pessimist)
 if (you.shouldBe != Here)  
     &nbsp;&nbsp;&nbsp;&nbsp;echo "Feel free to sleep for the next couple hours"
 
+Why do we need a workshop on simplicity?
 ### I'm tired of all this [expletive] complexity in this [expletive] software!
 
 
