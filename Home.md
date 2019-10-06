@@ -11,7 +11,7 @@ if (you.outlook == Pessimist)
 if (you.shouldBe != Here)  
     &nbsp;&nbsp;&nbsp;&nbsp;echo "Feel free to sleep for the next couple hours"
 
-I'm tired of all this [expletive] [expletive] complexity in this [expletive]
+### I'm tired of all this [expletive] [expletive] complexity in this [expletive]
 [expletive] code!
 
 
