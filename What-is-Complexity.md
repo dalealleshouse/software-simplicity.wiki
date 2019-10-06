@@ -43,6 +43,7 @@ Two Types of Complexity:
 > 1. Accidental - the tools used to create software have little bearing on the
 >    problem domain. This is the absolute worst type of accidental complexity
 >    because it adds *NO* value to the solution.
+> </details>
 >
 > Is it possible to completely eliminate accidental complexity?
 > - Yes
