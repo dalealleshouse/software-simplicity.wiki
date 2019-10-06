@@ -3,6 +3,10 @@ High Level Definition of Complexity:
 > makes it hard to understand and modify - *A Philosophy of Software Design* by
 > John Ousterhout 
 
+At this point, the devil's advocate will often state: "my problem domain is
+complex so my software is complex" (too bad they didn't read the following two
+papers)
+
 Two papers about complexity that every software professional should read:
 - No Silver Bullet, Fred Brooks, 1986
 - Out of the Tar Pit, Ben Moseley and Peter Marks, 2006
