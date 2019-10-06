@@ -12,21 +12,26 @@ Complexity has many undesirable side effects:
     * Increased cycle time
 - Complex software is _brittle_
     * The global effects of localized changes aren't clear
-- **Most Importantly** - Complex software is **RIGID**
-    * Robert Martin often states, "The primary responsibility of software is
-        that it remain **soft** (as in malleable)
-    * The primary advantage to agile development is being able to pivot quickly,
-        the only way to achieve this is via simplicity
 - So on, and so on, ad nauseam
 
-More disturbingly, complexity has pernicious consequences that aren't
-immediately apparent
-
-- According to "Technical Debt in Large Systems: Understanding the cost of
-     complexity” by Dan Sturtevant; over the life of a system, complexity costs:
+It's difficult to quantitatively assess the cost of complexity; however,
+according to "Technical Debt in Large Systems: Understanding the cost of
+complexity” by Dan Sturtevant;, complexity costs:
     * 2X increase in cycle time (50% decrease in developer productivity)
     * 310% increase in defect density
     * 10X increase in employee turnover
+
+**Most Importantly** - Complex software is **RIGID**
+- Robert Martin often states, "The primary responsibility of software is that it
+    remain **soft** (as in malleable)
+- The primary advantage to agile development is being able to pivot quickly, the
+    only way to achieve this is via simplicity
+
+Hubris can often lead developers into thinking they can build something complex
+enough to meet all future needs. It never works, don't do it. For the love of
+all that is good in the world, don't do it!
+
+![I've done it again](./images/done_it_again.jpg)
 
 The most detestable wickedness, the most horrid cruelties, and the greatest
 miseries, that have afflicted the human race have had their origin in this thing
