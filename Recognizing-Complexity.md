@@ -55,4 +55,8 @@ A few heuristics for identifying complexity
         task, or what information a developer must have to carry out a task
     * These are by far the worst
 
-Will you really know complexity when you see it?
+> ### Key Concept:
+>
+> Complexity can be difficult to recognize due to psychological phenomenon and
+> subjectivity. However, there are some heuristics that can help you identify
+> complexity.
