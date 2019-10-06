@@ -23,4 +23,4 @@ Is it possible to completely eliminate accidental complexity?
 > No, accidental complexity is an asymptote. Unless computers are completely
 > removed from the solution, accidental complexity will exist.
 
-[Go Back](README.md#quiz-1)
+[[Go Back|What is Complexity]]
