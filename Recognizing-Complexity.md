@@ -11,6 +11,7 @@ they have created
     <summary>Supplementary</summary>
 Dunning-Kruger really isn't a new revelation. It's been well known for thousands
 of years.
+
 - "The fool doth think he is wise, but the wise man knows himself to be a fool."
     William Shakespeare 
 - "although I do not suppose that either of us knows anything really beautiful
