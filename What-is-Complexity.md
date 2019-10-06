@@ -25,6 +25,9 @@ Two Types of Complexity:
 
 > ### Key Concept:
 >
+> Accidental complexity is anything not requite to the end solution that makes
+> the system difficult to understand and modify.
+>
 > From here forward, assume *complexity* refers to *accidental complexity*
 
 > ### Quiz
