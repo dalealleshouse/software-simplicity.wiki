@@ -17,9 +17,9 @@ Complexity has many undesirable side effects:
 It's difficult to quantitatively assess the cost of complexity; however,
 according to "Technical Debt in Large Systems: Understanding the cost of
 complexity” by Dan Sturtevant;, complexity costs:
-    * 2X increase in cycle time (50% decrease in developer productivity)
-    * 310% increase in defect density
-    * 10X increase in employee turnover
+- 2X increase in cycle time (50% decrease in developer productivity)
+- 310% increase in defect density
+- 10X increase in employee turnover
 
 **Most Importantly** - Complex software is **RIGID**
 - Robert Martin often states, "The primary responsibility of software is that it
