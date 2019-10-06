@@ -35,6 +35,7 @@ Two Types of Complexity:
 > 1. Friction between software tools (e.g. Karma and IntelliJ)
 > <details>
 >     <summary>Answers</summary>
+>
 > 1. Accidental - a design pattern is a tool used to manage complexity, but also
 >    has inherit complexity of it's own
 > 1. Essential - the laws regulating a process should never be eliminated
