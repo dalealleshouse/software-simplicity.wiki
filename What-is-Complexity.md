@@ -18,10 +18,24 @@ expanded the concept.
 Two Types of Complexity:
 - *Essential Complexity* - "is inherit in, and the essence of, the problem (as
     seen by the user)" (Out of the Tar Pit)
+    * Amortization algorithm
+    * Flight plan algorithm
 - *Accidental Complexity* - "Complexity with which the development team would
     not have to deal in the ideal world (complexity arising from performance
     issues and from suboptimal language and infrastructure)" (Out of the Tar
     Pit)
+    * Tool chains
+    * Build processes
+
+The bifurcation of complexity isn't binary, it's a continuum
+- Accepting some sources of accidental complexity restrict greater complexity
+    * e.g. unit test frameworks
+- It is highly context dependant; one team's accidental complexity is another's
+    complexity reducer
+
+The key to identifying and reducing accidental complexity is pragmatism
+- Eliminate all sources of complexity that do not directly contribute to the end
+    purpose of the system
 
 > ### Key Concept:
 >
