@@ -8,6 +8,9 @@ they have created
     and intellectual domains." Dunning-Kruger Effect
 - "The fool doth think he is wise, but the wise man knows himself to be a fool."
     William Shakespeare 
+- "although I do not suppose that either of us knows anything really beautiful
+    and good, I am better off than he is – for he knows nothing, and thinks that
+    he knows. I neither know nor think that I know" Plato's Socrates
 
 
 Simplicity is somewhat subjective
