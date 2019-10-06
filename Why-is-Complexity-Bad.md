@@ -36,3 +36,8 @@ sure that's what he meant)
 >
 > Software complexity is a serious dilemma that increases cost, defects, and
 > employee turnover.
+
+> ### Discussion Question:
+>
+> Can you think of concrete examples of problems caused by software complexity
+> that you have personally experienced?
