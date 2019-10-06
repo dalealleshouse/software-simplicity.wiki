@@ -3,3 +3,4 @@
 - [[Case for Simplicity]]
 - [[Why is Complexity Bad]]
 - [[What is Complexity]]
+- [[Recognizing Complexity]]

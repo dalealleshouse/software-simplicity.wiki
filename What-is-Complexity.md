@@ -23,6 +23,16 @@ Two Types of Complexity:
     issues and from suboptimal language and infrastructure)" (Out of the Tar
     Pit)
 
+More formally, *System Complexity* is defined as:
+The overall system complexity (![C](https://latex.codecogs.com/gif.latex?C))
+is determined by the complexity of each part
+(![c_{p}](https://latex.codecogs.com/gif.latex?c_{p})) weighted by the
+fraction of time developers spend working on that part
+(![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}))
+
+![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
+
+
 > ### Key Concept:
 >
 > From here forward, assume *complexity* refers to *accidental complexity*
@@ -54,3 +64,5 @@ Two Types of Complexity:
 > No, accidental complexity is an asymptote. Unless computers are completely
 > removed from the solution, accidental complexity will exist.
 > </details>
+
+[[Next ->|Recognizing Complexity]]
