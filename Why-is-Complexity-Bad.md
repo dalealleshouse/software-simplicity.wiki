@@ -27,7 +27,8 @@ complexity” by Dan Sturtevant;, complexity costs:
 - The primary advantage to agile development is being able to pivot quickly, the
     only way to achieve this is via simplicity
 
-To add to the imbroglio, developers rarely recognize complexity.
+To add to the imbroglio, developers rarely recognize complexity they have
+created
 - I've rarely spoken to a developer whom, despite the state of their code,
     believed they had a firm grasp of complexity and how to prevent it.
 
