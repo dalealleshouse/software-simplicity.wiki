@@ -13,17 +13,18 @@ they have created
 Dunning-Kruger really isn't a new revelation. It's been well known for thousands
 of years.
 
-- "The fool doth think he is wise, but the wise man knows himself to be a fool."
-    William Shakespeare 
-- "although I do not suppose that either of us knows anything really beautiful
-    and good, I am better off than he is – for he knows nothing, and thinks that
-    he knows. I neither know nor think that I know" Plato's Socrates
+- William Shakespeare said, "The fool doth think he is wise, but the wise man
+    knows himself to be a fool."
+- Plato's Socrates said "although I do not suppose that either of us knows
+    anything really beautiful and good, I am better off than he is – for he
+    knows nothing, and thinks that he knows. I neither know nor think that I
+    know"
 
 </details>
 
-
-Simplicity is somewhat subjective
-- Familiarity is often conflated with Simplicity
+Why is complexity difficult to recognize?
+- On a micro-level, simplicity is somewhat subjective
+- Familiarity is often conflated with simplicity
 - Justice Potter's definition of pornography: "I know it when I see it"
 
 Will you really know complexity when you see it?
