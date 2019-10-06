@@ -27,12 +27,6 @@ complexity” by Dan Sturtevant;, complexity costs:
 - The primary advantage to agile development is being able to pivot quickly, the
     only way to achieve this is via simplicity
 
-Hubris can often lead developers into thinking they can build something complex
-enough to meet all future needs. It never works, don't do it. For the love of
-all that is good in the world, don't do it!
-
-![I've done it again](./images/done_it_again.jpg)
-
 The most detestable wickedness, the most horrid cruelties, and the greatest
 miseries, that have afflicted the human race have had their origin in this thing
 called [software complexity] - Thomas Paine (not an exact quote but I'm pretty
