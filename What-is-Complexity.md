@@ -18,7 +18,7 @@ Two Types of Complexity:
     not have to deal in the ideal world (complexity arising from performance
     issues and from suboptimal language and infrastructure)" (Out of the Tar
     Pit)
-    
+
 > ### Key Concept:
 >
 > From here forward, assume *complexity* refers to *accidental complexity*
