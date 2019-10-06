@@ -23,6 +23,8 @@ of years.
 </details>
 
 Why is complexity difficult to recognize?
+- Most developers identify complexity the same way Justice Potter identifies
+    pornography: "I know it when I see it"
 - On a micro-level, simplicity is somewhat subjective
     ``` JavaScript
     someObject.operation(data);
@@ -37,24 +39,20 @@ Why is complexity difficult to recognize?
     evidence
     * "I have mastered complexity" vs. evidence of complex code
 
-Most developers identify complexity the same way Justice Potter identifies
-pornography: "I know it when I see it"
-
 A few heuristics for identifying complexity
 - Any code that elicits a visceral reaction is complex
     * Fear of changing
     * Angst associated with working on it
-- Change amplification - A simple change requires many code modifications
-- Cognitive load - How much a developer needs to know in order to complete a
-   task.
+- Change amplification
+    * A simple change requires many code modifications
+- Cognitive load
    * APIs with many methods, global variables, inconsistencies, dependencies
        between modules
    * Sometimes an approach that requires more lines of code is simpler because
        it reduces cognitive load
-- Unknown unknowns: it is not obvious which pieces of code must be modified to
-   complete a task, or what information a developer must have to carry out a
-   task
-   * These are by far the worst
-   * The best way to reduce complexity is to make code *obvious*
+- Opacity
+    * It is not obvious which pieces of code must be modified to complete a
+        task, or what information a developer must have to carry out a task
+    * These are by far the worst
 
 Will you really know complexity when you see it?
