@@ -30,8 +30,8 @@ complexity” by Dan Sturtevant;, complexity causes:
 To add to the imbroglio, developers rarely recognize complexity they have
 created
 - I've rarely spoken to a developer whom, despite the state of their code,
-    believed they lacked a firm understanding of complexity and how to prevent
-    it.
+    believed that they lacked a firm understanding of complexity and how to
+    prevent it.
 
 The most detestable wickedness, the most horrid cruelties, and the greatest
 miseries, that have afflicted the human race have had their origin in this thing
