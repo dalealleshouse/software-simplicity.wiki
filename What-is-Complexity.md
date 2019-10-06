@@ -23,7 +23,7 @@ Two Types of Complexity:
     issues and from suboptimal language and infrastructure)" (Out of the Tar
     Pit)
 
-More formally, *System Complexity* is defined as:
+More formally, *System Complexity* is defined as:  
 The overall system complexity (![C](https://latex.codecogs.com/gif.latex?C))
 is determined by the complexity of each part
 (![c_{p}](https://latex.codecogs.com/gif.latex?c_{p})) weighted by the
