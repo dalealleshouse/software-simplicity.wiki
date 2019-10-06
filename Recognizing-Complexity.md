@@ -9,6 +9,7 @@ they have created
 
 <details>
     <summary>Supplementary</summary>
+
 Dunning-Kruger really isn't a new revelation. It's been well known for thousands
 of years.
 
@@ -17,6 +18,7 @@ of years.
 - "although I do not suppose that either of us knows anything really beautiful
     and good, I am better off than he is – for he knows nothing, and thinks that
     he knows. I neither know nor think that I know" Plato's Socrates
+
 </details>
 
 
