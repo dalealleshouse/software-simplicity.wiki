@@ -3,3 +3,34 @@ they have created
 - I've rarely spoken to a developer whom, despite the state of their code,
     believed that they lacked a firm understanding of complexity and how to
     prevent it.
+- Avoiding complexity seems simple, so it is often approached with hubris
+- "People tend to hold overly favorable views of their abilities in many social
+    and intellectual domains." Dunning-Kruger Effect
+- "The fool doth think he is wise, but the wise man knows himself to be a fool."
+    William Shakespeare 
+
+
+Simplicity is somewhat subjective
+- Familiarity is often conflated with Simplicity
+- Justice Potter's definition of pornography: "I know it when I see it"
+
+Will you really know complexity when you see it?
+
+At the very basest level, any code that elicits a visceral reaction is complex
+- Fear of changing
+- Angst associated with working on it
+
+More formally, there are symptoms that imply complexity
+1. Change amplification - A simple change requires many code modifications
+1. Cognitive load - How much a developer needs to know in order to complete a
+   task.
+   - APIs with many methods, global variables, inconsistencies, dependencies
+       between modules
+   - Sometimes an approach that requires more lines of code is simpler because
+       it reduces cognitive load
+1. Unknown unknowns: it is not obvious which pieces of code must be modified to
+   complete a task, or what information a developer must have to carry out a
+   task
+   - These are by far the worst
+   - The best way to reduce complexity is to make code *obvious*
+
