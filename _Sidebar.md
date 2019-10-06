@@ -4,3 +4,4 @@
 - [[Why is Complexity Bad]]
 - [[What is Complexity]]
 - [[Recognizing Complexity]]
+- [[Complexity Taxonomy]]
