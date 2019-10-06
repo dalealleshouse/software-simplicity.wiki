@@ -27,7 +27,7 @@ Two Types of Complexity:
 >
 > From here forward, assume *complexity* refers to *accidental complexity*
 
-> ### Quiz 1
+> ### Quiz
 > Classify each source of complexity as either essential or accidental:
 > 1. Design patterns
 > 1. Regulatory Laws
@@ -43,7 +43,7 @@ Two Types of Complexity:
 >    complexity
 > 1. Accidental - the tools used to create software have little bearing on the
 >    problem domain. This is the absolute worst type of accidental complexity
->    because it adds *NO* value to the solution.
+>    because it adds *NO* value to the end user.
 > </details>
 >
 > Is it possible to completely eliminate accidental complexity?
@@ -54,7 +54,3 @@ Two Types of Complexity:
 > No, accidental complexity is an asymptote. Unless computers are completely
 > removed from the solution, accidental complexity will exist.
 > </details>
-
-
-
-
