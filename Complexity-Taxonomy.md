@@ -1,11 +1,12 @@
-## Naive Complexity
+Every concept discussed up to this point can be considered _naive complexity_.
+- Think Georg Cantor's Naive Set Theory
+- Immensely important, but does not account for advanced scenarios
 
-With software complexity, there are generally two levels of comprehension.
-- Naive
-    * Think Georg Cantor's Naive Set Theory
-    * Immensely important
-- Advanced
-    * 
+
+
+
+
+
 Like any competency, understanding software complexity isn't binary. There are
 levels of understanding (think Bloom Taxonomy). Your ability to combat
 complexity is limited by your competency.
@@ -34,8 +35,14 @@ Cyclomatic Complexity
 - Many attempts to improve:
     * LCOM4
     * NPath
-    * Coupling Ratio - ratio between efferent & total coupling
     * etc...
+
+Coupling is another popular automated complexity measure
+- Afferent Coupling (Ca) = number of incoming references
+- Efferent Coupling (Ce) = number of outgoing references
+- Instability (I) =  The ratio of efferent coupling (Ce) to total coupling (Ce +
+    Ca)
+    ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I&space;=&space;Ce&space;/&space;(Ce&space;&plus;&space;Ca))
 
 Measuring software complexity is an ongoing academic pursuit (some would even
 call it a holy grail). The subject is WAY to deep to give it justice here.
