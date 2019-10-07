@@ -11,7 +11,7 @@ Like any competency, understanding software complexity isn't binary. There are
 levels of understanding (think Bloom Taxonomy). Your ability to combat
 complexity is limited by your competency.
 
-![Complexity Comprehension Levels](complexity-comprehension.png)
+![Complexity Comprehension Levels](./images/complexity-comprehension.png)
 
 1. Automated Complexity
 1. Localized Complexity
