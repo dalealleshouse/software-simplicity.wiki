@@ -40,9 +40,7 @@ Cyclomatic Complexity
 Coupling is another popular automated complexity measure
 - Afferent Coupling (Ca) = number of incoming references
 - Efferent Coupling (Ce) = number of outgoing references
-- Instability (I) =  The ratio of efferent coupling (Ce) to total coupling (Ce +
-    Ca)
-    ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I&space;=&space;Ce&space;/&space;(Ce&space;&plus;&space;Ca))
+- Instability (I) = ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I=\frac{Ce}{Ce&plus;Ca})
 
 Measuring software complexity is an ongoing academic pursuit (some would even
 call it a holy grail). The subject is WAY to deep to give it justice here.
