@@ -40,3 +40,5 @@ peril. They encourage things like (non-exhaustive):
 Automated measure are not perfect. There are some shortcomings because they:
 - Overly focused on Algorithmic Complexity
 - Can not access how easy software is for a human to understand.
+
+[[Next ->|Localized Complexity]]

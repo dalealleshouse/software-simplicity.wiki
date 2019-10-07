@@ -37,3 +37,5 @@ More formally, *System Complexity* is defined as:
 
 Localized complexity is no doubt unfavorable. However, system complexity is
 cataclysmic.
+
+[[Next ->|Automated Complexity]]

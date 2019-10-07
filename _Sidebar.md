@@ -6,3 +6,5 @@
 - [[Recognizing Complexity]]
 - [[Complexity Taxonomy]]
 - [[Automated Complexity]]
+- [[Localized Complexity]]
+- [[System Complexity]]
