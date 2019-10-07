@@ -14,4 +14,6 @@ The Alleshouse Software Complexity Taxonomy
 
 ![Complexity Comprehension Levels](./images/complexity-comprehension.png)
 
+![The Dreyfus Model](The-Dreyfus-Model.png)
+
 [[Next ->|Automated Complexity]]
