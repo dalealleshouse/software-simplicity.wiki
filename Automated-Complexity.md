@@ -1,0 +1,42 @@
+There are amazing algorithms that are capable of identifying complexity via
+static code analysis. This is the easiest type of complexity to mitigate.
+
+Cyclomatic Complexity 
+- First introduced in 1976 by Thomas J. McCabe in seminal paper *A Complexity
+    Measure*
+- Code is modeled as a graph where a Node = computation and an Edge = transfer
+    of control
+    * ![Cyclomatic
+        Complexity](https://latex.codecogs.com/gif.latex?M=E-N&plus;2)
+        (Complexity = (number of edges) - (number of nodes) + 2)
+- The most common accepted limit is 10, but it's just a guideline
+    * For those fascinated by Psychology, look up *The Magic Number 7, Plus or
+        Minus Two* for some insight into that number
+- Many attempts to improve:
+    * LCOM4
+    * NPath
+    * etc...
+
+Coupling is another popular automated complexity measure
+- Afferent Coupling (Ca) = number of incoming references
+- Efferent Coupling (Ce) = number of outgoing references
+- Instability (I) = ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I=\frac{Ce}{Ce&plus;Ca})
+
+Measuring software complexity is an ongoing academic pursuit (some would even
+call it a holy grail). The subject is WAY to deep to give it justice here.
+
+Most controversial of all complexity reduction techniques. However, its' the
+**ONLY** technique that is backed by actual empirical data.
+- 1989 - Software Defect Prevention Using McCabe's Complexity Metric by William
+    T. Ward found "64% statistical correlation between cyclomatic complexity and
+    defect density"
+
+Automated Complexity measures are easy and IMPORTANT. Ignore them at your own
+peril. They encourage things like (non-exhaustive):
+- Simple logic
+- Small functions
+- Modular design
+
+Automated measure are not perfect. There are some shortcomings because they:
+- Overly focused on Algorithmic Complexity
+- Can not access how easy software is for a human to understand.

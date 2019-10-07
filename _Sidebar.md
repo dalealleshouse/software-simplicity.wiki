@@ -5,3 +5,4 @@
 - [[What is Complexity]]
 - [[Recognizing Complexity]]
 - [[Complexity Taxonomy]]
+- [[Automated Complexity]]
