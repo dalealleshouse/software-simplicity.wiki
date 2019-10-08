@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Introduction]]
-- [[Part 1]]
+- Part 1
     * [[Case for Simplicity]]
     * [[What is Complexity]]
     * [[Why is Complexity Bad]]
@@ -10,7 +10,7 @@
     * [[Managing Complexity]]
     * [[Common Pitfalls]]
     * [[Wrap it Up]]
-- [[Part 2]]
+- Part 2
     * [[Complexity Competency]]
     * [[Complexity Taxonomy]]
     * [[Automated Complexity]]
