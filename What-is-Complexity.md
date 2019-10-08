@@ -26,14 +26,9 @@ expanded the concept.
     * Tool chains
     * Build processes
 
-"Much of the complexity that [a programmer] must master is arbitrary complexity,
+Much of the complexity that [a programmer] must master is arbitrary complexity,
 forced without rhyme or reason by the many human institutions and systems to
-which his interfaces must conform." - Fred Brooks
-
-> ### Key Concept:
->
-> Any process, structure, or tool that require attention to the irrelevant is
-> accidental complexity.
+which his interfaces must conform. - Fred Brooks
 
 Essentially complex code is different than accidentally complex code
 - Essentially complex - has a measurable level of complexity (cyclomatic
