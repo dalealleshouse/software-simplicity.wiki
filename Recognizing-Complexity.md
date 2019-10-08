@@ -29,14 +29,6 @@ Why is complexity difficult to recognize?
     pornography: "I know it when I see it"
 - On a micro-level, simplicity is somewhat subjective
     ``` JavaScript
-    someObject.operation(data);
-    ```
-    vs.
-    ``` JavaScript
-    operation(someObject, data);
-    ```
-
-    ``` JavaScript
     var answer = 1 + 1;
     ```
     vs.
