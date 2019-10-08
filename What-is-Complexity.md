@@ -30,6 +30,11 @@ expanded the concept.
 forced without rhyme or reason by the many human institutions and systems to
 which his interfaces must conform." - Fred Brooks
 
+> ### Key Concept:
+>
+> Any process, structure, or tool that require attention to the irrelevant is
+> accidental complexity.
+
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity restrict greater complexity
     * e.g. unit test frameworks
