@@ -13,6 +13,8 @@ they have created
 Dunning-Kruger really isn't a new revelation. It's been well known for thousands
 of years.
 
+- Charles Darwin said, "Ignorance more frequently begets confidence than does
+    knowledge"
 - William Shakespeare said, "The fool doth think he is wise, but the wise man
     knows himself to be a fool."
 - Plato's Socrates said "although I do not suppose that either of us knows
@@ -33,7 +35,16 @@ Why is complexity difficult to recognize?
     ``` JavaScript
     operation(someObject, data);
     ```
+
+    ``` JavaScript
+    var answer = 1 + 1;
+    ```
+    vs.
+    ``` JavaScript
+    var answer = add(1, 1);
+    ```
 - Familiarity is often conflated with simplicity
+    * See _Simple Made Easy_ by Rick Hickey for full treatment
 - Cognitive Dissonance - mental discomfort experienced by a person who holds two
     or more contradictory ideas which is triggered when a belief clashes with
     evidence

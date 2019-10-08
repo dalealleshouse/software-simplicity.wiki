@@ -33,3 +33,5 @@
     (http://sdm.mit.edu/news/news_articles/webinar_050613/sturtevant_050613.pdf)
 - A Theory of cognitive dissonance, L. Festinger
     (https://www.sup.org/books/title/?id=3850)
+- Simple Made Easy, Rich Hickey
+    (https://www.infoq.com/presentations/Simple-Made-Easy/)
