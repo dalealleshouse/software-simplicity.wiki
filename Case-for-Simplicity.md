@@ -13,9 +13,9 @@ Pretty much every software engineering luminary espouses simplicity:
     either. An investment in simplicity, is often the better choice because it
     will facilitate all future attempts to understand the system — attempts of
     any kind. - Ben Moseley and Peter Marks
-- "Debugging is twice as hard as writing the code in the first place. Therefore,
+- Debugging is twice as hard as writing the code in the first place. Therefore,
     if you write the code as cleverly as possible, you are, by definition, not
-    smart enough to debug it." - Brian Kernighan
+    smart enough to debug it. - Brian Kernighan
 
 Personal observations:
 
@@ -27,6 +27,9 @@ Personal observations:
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers. This is single most important concept to master in
 order to be become a _10X Engineer_.
+
+Concisely stated, competency in software simplicity will make you a more
+valuable engineer.
 
 > ### Axiom #1 of software engineering:
 >
@@ -40,4 +43,4 @@ order to be become a _10X Engineer_.
 > Do you feel that you have in-depth knowledge about software complexity and how
 > to manage it? If so, what is the source of your knowledge.
 
-[[Next ->|Why is Complexity Bad]]
+[[Next ->|What is Complexity]]
