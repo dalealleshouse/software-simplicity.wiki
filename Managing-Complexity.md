@@ -1,14 +1,8 @@
-Complexity is never caused by a single catastrophic oversight. It accumulates
-slowly like filth in a floor crack. The path to simplicity is one of determined
-vigilance.
-
 
 - The fewer the parts, the simpler the program
 - Separating from general to specific is simplifying
 - Simplicity is tantamount to brevity
 
-Geek Sublime - The difference between poetry and art is that art has intrinsic
-value.
 
 The trick is first to strive for that elegance, and then, if we can't achieve it
 with an appropriate expenditure of resources, to make sure that, if we are

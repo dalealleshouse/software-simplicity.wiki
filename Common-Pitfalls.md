@@ -1,6 +1,3 @@
-
-## Where Do People Go Wrong?
-
 Reducing key strokes is NOT removing complexity!
 - Obfuscation is a much bigger problem than verbose code
 
