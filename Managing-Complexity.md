@@ -94,3 +94,5 @@ Two Approaches
 1. Make code simpler and more obvious
 1. Encapsulate it so that programmers can work on a system without being exposed
    to all the complexity at once
+
+[[Next ->|Common Pitfalls]]  
