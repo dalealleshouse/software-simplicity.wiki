@@ -24,9 +24,9 @@ How do I get to the expert level:
     basically the same thing is a different way
 
 For a full treatment of the Dreyfus Model:
-- A Five-Stage Model of the Mental Activities Involved in Directed Skill
-    Acquisition by Stuart Dreyfus and Hubert Dreyfus
-- Chapter 2 of Pragmatic Thinking and Learning by Andy Hunt
+- _A Five-Stage Model of the Mental Activities Involved in Directed Skill
+    Acquisition_ by Stuart Dreyfus and Hubert Dreyfus
+- Chapter 2 of _Pragmatic Thinking and Learning_ by Andy Hunt
 
 If you want a better understanding of skill acquisition:
 - The Cambridge Handbook of Expertise and Expert Performance by K. Anders

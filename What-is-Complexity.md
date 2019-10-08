@@ -8,8 +8,8 @@ complex so my software is complex" (too bad they didn't read the following two
 papers)
 
 Two papers about complexity that every software professional should read:
-- No Silver Bullet, Fred Brooks, 1986
-- Out of the Tar Pit, Ben Moseley and Peter Marks, 2006
+- _No Silver Bullet_, Fred Brooks, 1986
+- _Out of the Tar Pit_, Ben Moseley and Peter Marks, 2006
 
 Fred Brooks introduced the concept of complexity bifurcation. He postulated that
 there are two types: essential and accidental. Ben Moseley and Peter Marks
