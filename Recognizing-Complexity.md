@@ -1,9 +1,28 @@
 In spite of all the unfavorable outcomes, developers rarely recognize complexity
-they have created
-- I've rarely spoken to a developer whom, despite the state of their code,
-    believed that they lacked a firm understanding of complexity and how to
-    prevent it.
+they have created. I've rarely spoken to a developer whom, despite the state of
+their code, believed that they lacked profundity with complexity and how to
+prevent it.
+
+Why is complexity difficult to recognize?
 - Avoiding complexity seems simple, so it is often approached with hubris
+- Identifying complexity requires a certain amount of experience and there is no
+    shortcut to experience. (more on this in the next section)
+- Most developers identify complexity the same way Justice Potter identifies
+    pornography: "I know it when I see it". This leads to subjectivity and
+    arguments based on ascetics. For example:
+    ``` JavaScript
+    var answer = 1 + 1;
+    ```
+    vs.
+    ``` JavaScript
+    var answer = add(1, 1);
+    ```
+- Familiarity is often conflated with simplicity
+    * See _Simple Made Easy_ by Rick Hickey for full treatment
+- Cognitive Dissonance - mental discomfort experienced by a person who holds two
+    or more contradictory ideas which is triggered when a belief clashes with
+    evidence
+    * "I have mastered complexity" vs. evidence of complex code
 - "People tend to hold overly favorable views of their abilities in many social
     and intellectual domains." - Dunning-Kruger Effect
     * _Second Order Incompetence_ - condition of being unskilled and unaware of
@@ -25,26 +44,6 @@ of years.
     know"
 
 </details>
-
-Why is complexity difficult to recognize?
-- Identifying complexity requires a certain amount of experience and there is no
-    shortcut to experience. (more on this in the next section)
-- Most developers identify complexity the same way Justice Potter identifies
-    pornography: "I know it when I see it". This leads to subjectivity and
-    arguments based on ascetics. For example:
-    ``` JavaScript
-    var answer = 1 + 1;
-    ```
-    vs.
-    ``` JavaScript
-    var answer = add(1, 1);
-    ```
-- Familiarity is often conflated with simplicity
-    * See _Simple Made Easy_ by Rick Hickey for full treatment
-- Cognitive Dissonance - mental discomfort experienced by a person who holds two
-    or more contradictory ideas which is triggered when a belief clashes with
-    evidence
-    * "I have mastered complexity" vs. evidence of complex code
 
 A few heuristics for identifying complexity
 - Any code that elicits a visceral reaction is complex
