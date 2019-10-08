@@ -6,6 +6,8 @@ they have created
 - Avoiding complexity seems simple, so it is often approached with hubris
 - "People tend to hold overly favorable views of their abilities in many social
     and intellectual domains." - Dunning-Kruger Effect
+    * _Second Order Incompetence_ - condition of being unskilled and unaware of
+        it
 
 <details>
     <summary>Supplementary</summary>
