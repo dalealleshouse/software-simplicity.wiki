@@ -35,6 +35,15 @@ which his interfaces must conform." - Fred Brooks
 > Any process, structure, or tool that require attention to the irrelevant is
 > accidental complexity.
 
+Essentially complex code is different than accidentally complex code
+- Essentially complex - has a measurable level of complexity (cyclomatic
+    complexity, etc...)
+- Accidentally complex - Is the code hard to understand
+- Essentially complex code becomes uncomplicated via research
+- Accidentally complex code will always be complex until it's re-written
+- Making essentially complicated code less complex will not necessarily make it
+    less complicated
+
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity helps restrict event greater
     complexity
@@ -49,15 +58,6 @@ In many cases, it's considered common sense to avoid it.
 - Mathematicians often employ naive set theory instead of Zermelo Fraenkel set
     theory in spite of Russel's paradox
 - Nobody uses a semi truck to pick up groceries
-
-From another perspective, complex code is different than complicated code
-- Complex - has a measurable level of complexity (cyclomatic complexity, etc...)
-- Complicated - Psychological Complexity - Is the code hard to understand
-    * Completely subjective
-- Complicated code becomes uncomplicated via research
-- Complex code will always be complex until it's re-written
-- Making complicated code less complex will not necessarily make it less
-    complicated.
 
 > ### Key Concept:
 >
