@@ -19,6 +19,7 @@ How do I get to the expert level:
     * It's possible to have 50 years of benign experience and still be a
         beginner
     * Requires constantly "pushing the envelope" and evaluating feedback
+    * Mentors are highly recommended
 - Malcolm Gladwell's 10,000 hour rule is another popular source who says
     basically the same thing is a different way
 
