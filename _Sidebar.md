@@ -3,6 +3,7 @@
 - [[Case for Simplicity]]
 - [[Why is Complexity Bad]]
 - [[What is Complexity]]
+- [[Complexity Competency]]
 - [[Recognizing Complexity]]
 - [[Complexity Taxonomy]]
 - [[Automated Complexity]]
