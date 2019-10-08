@@ -47,7 +47,7 @@ The bifurcation of complexity isn't binary, it's a continuum
     complexity reducer
 
 It's interesting that accidental complexity is unique to software development.
-In many cases, it's considered common sense to avoid it.
+In other domains, it's considered common sense to avoid it.
 - Newtonian physics is often invoked because it's sufficient even though special
     relativity is more accurate
 - Mathematicians often employ naive set theory instead of Zermelo Fraenkel set
