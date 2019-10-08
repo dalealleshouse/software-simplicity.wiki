@@ -19,6 +19,8 @@ Why is complexity difficult to recognize?
     ```
 - Familiarity is often conflated with simplicity
     * See _Simple Made Easy_ by Rick Hickey for full treatment
+    * See the "sunk-cost" fallacy. People do not want to lose the learning time
+        investment
 - Cognitive Dissonance - mental discomfort experienced by a person who holds two
     or more contradictory ideas which is triggered when a belief clashes with
     evidence
