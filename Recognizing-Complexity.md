@@ -61,7 +61,7 @@ A few heuristics for identifying complexity
 > ### Key Concept:
 >
 > Complexity can be difficult to recognize due to psychological phenomenon and
-> subjectivity. However, there are some heuristics that can help you identify
+> subjectivity. However, there are some simple heuristics can help identify
 > complexity.
 
-[[Next ->|Complexity Taxonomy]]
+[[Next ->|Complexity Competency]]
