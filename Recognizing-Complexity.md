@@ -25,6 +25,8 @@ of years.
 </details>
 
 Why is complexity difficult to recognize?
+- Identifying complexity requires a certain amount of experience and there is no
+    shortcut to experience.
 - Most developers identify complexity the same way Justice Potter identifies
     pornography: "I know it when I see it". This leads to subjectivity and
     arguments based on ascetics. For example:
