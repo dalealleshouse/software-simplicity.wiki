@@ -26,8 +26,8 @@ of years.
 
 Why is complexity difficult to recognize?
 - Most developers identify complexity the same way Justice Potter identifies
-    pornography: "I know it when I see it"
-- On a micro-level, simplicity is somewhat subjective
+    pornography: "I know it when I see it". This leads to subjectivity and
+    arguments based on ascetics. For example:
     ``` JavaScript
     var answer = 1 + 1;
     ```
