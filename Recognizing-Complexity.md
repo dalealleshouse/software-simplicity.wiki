@@ -25,6 +25,9 @@ Why is complexity difficult to recognize?
         Unfortunately, we will generally not even be able to do that, for
         several reasons. First of all, when is there ever another program with
         which to compare?" - Gerald Weinberg 
+- For any given code you want to write, there are likely multiple way to write
+    it, and not a lot of wisdom about which one to choose.
+    * Paradox of choice by Barry Schwartz - more choices do not make us happier
 - Identifying complexity requires a certain amount of experience and there is no
     shortcut to experience. (more on this later)
 - Familiarity is often conflated with simplicity

@@ -27,6 +27,10 @@ Two Types of Complexity:
     * Tool chains
     * Build processes
 
+"Much of the complexity that [a programmer] must master is arbitrary complexity,
+forced without rhyme or reason by the many human institutions and systems to
+which his interfaces must conform." - Fred Brooks
+
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity restrict greater complexity
     * e.g. unit test frameworks

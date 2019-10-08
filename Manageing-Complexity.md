@@ -1,4 +1,3 @@
-
 ## How to Master Complexity
 
 - Read other people's code - contribute to an open source project
@@ -23,3 +22,9 @@ and the dynamic process, to make the correspondence between the program (spread
 out in text space) and the process (spread out in time) as trivial as possible.
 
 Keep data together is easy to understand
+## Managing Software Complexity
+
+Two Approaches
+1. Make code simpler and more obvious
+1. Encapsulate it so that programmers can work on a system without being exposed
+   to all the complexity at once
