@@ -4,9 +4,31 @@ ability to combat complexity is limited by your competency.
 
 ![The Dreyfus Model](./images/The-Dreyfus-Model.png)
 
+The Dreyfus Model as applied to software complexity
+- At the novice-beginner level, developers require specific rules (see the
+    heuristics in the previous section)
+- At the competent-proficient level, developers can recognize complexity based
+    on context. They recognize the grey area where the heuristics are
+    insufficient.
+- At the expert level, developers recognize complexity by intuition and often
+    have a difficult time articulating how they came to a conclusion.
+
+How do I get to the expert level:
+- According _The Cambridge Handbook of Expertise and Expert Performance_, 10
+    years of **deliberate practice**
+    * It's possible to have 50 years of benign experience and still be a
+        beginner
+    * Requires constantly "pushing the envelope" and evaluating feedback
+- Malcolm Gladwell's 10,000 hour rule is another popular source who says
+    basically the same thing is a different way
+
 For a full treatment of the Dreyfus Model:
 - A Five-Stage Model of the Mental Activities Involved in Directed Skill
     Acquisition by Stuart Dreyfus and Hubert Dreyfus
 - Chapter 2 of Pragmatic Thinking and Learning by Andy Hunt
+
+If you want a better understanding of skill acquisition:
+- The Cambridge Handbook of Expertise and Expert Performance by K. Anders
+    Ericsson, et al
 
 [[Next ->|Complexity Taxonomy]]
