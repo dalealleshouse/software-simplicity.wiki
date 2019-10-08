@@ -11,10 +11,18 @@ The Dreyfus Model as applied to software complexity
     on context. They recognize the grey area where the heuristics are
     insufficient.
 - At the expert level, developers recognize complexity by intuition and often
-    have a difficult time articulating how they came to a conclusion.
+    have a difficult time articulating how they came to a conclusion. Experts
+    tend to hate formal methods and rules tend to make them less effective.
+
+Accurately accessing where you reside in the in the Dreyfus model continuum
+increases your ability to recognize complexity.
 
 It's possible to draw the same parallels using Bloom's taxonomy if you prefer
 that abstraction
+
+The Dreyfus model does not have a normal distribution.
+- Experts make up from 1-5% of the population
+- 70-80% of the population fall between beginner and competent
 
 According _The Cambridge Handbook of Expertise and Expert Performance_,
 achieving expertise requires 10 years of **deliberate practice**
@@ -30,19 +38,18 @@ For a full treatment of the Dreyfus Model:
 - Chapter 2 of _Pragmatic Thinking and Learning_ by Andy Hunt
 
 If you want a better understanding of skill acquisition:
-- The Cambridge Handbook of Expertise and Expert Performance by K. Anders
+- _The Cambridge Handbook of Expertise and Expert Performance_ by K. Anders
     Ericsson, et al
 
 > ### Key Concept:
 >
 > Your ability to recognize complexity is limited by your competency. Beginners
-> require explicit rules whereas experts typically operate by intuition.
+> require explicit rules whereas experts typically operate by intuition. Knowing
+> where you are on the continuum increases your effectiveness.
 
-> ### Discussion Question:
+> ### Exercise:
 >
-> Can you think of any examples of code in your current projects that can be
-> identified as complex using the heuristics above.
-
-[[Next ->|Complexity Competency]]
+> Take a few minutes to access your place on the Dreyfus model continuum. You do
+> not need to share your conclusion with anyone else.
 
 [[Next ->|Complexity Taxonomy]]
