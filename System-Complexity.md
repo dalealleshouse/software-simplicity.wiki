@@ -25,3 +25,5 @@ cohesion, SQL complexity, use of frameworks, and algorithmic complexity.
 
 It is often possible to lower system complexity by raising localized complexity.
 (more on this later)
+
+[[Next ->|Wrap it All Up]]

@@ -46,3 +46,5 @@ and these "solutions" are a significant source of complexity in the codebase.
     cause of the problem
 
 Common sense 
+
+[[Next ->|Wrap it Up]]

@@ -33,3 +33,4 @@ No control over software you must consume (3rd party libs, legacy, etc...)
     * The software "we" write makes up a surprisingly small portion of the
         system
 
+[[Next ->|Managing Complexity]]

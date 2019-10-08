@@ -87,4 +87,4 @@ A few heuristics for identifying complexity
 > Can you think of any examples of code in your current projects that can be
 > identified as complex using the heuristics above.
 
-[[Next ->|Complexity Competency]]
+[[Next ->|Causes of Complexity]]

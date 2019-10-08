@@ -89,4 +89,4 @@ From another perspective, complex code is different than complicated code
 > removed from the solution, accidental complexity will exist.
 > </details>
 
-[[Next ->|Recognizing Complexity]]
+[[Next ->|Why is Complexity Bad]]
