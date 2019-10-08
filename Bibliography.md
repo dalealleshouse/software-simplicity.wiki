@@ -35,3 +35,8 @@
     (https://www.sup.org/books/title/?id=3850)
 - Simple Made Easy, Rich Hickey
     (https://www.infoq.com/presentations/Simple-Made-Easy/)
+- A Five-Stage Model of the Mental Activities Involved in Directed Skill
+    Acquisition by Stuart Dreyfus and Hubert Dreyfus
+    (https://apps.dtic.mil/dtic/tr/fulltext/u2/a084551.pdf)
+- Pragmatic Thinking and Learning by Andy Hunt
+    (https://www.amazon.com/dp/B00A32NYYE/ref=cm_sw_em_r_mt_dp_U_qojNDbHG8YKHZ)
