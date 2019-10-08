@@ -13,4 +13,8 @@ if (you.shouldBe != Here)
 
 ### I've had it with this [expletive] complexity in this [expletive] software!
 
+
+The human brain starts working the moment you are born and never stops until you
+stand up to speak in public. - Sir George Jessel
+
 [[Next ->|Introduction]]
