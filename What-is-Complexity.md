@@ -15,7 +15,6 @@ Fred Brooks introduced the concept of complexity bifurcation. He postulated that
 there are two types: essential and accidental. Ben Moseley and Peter Marks
 expanded the concept. 
 
-Two Types of Complexity:
 - *Essential Complexity* - "is inherit in, and the essence of, the problem (as
     seen by the user)" (Out of the Tar Pit)
     * Amortization algorithm
