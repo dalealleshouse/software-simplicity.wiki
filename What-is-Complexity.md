@@ -33,9 +33,13 @@ The bifurcation of complexity isn't binary, it's a continuum
 - It is highly context dependant; one team's accidental complexity is another's
     complexity reducer
 
-The key to identifying and reducing accidental complexity is pragmatism
-- Eliminate all sources of complexity that do not directly contribute to the end
-    purpose of the system
+It's interesting that accidental complexity is unique to software development.
+In many cases, it's common sense to avoid it.
+- Newtonian physics is often invoked because it's sufficient even though special
+    relativity is more accurate
+- Mathematicians often employ naive set theory instead of Zermelo Fraenkel set
+    theory in spite of Russel's paradox
+- Nobody uses a semi truck to pick up groceries
 
 > ### Key Concept:
 >
