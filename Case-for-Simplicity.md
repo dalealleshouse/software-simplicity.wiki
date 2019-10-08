@@ -28,8 +28,8 @@ The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers. This is single most important concept to master in
 order to be become a _10X Engineer_.
 
-Concisely stated, competency in software simplicity will make you a more
-valuable engineer.
+Concisely stated, competency in software simplicity will make you a highly
+sought after software professional.
 
 > ### Axiom #1 of software engineering:
 >
