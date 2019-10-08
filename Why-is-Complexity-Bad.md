@@ -26,6 +26,8 @@ complexity_ by Dan Sturtevant;, complexity causes:
     remain **soft** (as in malleable)
 - The primary advantage to agile development is being able to pivot quickly, the
     only way to achieve this is via simplicity
+- Malleability is the key to creating code and architectures that evolve over
+    time
 
 The most detestable wickedness, the most horrid cruelties, and the greatest
 miseries, that have afflicted the human race have had their origin in this thing

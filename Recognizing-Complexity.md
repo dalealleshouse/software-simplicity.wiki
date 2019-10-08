@@ -29,7 +29,7 @@ Why is complexity difficult to recognize?
     it, and not a lot of wisdom about which one to choose.
     * Paradox of choice by Barry Schwartz - more choices do not make us happier
 - Identifying complexity requires a certain amount of experience and there is no
-    shortcut to experience. (more on this later)
+    shortcut to experience. (more on this in part 2)
 - Familiarity is often conflated with simplicity
     * See _Simple Made Easy_ by Rick Hickey for full treatment
     * See the "sunk-cost" fallacy. People tend to pugnaciously defend

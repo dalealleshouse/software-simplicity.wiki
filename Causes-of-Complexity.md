@@ -1,6 +1,3 @@
-
- ## What Causes Complexity
-
  1. Dependencies
     - One of the goals of software design is to reduce the number of
         dependencies and make the necessary ones as obvious as possible.
@@ -9,8 +6,6 @@
     - Inconsistency often contributes to obscurity
     - The need for extensive documentation is a sign that your design is too
         obscure
-
-# Why Complex?
 
 - There is no single development, in either technology or in management
     technique, that by itself promises even one order-of-magnitude improvement
