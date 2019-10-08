@@ -6,7 +6,6 @@
     * [[Why is Complexity Bad]]
     * [[Recognizing Complexity]]
     * [[Causes of Complexity]]
-    * [[Avoiding Complexity]]
     * [[Managing Complexity]]
     * [[Common Pitfalls]]
     * [[Wrap it Up]]
