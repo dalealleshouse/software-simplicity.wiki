@@ -36,7 +36,8 @@ which his interfaces must conform." - Fred Brooks
 > accidental complexity.
 
 The bifurcation of complexity isn't binary, it's a continuum
-- Accepting some sources of accidental complexity restrict greater complexity
+- Accepting some sources of accidental complexity helps restrict event greater
+    complexity
     * e.g. unit test frameworks
 - It is highly context dependant; one team's accidental complexity is another's
     complexity reducer
