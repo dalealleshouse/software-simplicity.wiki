@@ -2,7 +2,7 @@ Like any competency, understanding software complexity isn't binary. There are
 levels of understanding (think Bloom Taxonomy or the Dreyfus Model). Your
 ability to combat complexity is limited by your competency.
 
-![The Dreyfus Model](./images/The-Dreyfus-Model.png)
+![The Dreyfus Model](./images/The-Dreyfus-Model.jpg)
 
 The Dreyfus Model as applied to software complexity
 - At the novice-beginner level, developers require specific rules (see the
