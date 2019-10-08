@@ -17,3 +17,4 @@
     * [[Localized Complexity]]
     * [[System Complexity]]
     * [[Wrap it All Up]]
+- [[Bibliography]]
