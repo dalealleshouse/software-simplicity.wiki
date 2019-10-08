@@ -41,4 +41,17 @@ Automated measure are not perfect. There are some shortcomings because they:
 - Overly focused on Algorithmic Complexity
 - Can not access how easy software is for a human to understand.
 
+On the down side, in spite of the many advantages, automated measures can never
+truly access how easy software is for a human to understand. Algorithmic
+complexity doesn't access even simple things such as meaningful variable names.
+Additionally, 
+Therefore, it's never a good idea to impose oppressive controls based on
+automated complexity measures.
+
+> Key Concept:
+>
+> It is possible to game automated complexity measurements. Additionally, lower
+> complexity measures don't necessarily equate to lower perceived complexity.
+> However, they are an excellent "canary" metric.
+
 [[Next ->|Localized Complexity]]

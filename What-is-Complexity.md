@@ -41,6 +41,15 @@ In many cases, it's considered common sense to avoid it.
     theory in spite of Russel's paradox
 - Nobody uses a semi truck to pick up groceries
 
+From another perspective, complex code is different than complicated code
+- Complex - has a measurable level of complexity (cyclomatic complexity, etc...)
+- Complicated - Psychological Complexity - Is the code hard to understand
+    * Completely subjective
+- Complicated code becomes uncomplicated via research
+- Complex code will always be complex until it's re-written
+- Making complicated code less complex will not necessarily make it less
+    complicated.
+
 > ### Key Concept:
 >
 > Accidental complexity is anything not requite to the end solution that makes

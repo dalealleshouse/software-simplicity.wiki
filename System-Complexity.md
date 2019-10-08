@@ -20,3 +20,8 @@ More formally, *System Complexity* is defined as:
 Localized complexity is no doubt unfavorable. However, system complexity is
 cataclysmic.
 
+When measuring complexity, it is important to look holistically at coupling,
+cohesion, SQL complexity, use of frameworks, and algorithmic complexity.
+
+It is often possible to lower system complexity by raising localized complexity.
+(more on this later)

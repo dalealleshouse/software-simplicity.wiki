@@ -5,11 +5,10 @@ prevent it.
 
 Why is complexity difficult to recognize?
 - Avoiding complexity seems simple, so it is often approached with hubris
-- Identifying complexity requires a certain amount of experience and there is no
-    shortcut to experience. (more on this in the next section)
-- Most developers identify complexity the same way Justice Potter identifies
-    pornography: "I know it when I see it". This leads to subjectivity and
-    arguments based on ascetics. For example:
+- Without meaningful measurement methodology, we are forced to identify
+    complexity the same way Justice Potter identifies pornography: "I know it
+    when I see it". This leads to subjectivity and arguments based on ascetics.
+    For example:
     ``` JavaScript
     var answer = 1 + 1;
     ```
@@ -17,14 +16,25 @@ Why is complexity difficult to recognize?
     ``` JavaScript
     var answer = add(1, 1);
     ```
+    * "One of the tragedies of software engineering is that, in industry at
+        least, we've successfully avoided the metrics-based quality revolution
+        that transformed manufacturing." - Jack Ganssle
+    * "We shall be hampered by our inability to measure the goodness of programs
+        on an absolute scale. But can we perhaps measure them on a relative
+        scale—can we say that program A is better or worse than program B?
+        Unfortunately, we will generally not even be able to do that, for
+        several reasons. First of all, when is there ever another program with
+        which to compare?" - Gerald Weinberg 
+- Identifying complexity requires a certain amount of experience and there is no
+    shortcut to experience. (more on this later)
 - Familiarity is often conflated with simplicity
     * See _Simple Made Easy_ by Rick Hickey for full treatment
-    * See the "sunk-cost" fallacy. People do not want to lose the learning time
-        investment
+    * See the "sunk-cost" fallacy. People tend to pugnaciously defend
+        technologies for which they are familiar.
 - Cognitive Dissonance - mental discomfort experienced by a person who holds two
     or more contradictory ideas which is triggered when a belief clashes with
     evidence
-    * "I have mastered complexity" vs. evidence of complex code
+    * "I have mastered complexity" vs evidence of complex code
 - "People tend to hold overly favorable views of their abilities in many social
     and intellectual domains." - Dunning-Kruger Effect
     * _Second Order Incompetence_ - condition of being unskilled and unaware of

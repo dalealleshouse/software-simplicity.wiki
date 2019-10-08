@@ -4,6 +4,9 @@ slowly like filth in a floor crack. The path to simplicity is one of determined
 vigilance.
 
 
+- The fewer the parts, the simpler the program
+- Separating from general to specific is simplifying
+- Simplicity is tantamount to brevity
 
 Geek Sublime - The difference between poetry and art is that art has intrinsic
 value.
@@ -13,6 +16,8 @@ with an appropriate expenditure of resources, to make sure that, if we are
 forced to a complex solution, it's because the problem is complex, not just our
 solution. - Software Creativity 2.0
 
+The goal is to remove accidental complexity via smart architecture and choice of
+tools
 
 The key to identifying and reducing accidental complexity is pragmatism
 - Eliminate all sources of complexity that do not directly contribute to the end
