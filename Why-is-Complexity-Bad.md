@@ -23,7 +23,7 @@ complexity_ by Dan Sturtevant;, complexity causes:
 
 **Most Importantly** - Complex software is **RIGID**
 - Robert Martin often states, "The primary responsibility of software is that it
-    remain **soft** (as in malleable)
+    remain **soft**" (as in malleable)
 - The primary advantage to agile development is being able to pivot quickly, the
     only way to achieve this is via simplicity
 - Malleability is the key to creating code and architectures that evolve over
