@@ -18,7 +18,8 @@ vigilance.
     * SOLID
     * Composition over inheritance
     * Code complexity heuristics
-- No control over software you must consume (3rd party libs, legacy, etc...)
+- Wrong tool for the job
+    * No control over software you must consume (3rd party libs, legacy, etc...)
     * Information is power and the power should reside with those who have the
         information
     * The software "we" write makes up a surprisingly small portion of the
@@ -28,7 +29,6 @@ vigilance.
         intrinsic value.
 - Trying to predict the future
 - Following the latest fads
-
 - Any meaningful program will become complex over time
 
 [[Next ->|Managing Complexity]]

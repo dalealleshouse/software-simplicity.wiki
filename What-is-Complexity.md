@@ -31,20 +31,21 @@ forced without rhyme or reason by the many human institutions and systems to
 which his interfaces must conform. - Fred Brooks
 
 Essentially complex code is different than accidentally complex code
-- Essentially complex - has a measurable level of complexity (cyclomatic
-    complexity, etc...)
-- Accidentally complex - Is the code hard to understand
-- Essentially complex code becomes uncomplicated via research
-- Accidentally complex code will always be complex until it's re-written
-- Making essentially complicated code less complex will not necessarily make it
-    less complicated
+- Essentially complex code is difficult to understand because the problem domain
+    is complex
+- Accidentally complex code has a measurable level of complexity that makes it
+    difficult to understand (cyclomatic complexity, psychological complexity,
+    etc...)
+- Essentially complex code becomes understandable via research into the domain
+- Accidentally complex code will be difficult to understand until it's
+    re-written
 
 The bifurcation of complexity isn't binary, it's a continuum
-- Accepting some sources of accidental complexity helps restrict event greater
+- Accepting some sources of accidental complexity can restrict even greater
     complexity
     * e.g. unit test frameworks
 - It is highly context dependant; one team's accidental complexity is another's
-    complexity reducer
+    complexity mitigation
 
 It's interesting that accidental complexity is unique to software development.
 In other domains, it's considered common sense to avoid it.
@@ -85,7 +86,7 @@ In other domains, it's considered common sense to avoid it.
 > - No
 > <details>
 >     <summary>Answer</summary>
-> No, accidental complexity is an asymptote. Unless computers are completely
+> No, accidental complexity has an asymptote. Unless computers are completely
 > removed from the solution, accidental complexity will exist.
 > </details>
 
