@@ -19,6 +19,9 @@ Specific causes of complexity
     * Switching pairs too frequently
     * Design by committee
     * Partial refactoring
+- Under-Engineering
+    * Not using a design pattern when one is warranted
+    * Failure to create bounded contexts
 - Over-Engineering
     * Using a design pattern when one is NOT warranted
     * Solving problems you don't have (trying to predict the future)
@@ -27,9 +30,6 @@ Specific causes of complexity
         - "He who fights too long against dragons becomes a dragon himself; and
             if you gaze too long into the abyss, the abyss will gaze into you" -
             Friedrich Nietzsche
-- Under-Engineering
-    * Not using a design pattern when one is warranted
-    * Failure to create bounded contexts
 - Misapplication of Tools
     * Following the latest fads (resume-driving development)
     * Over reliance on frameworks
@@ -37,11 +37,15 @@ Specific causes of complexity
         - Information is power and the power should reside with those who have
             the information
 
+Regardless of the specific cause, humans are always the root cause of complexity
+- Dale's law of software entropy - if you have a ball of mud, it's not the fault
+    of the tools, it's the fault of the team
+
 Toxic attitudes that breed complexity
 - Hubris
     * I can write an all-encompassing system that will meet every need
-        - This NEVER works, for the love of all that is good in the world, don't so
-            this!
+        - This NEVER works, for the love of all that is good in the world, don't
+            so this!
         - ![I've done it again](./images/done_it_again.jpg)
     * _Second System Effect_ - concept popularized by Fred Brooks
 - Narcissism 
@@ -51,15 +55,14 @@ Toxic attitudes that breed complexity
 - Zealotry
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
+    * Procrustian bed
 - Fashionista
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
     * It's the _industry standard_
     * Quite possibly the most pernicious problem is software development today
-    * Procrustian bed
 - Minifelia (person who is obsessed with decreasing key strokes)
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
-- General
 
 It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
