@@ -56,11 +56,13 @@ Toxic attitudes that breed complexity
 - Minifelia (person who is obsessed with decreasing key strokes)
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
+- General
+    * Fisher's Fundamental Theorem
 
 It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
-    * Unnecessary features breed complexity
-    * Poor designs breed complexity e.g. superfluous branching
+- Unnecessary features breed complexity
+- Poor designs breed complexity e.g. superfluous branching
         
         
 -----
