@@ -51,7 +51,7 @@ Toxic attitudes that breed complexity
 - Narcissism 
     * Lack of empathy or awareness of developers using your code
     * Writing more code than you read
-    * Contributing to open source builds empathy
+        - Contributing to open source builds empathy
 - Zealotry
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
