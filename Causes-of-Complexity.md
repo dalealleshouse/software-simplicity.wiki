@@ -68,42 +68,10 @@ It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
 - Unnecessary features breed complexity
 - Poor designs breed complexity e.g. superfluous branching
-        
-        
------
 
-    * Fear of refactoring
-
-
-
-
-
-
-
-
-Plan for the future but never try to predict it - This is a load of garbage.
-Nothing more than talking about of both sides of the mouth.
-
-In order to master complexity - you have to WANT to
-
-Deep understanding mitigates complexity better than any other thing
-
-Making code too generic - if you are tempted to cut and paste code, made
-something on as generic as required for that single case
-
-
-Many code bases are full of "solutions" to "bugs" that are actually just guesses
-and these "solutions" are a significant source of complexity in the codebase.
-- Actual debugging is accomplished by gathering data until you understand the
-    cause of the problem
-
-Common sense 
-
-[[Next ->|Wrap it Up]]
-
-
-- Code as art
-    * Geek Sublime - The difference between poetry and art is that art has
-        intrinsic value.
+> ### Key Concept:
+>
+> Regardless of the specific cause of complexity, humans are always the root
+> cause. Humans 
 
 [[Next ->|Managing Complexity]]

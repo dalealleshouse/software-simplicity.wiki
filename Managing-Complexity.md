@@ -92,4 +92,41 @@ Two Approaches
 1. Encapsulate it so that programmers can work on a system without being exposed
    to all the complexity at once
 
+-----
+
+    * Fear of refactoring
+
+
+
+
+
+
+
+
+Plan for the future but never try to predict it - This is a load of garbage.
+Nothing more than talking about of both sides of the mouth.
+
+In order to master complexity - you have to WANT to
+
+Deep understanding mitigates complexity better than any other thing
+
+Making code too generic - if you are tempted to cut and paste code, made
+something on as generic as required for that single case
+
+
+Many code bases are full of "solutions" to "bugs" that are actually just guesses
+and these "solutions" are a significant source of complexity in the codebase.
+- Actual debugging is accomplished by gathering data until you understand the
+    cause of the problem
+
+Common sense 
+
+- Code as art
+    * Geek Sublime - The difference between poetry and art is that art has
+        intrinsic value.
+
+The attitude that breeds simplicity
+Pragmatism
+
+
 [[Next ->|Wrap it Up]]  
