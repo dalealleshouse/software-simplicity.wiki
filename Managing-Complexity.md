@@ -3,6 +3,9 @@
 - Separating from general to specific is simplifying
 - Simplicity is tantamount to brevity
 
+Move from specific to general
+    * Fisher's Fundamental Theorem - that the better adapted a system is to a
+        particular environment, the less adaptable it is to new environments.
 
 The trick is first to strive for that elegance, and then, if we can't achieve it
 with an appropriate expenditure of resources, to make sure that, if we are

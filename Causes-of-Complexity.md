@@ -2,7 +2,8 @@ Complexity is never caused by a single catastrophic oversight. It accumulates
 slowly like filth in a floor crack. The path to simplicity is one of determined
 vigilance.
 
-- Dependencies
+Specific causes of complexity
+- Poor Dependency Management
     * One of the goals of software design is to reduce the number of
         dependencies and make the necessary ones as obvious as possible.
     * Poor module decomposition
@@ -16,11 +17,10 @@ vigilance.
 - Lack of Architectural Congruence
     * Competing factions
     * Switching pairs too frequently
+    * Design by committee
     * Partial refactoring
 - Over-Engineering
-    * Design patterns are always a trade off, use them accordingly
     * Using a design pattern when one is NOT warranted
-    * Design by committee
     * Solving problems you don't have (trying to predict the future)
     * Oddly enough, trying to manage complexity often leads to rampant
         over-engineering
@@ -32,16 +32,17 @@ vigilance.
     * Failure to create bounded contexts
 - Misapplication of Tools
     * Following the latest fads (resume-driving development)
+    * Over reliance on frameworks
     * Tools chosen by authorities that aren't close enough to daily development
-    * Information is power and the power should reside with those who have the
-        information
+        - Information is power and the power should reside with those who have
+            the information
 
 Toxic attitudes that breed complexity
 - Hubris
     * I can write an all-encompassing system that will meet every need
-    * This NEVER works, for the love of all that is good in the world, don't so
-        this!
-    * ![I've done it again](./images/done_it_again.jpg)
+        - This NEVER works, for the love of all that is good in the world, don't so
+            this!
+        - ![I've done it again](./images/done_it_again.jpg)
     * _Second System Effect_ - concept popularized by Fred Brooks
 - Narcissism 
     * Lack of empathy or awareness of developers using your code
@@ -59,7 +60,6 @@ Toxic attitudes that breed complexity
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
 - General
-    * Fisher's Fundamental Theorem
 
 It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
