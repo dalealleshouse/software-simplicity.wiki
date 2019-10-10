@@ -36,18 +36,6 @@ vigilance.
     * Information is power and the power should reside with those who have the
         information
 
-        
-        
------
-
-    * Fear of refactoring
-    * Design by committee
-
-
-
-
-
-
 Toxic attitudes that breed complexity
 - Hubris
     * I can write an all-encompassing system that will meet every need
@@ -64,6 +52,18 @@ Toxic attitudes that breed complexity
 - Fashionista 
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
     * Quite possibly the most pernicious problem is software development today
+        
+        
+-----
+
+    * Fear of refactoring
+    * Design by committee
+
+
+
+
+
+
 
 
 Reducing key strokes is NOT removing complexity!
