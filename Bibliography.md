@@ -38,11 +38,14 @@
 - A Five-Stage Model of the Mental Activities Involved in Directed Skill
     Acquisition by Stuart Dreyfus and Hubert Dreyfus
     (https://apps.dtic.mil/dtic/tr/fulltext/u2/a084551.pdf)
-- Pragmatic Thinking and Learning by Andy Hunt
+- Pragmatic Thinking and Learning, Andy Hunt
     (https://www.amazon.com/dp/B00A32NYYE/ref=cm_sw_em_r_mt_dp_U_qojNDbHG8YKHZ)
-- The Cambridge Handbook of Expertise and Expert Performance by K. Anders
+- The Cambridge Handbook of Expertise and Expert Performance, K. Anders
     Ericsson, et al
     (https://www.amazon.com/dp/B07BNQRTF7/ref=cm_sw_em_r_mt_dp_U_ou2MDbN6P9562)
+- On the Criteria to be Used in Decomposing Systems into Modules, David Parnas
+    (https://prl.ccs.neu.edu/img/p-tr-1971.pdf)
+
 
 
 

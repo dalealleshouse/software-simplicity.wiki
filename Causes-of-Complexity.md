@@ -5,65 +5,77 @@ vigilance.
 - Dependencies
     * One of the goals of software design is to reduce the number of
         dependencies and make the necessary ones as obvious as possible.
-    * Bounded contexts problems
+    * Poor module decomposition
+        - For more info, read _On the Criteria to be Used in Decomposing Systems
+            into Modules_ by David Parnas
 - Obscurity
     * Important information is not obvious
     * Inconsistency often contributes to obscurity
     * The need for extensive documentation is a sign that your design is too
         obscure
-- Lack of architectural congruence
+- Lack of Architectural Congruence
     * Competing factions
     * Switching pairs too frequently
     * Partial refactoring
-    * Design by committee
-- Improper use of design patterns
+- Over-Engineering
     * Design patterns are always a trade off, use them accordingly
-    * Blindly following rules (DRY, SOLID, etc...)
-    * Not using a design pattern when one is warranted
     * Using a design pattern when one is NOT warranted
-    * Fear of refactoring
-- Misapplication of tools
-    * Following the latest fads
+    * Design by committee
+    * Solving problems you don't have (trying to predict the future)
+    * Oddly enough, trying to manage complexity often leads to rampant
+        over-engineering
+        - "He who fights too long against dragons becomes a dragon himself; and
+            if you gaze too long into the abyss, the abyss will gaze into you" -
+            Friedrich Nietzsche
+- Under-Engineering
+    * Not using a design pattern when one is warranted
+    * Failure to create bounded contexts
+- Misapplication of Tools
+    * Following the latest fads (resume-driving development)
     * Tools chosen by authorities that aren't close enough to daily development
     * Information is power and the power should reside with those who have the
         information
-- Code that solves perceived problems instead of actual problems
-    * Trying to predict the future
-    * Resume-driven development
+
+        
+        
+-----
+
+    * Fear of refactoring
+    * Design by committee
+
+
+
+
+
 
 Toxic attitudes that breed complexity
-- Hubris - I can write an all-encompassing system that will meet every need
+- Hubris
+    * I can write an all-encompassing system that will meet every need
+    * This NEVER works, for the love of all that is good in the world, don't so
+        this!
     * ![I've done it again](./images/done_it_again.jpg)
+- Narcissism 
+    * Lack of empathy or awareness of developers using your code
+    * Writing more code than you read
+    * Contributing to open source builds empathy
+- Zealotry
+    * Espousing a **RIGHT** way to build software
+    * Blindly following rules (DRY, SOLID, etc...)
+- Fashionista 
+    * Software giant [INSERT YOUR FAVORITE] does it, we should do it
+    * Quite possibly the most pernicious problem is software development today
 
 
 Reducing key strokes is NOT removing complexity!
 - Obfuscation is a much bigger problem than verbose code
 
-Oddly enough, trying to manage complexity often leads to rampant
-over-engineering
-- Design patterns make it easy to make a system more complex. They achieve
-    flexibility and variability by introducing levels of indirection, which can
-    complicate a design.
-- "He who fights too long against dragons becomes a dragon himself; and if
-    you gaze too long into the abyss, the abyss will gaze into you" - Friedrich
-    Nietzsche
-
 ![XKCD](xkcd-simplicity.png)
 
-Hubris can often lead developers into thinking they can build something complex
-enough to meet all future needs. It never works, don't do it. For the love of
-all that is good in the world, don't do it!
-
-
-People who write far more code than they read
-- Contributing to open source builds empathy
 
 Plan for the future but never try to predict it - This is a load of garbage.
 Nothing more than talking about of both sides of the mouth.
 
 In order to master complexity - you have to WANT to
-
-Designing software by committee is a cause of complexity
 
 Deep understanding mitigates complexity better than any other thing
 
