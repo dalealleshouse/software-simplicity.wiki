@@ -14,12 +14,13 @@ vigilance.
 - Lack of architectural congruence
     * Competing factions
     * Switching pairs too frequently
+    * Partial refactoring
 - Improper use of design patterns
     * Design patterns are always a trade off, use them accordingly
     * Blindly following rules (DRY, SOLID, etc...)
     * Not using a design pattern when one is warranted
     * Using a design pattern when one is NOT warranted
-    * This is often linked to refactoring
+    * Fear of refactoring
 - Misapplication of tools
     * Following the latest fads
     * Tools chosen by authorities that aren't close enough to daily development
