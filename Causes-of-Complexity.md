@@ -72,6 +72,6 @@ role
 > ### Key Concept:
 >
 > Regardless of the specific cause of complexity, humans are always the root
-> cause. Humans 
+> cause. The price of simplicity is the right mindset and eternal vigilance.
 
 [[Next ->|Managing Complexity]]
