@@ -28,6 +28,9 @@ Why is complexity difficult to recognize?
 - For any given code you want to write, there are likely multiple way to write
     it, and not a lot of wisdom about which one to choose.
     * Paradox of choice by Barry Schwartz - more choices do not make us happier
+    * Case in point, the book _Exercises in Programming Style_ by Cristina
+        Videira Lopes shows how to write a valid program using 33 different
+        styles
 - Identifying complexity requires a certain amount of experience and there is no
     shortcut to experience. (more on this in part 2)
 - Familiarity is often conflated with simplicity
