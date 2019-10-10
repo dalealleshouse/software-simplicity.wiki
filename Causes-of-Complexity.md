@@ -42,6 +42,7 @@ Toxic attitudes that breed complexity
     * This NEVER works, for the love of all that is good in the world, don't so
         this!
     * ![I've done it again](./images/done_it_again.jpg)
+    * _Second System Effect_ - concept popularized by Fred Brooks
 - Narcissism 
     * Lack of empathy or awareness of developers using your code
     * Writing more code than you read
@@ -52,12 +53,19 @@ Toxic attitudes that breed complexity
 - Fashionista 
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
     * Quite possibly the most pernicious problem is software development today
+- Minifelia (person who is obsessed with decreasing key strokes)
+    - Reducing key strokes is NOT removing complexity!
+    - Obfuscation is a much bigger problem than verbose code
+
+It's not just the responsibility of the programmer, PMs and Designers play a BIG
+role
+    * Unnecessary features breed complexity
+    * Poor designs breed complexity e.g. superfluous branching
         
         
 -----
 
     * Fear of refactoring
-    * Design by committee
 
 
 
@@ -66,8 +74,7 @@ Toxic attitudes that breed complexity
 
 
 
-Reducing key strokes is NOT removing complexity!
-- Obfuscation is a much bigger problem than verbose code
+Fishers Fundamental Theorem
 
 
 
@@ -81,9 +88,6 @@ Deep understanding mitigates complexity better than any other thing
 Making code too generic - if you are tempted to cut and paste code, made
 something on as generic as required for that single case
 
-It's not just the responsibility of the programmer, PMs and Designers have a BIG
-roles in simplicity
-Don't add features you don't need
 
 Many code bases are full of "solutions" to "bugs" that are actually just guesses
 and these "solutions" are a significant source of complexity in the codebase.

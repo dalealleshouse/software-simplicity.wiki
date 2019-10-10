@@ -3,6 +3,8 @@ High Level Definition of Complexity:
 > makes it hard to understand and modify - *A Philosophy of Software Design* by
 > John Ousterhout 
 
+![XKCD](./images/xkcd-simplicity.png)
+
 At this point, the devil's advocate will often state: "my problem domain is
 complex so my software is complex" (too bad they didn't read the following two
 papers)
@@ -39,8 +41,6 @@ Essentially complex code is different than accidentally complex code
 - Essentially complex code becomes understandable via research into the domain
 - Accidentally complex code will be difficult to understand until it's
     re-written
-
-![XKCD](./images/xkcd-simplicity.png)
 
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity can restrict even greater
