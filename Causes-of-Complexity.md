@@ -50,9 +50,11 @@ Toxic attitudes that breed complexity
 - Zealotry
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
-- Fashionista 
+- Fashionista
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
+    * It's the _industry standard_
     * Quite possibly the most pernicious problem is software development today
+    * Procrustian bed
 - Minifelia (person who is obsessed with decreasing key strokes)
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
@@ -73,10 +75,6 @@ role
 
 
 
-
-
-
-Fishers Fundamental Theorem
 
 
 
