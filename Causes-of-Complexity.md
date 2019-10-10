@@ -69,7 +69,6 @@ Toxic attitudes that breed complexity
 Reducing key strokes is NOT removing complexity!
 - Obfuscation is a much bigger problem than verbose code
 
-![XKCD](xkcd-simplicity.png)
 
 
 Plan for the future but never try to predict it - This is a load of garbage.
