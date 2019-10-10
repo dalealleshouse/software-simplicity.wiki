@@ -13,11 +13,15 @@ vigilance.
         obscure
 - Lack of architectural congruence
     * Competing factions
-- Blindly following rules (Never forget CONTEXT IS ALWAYS IMPORTANT)
-    * DRY
-    * SOLID
-    * Composition over inheritance
-    * Code complexity heuristics
+- Improper use of design patterns
+    * Design patterns are always a trade off, use them accordingly
+    * Blindly following rules (DRY, SOLID, etc...)
+- Misapplication of tools
+    * Following the latest fads
+- Code that solves perceived problems instead of actual problems
+
+
+
 - Wrong tool for the job
     * No control over software you must consume (3rd party libs, legacy, etc...)
     * Information is power and the power should reside with those who have the
@@ -28,7 +32,6 @@ vigilance.
     * Geek Sublime - The difference between poetry and art is that art has
         intrinsic value.
 - Trying to predict the future
-- Following the latest fads
 - Any meaningful program will become complex over time
 
 [[Next ->|Managing Complexity]]

@@ -21,7 +21,7 @@ complexity_ by Dan Sturtevant;, complexity causes:
 - 310% increase in defect density
 - 10X increase in employee turnover
 
-**Most Importantly** - Complex software is **RIGID**
+**Most Importantly** complex software is **RIGID**
 - Robert Martin often states, "The primary responsibility of software is that it
     remain **soft**" (as in malleable)
 - The primary advantage to agile development is being able to pivot quickly, the
