@@ -21,7 +21,7 @@ Specific causes of complexity
     * Partial refactoring
 - Under-Engineering
     * Not using a design pattern when one is warranted
-    * Failure to create bounded contexts
+    * Failure to decompose
 - Over-Engineering
     * Using a design pattern when one is NOT warranted
     * Solving problems you don't have (trying to predict the future)
@@ -56,13 +56,13 @@ Toxic attitudes that breed complexity
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
     * Procrustian bed
+- Minifelia (person who is obsessed with decreasing key strokes)
+    - Reducing key strokes is NOT removing complexity!
+    - Obfuscation is a much bigger problem than verbose code
 - Fashionista
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
     * It's the _industry standard_
     * Quite possibly the most pernicious problem is software development today
-- Minifelia (person who is obsessed with decreasing key strokes)
-    - Reducing key strokes is NOT removing complexity!
-    - Obfuscation is a much bigger problem than verbose code
 
 It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
