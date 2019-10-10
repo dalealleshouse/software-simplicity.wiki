@@ -13,25 +13,26 @@ vigilance.
         obscure
 - Lack of architectural congruence
     * Competing factions
+    * Switching pairs too frequently
 - Improper use of design patterns
     * Design patterns are always a trade off, use them accordingly
     * Blindly following rules (DRY, SOLID, etc...)
+    * Not using a design pattern when one is warranted
+    * Using a design pattern when one is NOT warranted
+    * This is often linked to refactoring
 - Misapplication of tools
     * Following the latest fads
-- Code that solves perceived problems instead of actual problems
-
-
-
-- Wrong tool for the job
-    * No control over software you must consume (3rd party libs, legacy, etc...)
+    * Tools chosen by authorities that aren't close enough to daily development
     * Information is power and the power should reside with those who have the
         information
-    * The software "we" write makes up a surprisingly small portion of the
-        system
+- Code that solves perceived problems instead of actual problems
+    * Trying to predict the future
+    * Resume-driven development
+
+
+
 - Code as art
     * Geek Sublime - The difference between poetry and art is that art has
         intrinsic value.
-- Trying to predict the future
-- Any meaningful program will become complex over time
 
 [[Next ->|Managing Complexity]]
