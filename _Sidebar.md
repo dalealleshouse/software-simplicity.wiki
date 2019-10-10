@@ -7,7 +7,6 @@
     * [[Recognizing Complexity]]
     * [[Causes of Complexity]]
     * [[Managing Complexity]]
-    * [[Common Pitfalls]]
     * [[Wrap it Up]]
 - Part 2
     * [[Complexity Competency]]
