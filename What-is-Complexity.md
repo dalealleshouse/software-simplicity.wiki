@@ -40,7 +40,7 @@ Essentially complex code is different than accidentally complex code
 - Accidentally complex code will be difficult to understand until it's
     re-written
 
-![XKCD](xkcd-simplicity.png)
+![XKCD](./images/xkcd-simplicity.png)
 
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity can restrict even greater
