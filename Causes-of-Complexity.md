@@ -2,6 +2,9 @@ Complexity is never caused by a single catastrophic oversight. It accumulates
 slowly like filth in a floor crack. The path to simplicity is one of determined
 vigilance.
 
+All [simple software] is alike; each [ball of mud] is [complex] is its own way -
+Anna Karenina
+
 Specific causes of complexity
 - Poor Dependency Management
     * One of the goals of software design is to reduce the number of
@@ -43,9 +46,10 @@ Regardless of the specific cause, humans are always the root cause of complexity
 
 Toxic attitudes that breed complexity
 - Hubris
-    * I can write an all-encompassing system that will meet every need
+    * I can write an all-encompassing, future proof system that will meet every
+        need
         - This NEVER works, for the love of all that is good in the world, don't
-            so this!
+            do this!
         - ![I've done it again](./images/done_it_again.jpg)
     * _Second System Effect_ - concept popularized by Fred Brooks
 - Narcissism 

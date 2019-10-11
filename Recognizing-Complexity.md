@@ -16,6 +16,7 @@ Why is complexity difficult to recognize?
     ``` JavaScript
     var answer = add(1, 1);
     ```
+    * This leads to approaches resembling gnosticism
     * "One of the tragedies of software engineering is that, in industry at
         least, we've successfully avoided the metrics-based quality revolution
         that transformed manufacturing." - Jack Ganssle
