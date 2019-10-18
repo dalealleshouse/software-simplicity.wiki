@@ -1,3 +1,6 @@
+The human brain starts working the moment you are born and never stops until you
+stand up to speak in public. - Sir George Jessel
+
 # Who is this guy?
 
 Dale Alleshouse  
