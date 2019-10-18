@@ -2,7 +2,7 @@
 - [[Introduction]]
 - Part 1: Simplicity Defined
     * [[Case for Simplicity]]
-    * [[What is Complexity|What is Complexity?]]
+    * [[What is Complexity]]?
     * [[Demonstrating Simplicity]]
 
 Part 2: Conceptualizing Simplicity
