@@ -13,8 +13,12 @@ if (you.shouldBe != Here)
 
 ### I've had it with this [expletive] complexity in this [expletive] software!
 
-### Part 1
+On the surface, the concept of software simplicity seems almost benign. However,
+complexity remains a cancerous growth that's sucking the lifeblood from our
+systems. This workshop is a deep exploration of the concept of complexity
+because acumen is the only effective form of mitigation.
 
+### Part 1
 
 ### Part 2
 
