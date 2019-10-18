@@ -36,6 +36,9 @@ sought after software professional**.
 > Every software professional's primary goal should be to create the _simplest
 > solution possible_ that _meets the current need_.
 
+Notice the deliberate use of the word _axiom_: a proposition which is regarded
+as being established, accepted, or self-evidently true.
+
 > ### Discussion Questions:
 >
 > Do you feel as if complexity is a rampant problem? Why or why not?
