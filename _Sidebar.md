@@ -1,5 +1,6 @@
 - [[Home]]
-- [[Introduction]]
+- [[Introduction]]  
+
 - Part 1: Simplicity Defined
     * [[Case for Simplicity]]
     * [[What is Complexity]]?
