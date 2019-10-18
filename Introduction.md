@@ -29,5 +29,4 @@ So... go ahead and introduce yourselves already!
 > With everyone's eyes closed (those who peek will be prosecuted to the full
 > extent of the law), hold up one to five fingers indicating your rating.
 
-[[Part 1 ->|Case for Simplicity]]  
-[[Part 2 ->|Complexity Competency]]
+[[Next ->|Case for Simplicity]]  
