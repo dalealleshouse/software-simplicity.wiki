@@ -36,8 +36,8 @@ sought after software professional**.
 > Every software professional's primary goal should be to create the _simplest
 > solution possible_ that _meets the current need_.
 
-Notice the deliberate use of the word _axiom_: a proposition which is regarded
-as being established, accepted, or self-evidently true.
+Notice the deliberate use of the word _axiom_ which is defined as "a proposition
+which is regarded as being established, accepted, or self-evidently true".
 
 > ### Discussion Questions:
 >
