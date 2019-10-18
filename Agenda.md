@@ -3,8 +3,8 @@ Part 1: Simplicity Defined
 - What is Complexity?
 - Demonstrating Complexity
 
-Part 2: Conceptualizing Complexity
-- Is Code Art?
+Part 2: Conceptualizing Simplicity
+- Code as Art
 - Elegance
 - Conservation of Energy
 
@@ -20,3 +20,5 @@ Part 4: Psychology and Heuristics
 - Recognizing Complexity 
 - Causes of Complexity
 - Managing Complexity
+
+[[Next ->|Introduction]]
