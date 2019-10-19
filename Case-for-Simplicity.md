@@ -29,8 +29,8 @@ Personal observations:
 The relentless pursuit of simplicity is what separates average engineers from
 extraordinary engineers. **Simplicity is single most important concept to master
 in order to be become a _10X Engineer_**.
-- 10X engineers don't 10X more code, their code is 10X more efficient due to a
-    focus on simplicity
+- 10X engineers don't write 10 times more code, their code is 10X more efficient
+    due to a focus on simplicity
 
 Concisely stated, competency in software simplicity will make you a **highly
 sought after software professional**.
