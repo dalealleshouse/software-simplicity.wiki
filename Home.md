@@ -25,6 +25,6 @@ because acumen is the only effective form of mitigation.
 In other words, I've had it with this mother [expletive] complexity in this
 mother [expletive] software.
 
-See [[agenda|_Sidebar]] in the side bar:
+See [[agenda|Sidebar]] in the side bar:
 
 [[Next ->|Introduction]]
