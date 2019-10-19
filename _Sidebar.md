@@ -2,6 +2,7 @@
 - [[Introduction]]
 - Part 1: Approach
     * [[Complexity Competency]]
+    * [[Conveying a Concept]]
 - Part 2: Simplicity Defined
     * [[Case for Simplicity]]
     * [[What is Complexity]]?
@@ -10,7 +11,6 @@
 ## In Progress
 Part 2: Conceptualizing Simplicity
     * [[Why is Complexity Bad]]?
-    * [[Demonstrating Simplicity]]
     * Counterarguments
 - Code as Art
 - Elegance
