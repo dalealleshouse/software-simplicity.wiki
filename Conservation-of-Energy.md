@@ -14,6 +14,7 @@ adds some utility. With one gear, not much happens. With two gears, there are a
 few possibilities for modifying rotation direction, speed, or torque. The right
 combination of gears accomplishes intended work. 
 
+#### Efficient System
 ![Efficient System](./images/efficient_system.png)
 
 One important thing to note is that adding gears has a cost. First of all, gears
@@ -22,4 +23,5 @@ engineer gears into the box. Also, transfer of energy between gears is not 100%
 efficient. According to the law of conservation of energy, that energy isn't
 lost; it's transformed to heat which radiates away as waste.
 
+#### Inefficient System
 ![Inefficient System](./images/inefficient_system.png)
