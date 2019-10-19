@@ -1,6 +1,8 @@
 - [[Home]]
 - [[Introduction]]
-- Part 1: Simplicity Defined
+- Part 1: Approach
+    * [[Complexity Competency]]
+- Part 2: Simplicity Defined
     * [[Case for Simplicity]]
     * [[What is Complexity]]?
     * [[Conservation of Energy]]
@@ -35,7 +37,6 @@ Part 4: Psychology and Heuristics
     * [[Managing Complexity]]
     * [[Wrap it Up]]
 - Part 2
-    * [[Complexity Competency]]
     * [[Complexity Taxonomy]]
     * [[Automated Complexity]]
     * [[Localized Complexity]]

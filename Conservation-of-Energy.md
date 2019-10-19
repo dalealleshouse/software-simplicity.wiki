@@ -36,3 +36,5 @@ the goal.
 >
 > The law of the conservation of energy applies to software systems. Any energy
 > expended that does not directly contribute to the end goal is wasted.
+
+[[Next ->|Conservation of Energy]]
