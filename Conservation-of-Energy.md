@@ -34,5 +34,5 @@ the goal.
 
 > ### Key Concept:
 >
-> Any effort expended on a software process that does not contribute to the
-> intended purpose is wasted energy.
+> The law of the conservation of energy applies to software systems. Any energy
+> expended that does not directly contribute to the end goal is wasted.
