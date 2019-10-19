@@ -1,6 +1,5 @@
 - [[Home]]
 - [[Introduction]]
-
 - Part 1: Simplicity Defined
     * [[Case for Simplicity]]
     * [[What is Complexity]]?
@@ -8,9 +7,9 @@
     * [[Why is Complexity Bad]]?
     * [[Demonstrating Simplicity]]
 
-    * Counterarguments
-
+## In Progress
 Part 2: Conceptualizing Simplicity
+    * Counterarguments
 - Code as Art
 - Elegance
 
