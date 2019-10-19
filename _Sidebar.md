@@ -4,12 +4,15 @@
 - Part 1: Simplicity Defined
     * [[Case for Simplicity]]
     * [[What is Complexity]]?
+    * [[Conservation of Energy]]
+    * [[Why is Complexity Bad]]?
     * [[Demonstrating Simplicity]]
+
+    * Counterarguments
 
 Part 2: Conceptualizing Simplicity
 - Code as Art
 - Elegance
-- Conservation of Energy
 
 Part 3: Complexity Taxonomy
 - Complexity Competency
@@ -20,7 +23,6 @@ Part 3: Complexity Taxonomy
 
 Part 4: Psychology and Heuristics
 
-- Why is Complexity Bad?
 - Recognizing Complexity 
 - Causes of Complexity
 - Managing Complexity
@@ -29,7 +31,6 @@ Part 4: Psychology and Heuristics
 
 
 - Part 1
-    * [[Why is Complexity Bad]]
     * [[Recognizing Complexity]]
     * [[Causes of Complexity]]
     * [[Managing Complexity]]
