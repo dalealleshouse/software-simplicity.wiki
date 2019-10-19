@@ -4,11 +4,11 @@
     * [[Case for Simplicity]]
     * [[What is Complexity]]?
     * [[Conservation of Energy]]
-    * [[Why is Complexity Bad]]?
-    * [[Demonstrating Simplicity]]
 
 ## In Progress
 Part 2: Conceptualizing Simplicity
+    * [[Why is Complexity Bad]]?
+    * [[Demonstrating Simplicity]]
     * Counterarguments
 - Code as Art
 - Elegance
