@@ -16,5 +16,10 @@ combination of gears accomplishes intended work.
 
 ![Efficient System](./images/efficient_system.png)
 
+One important thing to note is that adding gears has a cost. First of all, gears
+aren't free. Even if you don't have to pay for the gear, it cost money to
+engineer gears into the box. Also, transfer of energy between gears is not 100%
+efficient. According to the law of conservation of energy, that energy isn't
+lost; it's transformed to heat which radiates away as waste.
 
-Transfer of energy is not 100% efficient
+![Inefficient System](./images/inefficient_system.png)
