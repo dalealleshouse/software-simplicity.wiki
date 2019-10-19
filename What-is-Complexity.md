@@ -92,4 +92,4 @@ In other domains, it's considered common sense to avoid it.
 > removed from the solution, accidental complexity will exist.
 > </details>
 
-[[Next ->|Why is Complexity Bad]]
+[[Next ->|Conservation of Energy]]
