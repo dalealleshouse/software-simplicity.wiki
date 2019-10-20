@@ -68,5 +68,5 @@ There are many, many, more examples.
 
 [INSERT YOUR FAVORITE EQUATION HERE]
 
-What makes these truly _elegant_ is that they have _perfect symmetry_ with the
-world. 
+What makes the math above truly _elegant_ is that they have _perfect symmetry_
+with the world. 
