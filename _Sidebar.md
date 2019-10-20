@@ -2,7 +2,7 @@
 - [[Introduction]]
 - Part 1: Approach
     * [[Complexity Competency]]
-    * [[Conveying a Concept]]
+    * [[Workshop Goals]]
 - Part 2: Simplicity Defined
     * [[Case for Simplicity]]
     * [[What is Complexity]]?

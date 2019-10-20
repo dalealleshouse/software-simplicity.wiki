@@ -45,7 +45,5 @@
     (https://www.amazon.com/dp/B07BNQRTF7/ref=cm_sw_em_r_mt_dp_U_ou2MDbN6P9562)
 - On the Criteria to be Used in Decomposing Systems into Modules, David Parnas
     (https://prl.ccs.neu.edu/img/p-tr-1971.pdf)
-
-
-
-
+- Geek Sublime: The Beauty of Code, the Code of Beauty, Vikram Chandra
+    (https://www.amazon.com/dp/B00K48BO6M/ref=cm_sw_em_r_mt_dp_U_6NfRDbHGVVDNA)
