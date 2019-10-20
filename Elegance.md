@@ -47,3 +47,11 @@ Pi is the ratio of a circle's circumference (C) to it's diameter (d).
 
 ![Pi](https://latex.codecogs.com/gif.latex?\pi=\frac{C}{d})
 
+Euler's identity equation can link all the constants of mathematics together.
+
+![Euler's Identity](https://latex.codecogs.com/gif.latex?e^{i\pi}&plus;1=0)
+
+Wave equation descirbes how waves propagate.
+
+![Wave
+Equation](https://latex.codecogs.com/gif.latex?\frac{\partial^2{u}}{\partial{t^2}}=c^2\nabla^2u)
