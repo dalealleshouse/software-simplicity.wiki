@@ -33,4 +33,13 @@ concepts.
 
 ![Operations](./images/operations.png)
 
+In this same vain, assume you want to weight the 3 cakes shown above. A
+different type of symmetry is must be imposed. The weight is actually an
+_approximation_ because it would be impossible to calculate the weight to
+infinite precision.
+
+![Weight](./images/weight.png)
+
+Obviously, this type of artificial symmetry is obviously useful but it would be
+difficult to categorize it as elegant. Elegance in math is 
 
