@@ -47,3 +47,5 @@
     (https://prl.ccs.neu.edu/img/p-tr-1971.pdf)
 - Geek Sublime: The Beauty of Code, the Code of Beauty, Vikram Chandra
     (https://www.amazon.com/dp/B00K48BO6M/ref=cm_sw_em_r_mt_dp_U_6NfRDbHGVVDNA)
+- Why Are Symmetrical Faces So Attractive? Psychology Today by Nathan H. Lents
+    (https://www.psychologytoday.com/us/blog/beastly-behavior/201907/why-are-symmetrical-faces-so-attractive)

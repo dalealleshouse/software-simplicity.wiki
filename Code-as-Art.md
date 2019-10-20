@@ -14,3 +14,4 @@ Art has many properties that code does not
 
 For a full treatment of this topic, read _Geek Sublime: The Beauty of Code, the
 Code of Beauty_ by Vikram Chandra
+

@@ -1,0 +1,36 @@
+One topic that is often confused is that of elegance.
+
+The trick is first to strive for that elegance, and then, if we can't achieve it
+with an appropriate expenditure of resources, to make sure that, if we are
+forced to a complex solution, it's because the problem is complex, not just our
+solution. - Software Creativity 2.0
+
+Elegance implies simplicity. 
+
+Life on this plant evolved with bilateral symmetry, which may account for
+humans' preoccupation with symmetry.
+
+Although the concept of symmetry wasn't understood at the time, Plato's
+conception of beauty as applied to "Platonic Solids" correlates with our modern
+conception of symmetry.
+
+Research indicates that the symmetry is highly correlated to perceived beauty
+(Psychology Today).
+
+At it's very essence, math is built upon the concept of symmetry. Math is an
+abstraction that allows us to reason about categories of objects that are
+assumed to be symmetrical. In order to perform basic mathematical function, an
+artificial symmetry is imposed upon world.
+
+For instance, in order to express the cardinality of the people in this room,
+each person is assumed to be symmetrical meaning that each individual counts a
+one regardless of their unique attributes.
+
+![Cardinality](./images/cardinality.png)
+
+By imposing this artificial symmetry, it's possible to reason using abstract
+concepts.
+
+![Operations](./images/operations.png)
+
+
