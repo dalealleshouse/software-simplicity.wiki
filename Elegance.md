@@ -40,6 +40,10 @@ infinite precision.
 
 ![Weight](./images/weight.png)
 
-Obviously, this type of artificial symmetry is obviously useful but it would be
-difficult to categorize it as elegant. Elegance in math is 
+This type of artificial symmetry is obviously useful but it would be difficult
+to categorize it as elegant. Elegance is a much deeper concept.
+
+Pi is the ratio of a circle's circumference (C) to it's diameter (d).
+
+![Pi](https://latex.codecogs.com/gif.latex?\pi=\frac{C}{d})
 
