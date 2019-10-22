@@ -98,4 +98,8 @@ The attitude that breeds simplicity
 Pragmatism
 
 
+As Satre says, "existence precedes essence"
+The essence of the code should exist before writing it
+
+
 [[Next ->|Wrap it Up]]  

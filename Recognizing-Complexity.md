@@ -5,33 +5,6 @@ prevent it.
 
 Why is complexity difficult to recognize?
 - Avoiding complexity seems simple, so it is often approached with hubris
-- Without meaningful measurement methodology, we are forced to identify
-    complexity the same way Justice Potter identifies pornography: "I know it
-    when I see it". This leads to subjectivity and arguments based on ascetics.
-    For example:
-    ``` JavaScript
-    var answer = 1 + 1;
-    ```
-    vs.
-    ``` JavaScript
-    var answer = add(1, 1);
-    ```
-    * This leads to approaches resembling gnosticism
-    * "One of the tragedies of software engineering is that, in industry at
-        least, we've successfully avoided the metrics-based quality revolution
-        that transformed manufacturing." - Jack Ganssle
-    * "We shall be hampered by our inability to measure the goodness of programs
-        on an absolute scale. But can we perhaps measure them on a relative
-        scale—can we say that program A is better or worse than program B?
-        Unfortunately, we will generally not even be able to do that, for
-        several reasons. First of all, when is there ever another program with
-        which to compare?" - Gerald Weinberg 
-- For any given code you want to write, there are likely multiple way to write
-    it, and not a lot of wisdom about which one to choose.
-    * Paradox of choice by Barry Schwartz - more choices do not make us happier
-    * Case in point, the book _Exercises in Programming Style_ by Cristina
-        Videira Lopes shows how to write a valid program using 33 different
-        styles
 - Identifying complexity requires a certain amount of experience and there is no
     shortcut to experience. (more on this in part 2)
 - Familiarity is often conflated with simplicity

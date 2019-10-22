@@ -1,21 +1,31 @@
-One topic that is often confused is that of elegance.
+_Elegance_ is a highly sought after property of software systems.
 
 The trick is first to strive for that elegance, and then, if we can't achieve it
 with an appropriate expenditure of resources, to make sure that, if we are
 forced to a complex solution, it's because the problem is complex, not just our
 solution. - Software Creativity 2.0
 
-Elegance implies simplicity. 
+It's been argued that elegance is a suitable reason for adding complexity.
+However, this is a fundamental misunderstanding of the word's meaning. In no
+uncertain terms: **elegance implies simplicity**. Furthermore, elegance
+transcends simplicity.
 
-Life on this plant evolved with bilateral symmetry, which may account for
-humans' preoccupation with symmetry.
+In order to understand elegance, one must understand _symmetry_
+- Life on this plant evolved with bilateral symmetry, which may account for
+    humans' preoccupation with symmetry
+- The human affinity toward symmetry is credited with the feeling of neurotic
+    trepidation one feels when they encounter stacks of multi-colored post-it
+    notes strewn about in a desultory manner
+- Research indicates that the symmetry is highly correlated to perceived beauty
+    (Psychology Today)
+
+
+
 
 Although the concept of symmetry wasn't understood at the time, Plato's
 conception of beauty as applied to "Platonic Solids" correlates with our modern
 conception of symmetry.
 
-Research indicates that the symmetry is highly correlated to perceived beauty
-(Psychology Today).
 
 At it's very essence, math is built upon the concept of symmetry. Math is an
 abstraction that allows us to reason about categories of objects that are
@@ -23,7 +33,7 @@ assumed to be symmetrical. In order to perform basic mathematical function, an
 artificial symmetry is imposed upon world.
 
 For instance, in order to express the cardinality of the people in this room,
-each person is assumed to be symmetrical meaning that each individual counts a
+each person is assumed to be symmetrical meaning that each individual counts as
 one regardless of their unique attributes.
 
 ![Cardinality](./images/cardinality.png)
@@ -68,5 +78,18 @@ There are many, many, more examples.
 
 [INSERT YOUR FAVORITE EQUATION HERE]
 
-What makes the math above truly _elegant_ is that they have _perfect symmetry_
-with the world. 
+What makes the math above truly _elegant_ is that they represent the simplest
+possible form of _perfect symmetry_ with the world. It's impossible to express
+the concepts more concisely. Likewise, this is what is meant by elegant code:
+it's code that boils away any superfluous constructs and has perfect symmetry
+with its real world purpose.
+
+Some examples of elegant code:
+http://norvig.com/spell-correct.html
+http://www.norvig.com/sudoku.html
+
+It's highly recommended to read the book _Programming Perls_
+
+Saint-Exupery coined, "Perfection is achieved, not when there is nothing more to
+add, but when there is nothing left to take away."
+
