@@ -6,9 +6,9 @@ Make note that it's _fairly_ informal. Please adhere to unwritten societal rules
 of workplace decorum.
 
 ## Keeping on Schedule
-There is a lot of material to cover in 3.5 hours so be ready for an exhilarating
-ride on the knowledge roller coaster. The plan is to play fast and loose with
-the schedule. If time becomes a problem:
+There is a lot of material to cover in 3.5 hours so be ready for an
+**exhilarating ride on the knowledge roller coaster**. The plan is to play fast
+and loose with the schedule. If time becomes a problem:
 - Some sections may be relegated to self-study
 - Questions may be placed in a "parking lot" and addressed post-facto
 
