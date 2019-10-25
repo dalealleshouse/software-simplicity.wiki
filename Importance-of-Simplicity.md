@@ -44,10 +44,9 @@ dedication and perseverance.
     Bullet_ by Fred Brooks
 - "Simplicity is the most intensely intellectual of the XP values" XP Explained
     by Kent Beck
-- e n’ai fait celle-ci plus longue que parce que je n’ai pas eu le loisir de
-    la faire plus courte. Translation: *I would have written a shorter letter,
-    but I did not have the time.* Blaise Pascal (many authors have been
-    attributed with this quote, feel free to pick your favorite)
+- I would have written a shorter letter, but I did not have the time. Blaise
+    Pascal (many authors have been attributed with this quote, feel free to pick
+    your favorite)
 
 Take heart, dear friends, nothing worth doing is easy and difficulty is
 proportional the reward. Hardship and joy have a osmotic relationship.
