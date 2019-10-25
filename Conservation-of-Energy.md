@@ -12,15 +12,18 @@ boundary and gears represent tools and processes.
 show in two dimensions. The learner is encouraged to project the concept into
 three dimensions using the transcendent power of imagination.
 
-Inside the box
-- If it's empty, there is a state of maximum entropy where no work is
-    accomplished
-- Gears must be added to bring order to the chaos with each new gear adding some
-    utility
-    * With one gear, not much happens
-    * With two gears, there are a few possibilities for modifying rotation
-        direction, speed, or torque.
+Gears transfer their energy between each other to accomplish a task
+- With no gears a state of maximum entropy exists 
+- A single gear cannot transfer any energy so nothing is accomplished
+- It takes at least two gears to bring order to the chaos
+- When a gear transfers it's energy to another gear it can change:
+    * Rotation direction
+    * Torque
+    * Speed
 - The right combination of gears accomplishes a specific purpose
+
+**Important Note**: energy is not being created here, it's simply transferred
+from one form to another
 
 #### Efficient System
 ![Efficient System](./images/efficient_system.png)
