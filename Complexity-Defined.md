@@ -33,7 +33,7 @@ Accidental Complexity is far more prevalent than essential complexity
     and systems to which his interfaces must conform." _No Silver Bullet_ by
     Fred Brooks
 
-Essentially complexity contrasted with accidentally complexity
+Essential complexity contrasted with accidental complexity
 - Essentially complex code is difficult to understand because the problem domain
     is complex
 - Accidentally complex code has a measurable level of complexity that makes it

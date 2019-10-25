@@ -62,6 +62,7 @@ relationship.
 
 Notice the deliberate use of the word _axiom_ which is defined as "a proposition
 which is regarded as being established, accepted, or self-evidently true".
+Miriam-Webster dictionary
 
 > ### Discussion Questions:
 >
