@@ -33,6 +33,8 @@ Accidental Complexity is far more prevalent than essential complexity
     and systems to which his interfaces must conform." _No Silver Bullet_ by
     Fred Brooks
 
+![XKCD](./images/xkcd-simplicity.png)
+
 Essentially complexity contrasted with accidentally complexity
 - Essentially complex code is difficult to understand because the problem domain
     is complex
@@ -42,8 +44,6 @@ Essentially complexity contrasted with accidentally complexity
 - Essentially complex code becomes understandable via research into the domain
 - Accidentally complex code will be difficult to understand until it's
     re-written
-
-![XKCD](./images/xkcd-simplicity.png)
 
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity can restrict even greater
