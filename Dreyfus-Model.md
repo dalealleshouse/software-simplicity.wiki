@@ -5,11 +5,9 @@ competency.
 ![The Dreyfus Model](./images/The-Dreyfus-Model.jpg)
 
 The Dreyfus Model as applied to software complexity
-- At the novice-beginner level, developers require specific rules (see the
-    heuristics in the previous section)
+- At the novice-beginner level, developers require recipes or specific rules
 - At the competent-proficient level, developers can recognize complexity based
-    on context. They recognize the grey area where the heuristics are
-    insufficient.
+    on context. They recognize the grey area where recipes are insufficient.
 - At the expert level, developers recognize complexity by intuition and often
     have a difficult time articulating how they came to a conclusion. Experts
     tend to hate formal methods and rules tend to make them less effective.

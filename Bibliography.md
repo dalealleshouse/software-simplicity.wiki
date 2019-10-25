@@ -49,3 +49,5 @@
     (https://www.amazon.com/dp/B00K48BO6M/ref=cm_sw_em_r_mt_dp_U_6NfRDbHGVVDNA)
 - Why Are Symmetrical Faces So Attractive? Psychology Today by Nathan H. Lents
     (https://www.psychologytoday.com/us/blog/beastly-behavior/201907/why-are-symmetrical-faces-so-attractive)
+- The Power of Myth, Joseph Campbell
+    (https://www.amazon.com/dp/B004QZACH6/ref=cm_sw_em_r_mt_dp_U_ZrVSDbM4ZSP2H)
