@@ -38,6 +38,25 @@ in order to be become a _10X Engineer_**.
 Concisely stated, competency in software simplicity will make you a **highly
 sought after software professional**.
 
+Fair warning: taming the complexity beast is not an easy task. It requires
+dedication and perseverance.
+- "It's impossible for simplicity to spring from simple thinking" _No Silver
+    Bullet_ by Fred Brooks
+- "Simplicity is the most intensely intellectual of the XP values" XP Explained
+    by Kent Beck
+- e n’ai fait celle-ci plus longue que parce que je n’ai pas eu le loisir de
+    la faire plus courte. Translation: *I would have written a shorter letter,
+    but I did not have the time.* Blaise Pascal (many authors have been
+    attributed with this quote, feel free to pick your favorite)
+
+Take heart, dear friends, nothing worth doing is easy and difficulty is
+proportional the reward. Hardship and joy have a osmotic relationship.
+- "What if pleasure and displeasure were so tied together that whoever wanted to
+    have as much as possible of one must also have as much as possible of the
+    other — that whoever wanted to learn to “jubilate up to the heavens” would
+    also have to be prepared for “depression unto death”?" _The Gay Science_ by
+    Friedrich Nietzsche
+
 > ### Axiom #1 of software engineering:
 >
 > Every software professional's primary goal should be to create the _simplest

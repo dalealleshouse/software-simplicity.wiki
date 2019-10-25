@@ -9,16 +9,6 @@ Model.
 
 This is why learning a framework or language is easier than learning a concept
 
-It requires time and effort
-- e n’ai fait celle-ci plus longue que parce que je n’ai pas eu le loisir de
-    la faire plus courte. Translation: *I would have written a shorter letter,
-    but I did not have the time.* - Blaise Pascal
-- "Simplicity is the most intensely intellectual of the XP values." - XP
-    Explained, Kent Beck
-- "It's impossible for simplicity to spring from simple thinking" - No Silver
-    Bullets, Fred Brooks
-    * There is no formula, checklist, or magic hammer
-
 It defies demonstration
 - Examples small enough to comprehend in a tutorial aren't complex enough to
     demonstrate salient concepts
