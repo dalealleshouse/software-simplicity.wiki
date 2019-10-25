@@ -16,44 +16,24 @@
 - [[Subjectivity]]
 - [[Dreyfus Model]]
 
+- [[Elegance]]
 
 
 
-- Part X: Concept of Simplicity
-    * [[Conveying a Concept]]
-    * [[Workshop Goals]]
-- Part X: Simplicity Defined
-    * [[Conservation of Energy]]
+- [[Conveying a Concept]]
+- [[Workshop Goals]]
 
-Part 2: Conceptualizing Simplicity
-    * Counterarguments
-- Code as Art
-- Elegance
+- [[Complexity Taxonomy]]
+    * [[Automated Complexity]]
+    * [[Localized Complexity]]
+    * [[System Complexity]]
 
-Part 3: Complexity Taxonomy
-- Complexity Competency
-- Complexity Taxonomy Defined
-    * Automated Complexity
-    * Localized Complexity
-    * System Complexity
-
-Part 4: Psychology and Heuristics
-
-- Recognizing Complexity 
-- Causes of Complexity
-- Managing Complexity
 - [[Bibliography]]
 
 
 
-- Part 1
     * [[Recognizing Complexity]]
     * [[Causes of Complexity]]
     * [[Managing Complexity]]
     * [[Wrap it Up]]
-- Part 2
-    * [[Complexity Taxonomy]]
-    * [[Automated Complexity]]
-    * [[Localized Complexity]]
-    * [[System Complexity]]
-    * [[Wrap it All Up]]
+        [[Thank You]]
