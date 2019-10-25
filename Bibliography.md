@@ -31,7 +31,7 @@
 - Technical Debt in Large Systems: Understanding the cost of software
     complexity, Dan Sturtevant
     (http://sdm.mit.edu/news/news_articles/webinar_050613/sturtevant_050613.pdf)
-- A Theory of cognitive dissonance, L. Festinger
+- A Theory of Cognitive Dissonance, L. Festinger
     (https://www.sup.org/books/title/?id=3850)
 - Simple Made Easy, Rich Hickey
     (https://www.infoq.com/presentations/Simple-Made-Easy/)
@@ -55,3 +55,5 @@
     (https://zoo.cs.yale.edu/classes/cs422/2014/bib/hoare81emperor.pdf)
 - The Single Responsibility Principal, Clean Code: SOLID Principles, Episode 9,
     Robert Martin (https://cleancoders.com/video-details/clean-code-episode-9)
+- Software Creativity 2.0, Robert Glass
+    (https://www.amazon.com/dp/B002GYWP2E/ref=cm_sw_em_r_mt_dp_U_a91SDb65DRWVJ)
