@@ -3,8 +3,6 @@ High Level Definition of Complexity:
 > makes it hard to understand and modify - *A Philosophy of Software Design* by
 > John Ousterhout 
 
-![XKCD](./images/xkcd-simplicity.png)
-
 At this point, the devil's advocate will often state: "my problem domain is
 complex so my software is complex" (too bad they didn't read the following two
 papers)
@@ -57,6 +55,8 @@ In other domains, it's considered common sense to avoid it.
 - Mathematicians often employ naive set theory instead of Zermelo Fraenkel set
     theory in spite of Russel's paradox
 - Nobody uses a semi truck to pick up groceries
+
+![XKCD](./images/xkcd-simplicity.png)
 
 > ### Key Concept:
 >
