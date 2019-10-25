@@ -47,7 +47,7 @@ it's a _philosophical concept_
 - This is why learning a new framework is significantly easier than learning
     about asymptotic complexity
 
-> Exercise
+> ### Exercise
 >
 > Illustrate why demonstration is important with the Instructor led "following
 > instructions" exercise
