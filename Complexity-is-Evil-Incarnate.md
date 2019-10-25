@@ -1,8 +1,8 @@
 Complexity has many undesirable side effects:
 
 - Complex software is _unreliable_
-    * "Bugs most commonly come from somebody's failure to reduce complexity" _
-        Understanding Software_ by Max Kanat-Alexander
+    * "Bugs most commonly come from somebody's failure to reduce complexity"
+        _Understanding Software_ by Max Kanat-Alexander
     * "I conclude that there are two ways of constructing a software design: One
         way is to make it so simple that there are obviously no deficiencies and
         the other way is to make it so complicated that there are no obvious
