@@ -25,6 +25,11 @@ complexity_ by Dan Sturtevant;, complexity results in:
 - 310% increase in defect density
 - 10X increase in employee turnover
 
+"The most detestable wickedness, the most horrid cruelties, and the greatest
+miseries, that have afflicted the human race have had their origin in this thing
+called [software complexity]" _The Age of Reason_ by Thomas Paine (not an exact
+quote but I'm pretty sure that's what he meant)
+
 **Most Importantly** complex software is **RIGID**
 - "The primary responsibility of software is that it remain **soft**" (as in
     malleable) _The Single Responsibility Principal_ by Robert Martin
@@ -32,11 +37,6 @@ complexity_ by Dan Sturtevant;, complexity results in:
     only way to achieve this is via simplicity
 - Malleability is the key to creating code and architectures that evolve over
     time
-
-"The most detestable wickedness, the most horrid cruelties, and the greatest
-miseries, that have afflicted the human race have had their origin in this thing
-called [software complexity]" _The Age of Reason_ by Thomas Paine (not an exact
-quote but I'm pretty sure that's what he meant)
 
 One of the more sinister aspects of software complexity is that, on some level,
 it's a _philosophical concept_
