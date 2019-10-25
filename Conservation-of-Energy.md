@@ -55,7 +55,7 @@ The goal is to use as few gears as possible to realize the intended purpose
 - Superfluous gears = waste and destruction
 
 In case anyone missed it extraneous gears are analogous to accidental complexity
-in a software system
+in a software system. 
 
 > ### Key Concept:
 >
@@ -63,4 +63,9 @@ in a software system
 > expended that does not directly contribute to the end goal is wasted and
 > potentially destructive.
 
-[[Next ->|Conservation of Energy]]
+> ### Discussion Question:
+>
+> Identify at least one noxious effect of accidental complexity that you have
+> personally encountered in your professional career.
+
+[[Next ->|Complexity is Evil Incarnate]]
