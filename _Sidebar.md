@@ -5,7 +5,7 @@
 - [[Complexity Defined]]
 - [[Conservation of Energy]]
 - [[Complexity is Evil Incarnate]]
-- [[Identifying Complexity]]
+- [[Subjectivity]]
 
 
 
@@ -13,7 +13,6 @@
 
 
 ## In Progress
-- [[Subjectivity]]
 - [[Dreyfus Model]]
 
 - [[Elegance]]

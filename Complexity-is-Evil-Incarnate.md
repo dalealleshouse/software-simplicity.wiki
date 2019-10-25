@@ -68,4 +68,4 @@ Simplicity defies demonstration
 > Simplicity is difficult to combat because it's a concept that can't be
 > codified and is therefore difficult to teach.
 
-[[Next ->|Identifying Complexity]]
+[[Next ->|Subjectivity]]
