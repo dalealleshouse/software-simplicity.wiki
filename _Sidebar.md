@@ -2,8 +2,8 @@
 - [[Introduction]]
 - [[Rules of Engagement]]
 - [[Importance of Simplicity]]
-- [[What is Complexity]]?
-- [[Why is Complexity Bad]]?
+- [[Complexity Defined]]?
+- [[Complexity is Evil Incarnate]]?
 
 
 
