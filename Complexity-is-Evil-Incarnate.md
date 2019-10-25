@@ -39,8 +39,8 @@ called [software complexity]" _The Age of Reason_ by Thomas Paine (not an exact
 quote but I'm pretty sure that's what he meant)
 
 One of the more sinister aspects of software complexity is that, on some level,
-it's a _philosophical concept_ which is difficult to teach
-- Concepts are impossible to codify and therefor difficult to teach
+it's a _philosophical concept_
+- Concepts are impossible to codify and therefore difficult to teach
 - "There is something satisfying (and easy!) about teaching and testing a
     collection of facts. There is something unsettling (and difficult!) about
     teaching a collection of ideas" _Software Creativity 2.0_ by 
