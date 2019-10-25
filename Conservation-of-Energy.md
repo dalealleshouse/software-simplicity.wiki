@@ -65,7 +65,7 @@ complexity in a software system.
 
 > ### Discussion Question:
 >
-> Identify at least one noxious effect of accidental complexity that you have
-> personally encountered in your professional career.
+> What are your favorite methods of combating complexity? Can you give examples
+> of when you have applied the concept in your professional career?
 
 [[Next ->|Complexity is Evil Incarnate]]
