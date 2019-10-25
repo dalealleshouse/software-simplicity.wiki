@@ -8,15 +8,19 @@ boundary and gears represent tools and processes.
 
 ![gear box analogy](./images/ce_analogy.png)
 
-Due to the creator's limited visualization prowess, the gear box is show in two
-dimensions. The learner is encouraged to project the concept into three
-dimensions using the transcendent power of imagination.
+**NOTE**: Due to the creator's limited visualization prowess, the gear box is
+show in two dimensions. The learner is encouraged to project the concept into
+three dimensions using the transcendent power of imagination.
 
-If the box is empty, there is a state of maximum entropy; no work is
-accomplished. Gears must be added to bring order to the chaos. Each new gear
-adds some utility. With one gear, not much happens. With two gears, there are a
-few possibilities for modifying rotation direction, speed, or torque. The right
-combination of gears accomplishes specific purpose. 
+Inside the box
+- If it's empty, there is a state of maximum entropy where no work is
+    accomplished
+- Gears must be added to bring order to the chaos with each new gear adding some
+    utility
+    * With one gear, not much happens
+    * With two gears, there are a few possibilities for modifying rotation
+        direction, speed, or torque.
+- The right combination of gears accomplishes a specific purpose
 
 #### Efficient System
 ![Efficient System](./images/efficient_system.png)
