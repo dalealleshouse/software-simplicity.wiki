@@ -1,15 +1,15 @@
 - [[Home]]
 - [[Introduction]]
 - [[Rules of Engagement]]
-- Part X: Level Setting
-    * [[Importance of Simplicity]]
+- [[Importance of Simplicity]]
+- [[What is Complexity]]?
+- [[Why is Complexity Bad]]?
+
 - Part X: Concept of Simplicity
     * [[Conveying a Concept]]
     * [[Dreyfus Model]]
     * [[Workshop Goals]]
 - Part X: Simplicity Defined
-    * [[What is Complexity]]?
-    * [[Why is Complexity Bad]]?
     * [[Conservation of Energy]]
 
 ## In Progress

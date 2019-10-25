@@ -58,6 +58,15 @@ elephantine difference: **art has intrinsic value in and of itself**.
 - For a full treatment of this topic, read _Geek Sublime: The Beauty of Code,
     the Code of Beauty_ by Vikram Chandra
 
+
+
+
+Simplicity is a craft, not an art
+
+
+
+
+
 The natural conclusion is:
 - Libraries and frameworks have no value unless they reduce complexity
 - Design patterns have no value unless they reduce complexity
