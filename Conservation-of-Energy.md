@@ -23,7 +23,8 @@ Gears transfer their energy between each other to fulfill a purpose
 - The right combination of gears accomplishes a specific purpose
 
 **Important Note**: energy is not being created here, it's simply transferred
-from one form to another
+from one form to another. It's not possible to increase speed without
+sacrificing torque and vice versa.
 
 ![Efficient System](./images/efficient_system.png)
 
