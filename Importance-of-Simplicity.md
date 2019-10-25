@@ -1,4 +1,4 @@
-Mastering the concept of simplicity is the single most important thing a
+Mastering the _concept_ of simplicity is the single most important thing a
 software professional can do to ensure a successful career.
 
 Pretty much every software engineering luminary espouses simplicity:
@@ -19,7 +19,7 @@ Pretty much every software engineering luminary espouses simplicity:
 - Debugging is twice as hard as writing the code in the first place. Therefore,
     if you write the code as cleverly as possible, you are, by definition, not
     smart enough to debug it. - Brian Kernighan
-
+ 
 Personal observations:
 
 - Every _enduring_ system that I've ever contributed to was developed with a

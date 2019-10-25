@@ -1,18 +1,18 @@
 - [[Home]]
 - [[Introduction]]
-- Part 1: Level Setting
+- Part X: Level Setting
     * [[Importance of Simplicity]]
+- Part X: Concept of Simplicity
     * [[Conveying a Concept]]
     * [[Dreyfus Model]]
     * [[Workshop Goals]]
-- Part 2: Simplicity Defined
-    * [[Case for Simplicity]]
+- Part X: Simplicity Defined
     * [[What is Complexity]]?
+    * [[Why is Complexity Bad]]?
     * [[Conservation of Energy]]
 
 ## In Progress
 Part 2: Conceptualizing Simplicity
-    * [[Why is Complexity Bad]]?
     * Counterarguments
 - Code as Art
 - Elegance
