@@ -1,5 +1,5 @@
-![Evil Incarnate](./images/evilincarnate_large.jpg) ![Evil
-Inside](./images/evil_inside.jpg)
+<!-- ![Evil Incarnate](./images/evilincarnate_large.jpg) -->
+![Evil Inside](./images/evil_inside.jpg)
 
 Complexity has many undesirable side effects:
 
