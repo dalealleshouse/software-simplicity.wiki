@@ -1,4 +1,4 @@
-High Level Definition of Complexity:
+My favorite definition of complexity:
 > Complexity is anything related to the structure of a software system that
 > makes it hard to understand and modify - *A Philosophy of Software Design* by
 > John Ousterhout 
