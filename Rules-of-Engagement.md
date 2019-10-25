@@ -1,9 +1,7 @@
 ## Informal and Fun
 This is a _fairly_ informal workshop. Feel free to stop the facilitator to ask
 questions at any time.
-
-Make note that it's _fairly_ informal. Please adhere to unwritten societal rules
-of workplace decorum.
+- Please adhere to unwritten societal rules of workplace decorum.
 
 ## Keeping on Schedule
 There is a lot of material to cover in 3.5 hours so be ready for an
@@ -19,7 +17,7 @@ For the purposes of this workshop:
 
 - Form street gangs of 3-4 people
 - Work with your gang to complete the exercises and discussion questions
-- Give a thumbs to the facilitator when you've completed the exercises
+- Give a thumbs up to the facilitator when you've completed the exercises
 - Be prepared to articulate your conclusions to everyone in the world (at least
     the ones attending this workshop)
     * There are no wrong answers (unless of course it is in disagreement with
