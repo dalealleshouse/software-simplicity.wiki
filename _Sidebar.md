@@ -5,14 +5,22 @@
 - [[Complexity Defined]]
 - [[Conservation of Energy]]
 - [[Complexity is Evil Incarnate]]
+- [[Identifying Complexity]]
+
+
 
 
 
 
 ## In Progress
+- [[Subjectivity]]
+- [[Dreyfus Model]]
+
+
+
+
 - Part X: Concept of Simplicity
     * [[Conveying a Concept]]
-    * [[Dreyfus Model]]
     * [[Workshop Goals]]
 - Part X: Simplicity Defined
     * [[Conservation of Energy]]

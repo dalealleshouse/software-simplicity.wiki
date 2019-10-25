@@ -41,7 +41,7 @@ quote but I'm pretty sure that's what he meant)
 
 > ### Discussion Question:
 >
-> Can you think of concrete examples of problems caused by software complexity
-> that you have personally experienced?
+> What are your favorite methods of combating complexity? Can you give examples
+> of when you have applied the concept in your professional career?
 
-[[Next ->|Recognizing Complexity]]
+[[Next ->|Identifying Complexity]]
