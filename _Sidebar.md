@@ -5,6 +5,9 @@
 - [[What is Complexity]]?
 - [[Why is Complexity Bad]]?
 
+
+
+
 - Part X: Concept of Simplicity
     * [[Conveying a Concept]]
     * [[Dreyfus Model]]
