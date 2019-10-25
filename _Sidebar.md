@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Introduction]]
 - Part 1: Level Setting
-    * [[Importance of Simplicity]]?
+    * [[Importance of Simplicity]]
     * [[Conveying a Concept]]
     * [[Dreyfus Model]]
     * [[Workshop Goals]]

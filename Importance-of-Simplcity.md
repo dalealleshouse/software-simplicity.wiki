@@ -1,3 +1,6 @@
+Mastering the concept of simplicity is the single most important thing a
+software professional can do to ensure a successful career.
+
 Pretty much every software engineering luminary espouses simplicity:
 
 - [Software design is] a craft… and it has a lot to do with valuing simplicity
