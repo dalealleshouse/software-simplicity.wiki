@@ -2,8 +2,8 @@
 - [[Introduction]]
 - [[Rules of Engagement]]
 - [[Importance of Simplicity]]
-- [[Complexity Defined]]?
-- [[Complexity is Evil Incarnate]]?
+- [[Complexity Defined]]
+- [[Complexity is Evil Incarnate]]
 
 
 
