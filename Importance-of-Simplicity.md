@@ -3,22 +3,22 @@ software professional can do to ensure a successful career.
 
 Pretty much every software engineering luminary espouses simplicity:
 
-- [Software design is] a craft… and it has a lot to do with valuing simplicity
-    over complexity — Barbara Liskov
-- We need to build simple systems, if we want to build good systems — Rich
+- "[Software design is] a craft… and it has a lot to do with valuing simplicity
+    over complexity" Barbara Liskov
+- "We need to build simple systems, if we want to build good systems" Rich
     Hickey 
-- The only way to write complex software that won’t fall on its face is
-    to hold its global complexity down, to build it out of simple parts — Eric
+- "The only way to write complex software that won’t fall on its face is
+    to hold its global complexity down, to build it out of simple parts" Eric
     S.  Raymond
-- Simplicity is a prerequisite for reliability.— Edsger Dijkstra 
-- The price of reliability is the pursuit of the utmost simplicity— Tony Hoare
-- Considered next to testing and reasoning, simplicity is more important than
+- "Simplicity is a prerequisite for reliability." Edsger Dijkstra 
+- "The price of reliability is the pursuit of the utmost simplicity" Tony Hoare
+- "Considered next to testing and reasoning, simplicity is more important than
     either. An investment in simplicity, is often the better choice because it
     will facilitate all future attempts to understand the system — attempts of
-    any kind. - Ben Moseley and Peter Marks
-- Debugging is twice as hard as writing the code in the first place. Therefore,
+    any kind." Ben Moseley and Peter Marks
+- "Debugging is twice as hard as writing the code in the first place. Therefore,
     if you write the code as cleverly as possible, you are, by definition, not
-    smart enough to debug it. - Brian Kernighan
+    smart enough to debug it." Brian Kernighan
  
 Personal observations:
 
