@@ -38,8 +38,9 @@ could solve all the world's problems!
     energy
 
 **An Unfortunate Truth**: the energy transfer between gears is not 100%
-efficient. According to the law of conservation of energy, that energy isn't
-lost, it's converted to heat.
+efficient meaning some amount of energy is lost at each gear intersection.
+According to the law of conservation of energy, that energy isn't lost, it's
+converted to heat.
 - In the best case, the heat radiates away as waste
 - In the worst case, the heat will melt your ice cream, eat your lunch, clog the
     shower, use all the hot water, watch Netflix while you're trying to sleep,
