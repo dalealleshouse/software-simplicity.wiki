@@ -46,8 +46,8 @@ efficient
     - In the worst case, the heat will melt your ice create, eat your lunch,
         clog the shower, use all the hot water, watch Netflix while you're
         trying to sleep, borrow the car and refuse to fill the gas tank, leave
-        the toilet seat up, drain your phone batteries, slap puppies, and even
-        give you a wedgie
+        the toilet seat up, drain your phone batteries, slap puppies, kick
+        kittens and even give you a wedgie
 
 ![Inefficient System](./images/inefficient_system.png)
 
