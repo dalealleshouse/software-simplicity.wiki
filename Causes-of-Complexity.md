@@ -74,6 +74,8 @@ role
 - Unnecessary features breed complexity
 - Poor designs breed complexity e.g. superfluous branching
 
+![XKCD](./images/xkcd-simplicity.png)
+
 > ### Key Concept:
 >
 > Regardless of the specific cause of complexity, humans are always the root

@@ -33,8 +33,6 @@ Accidental Complexity is far more prevalent than essential complexity
     and systems to which his interfaces must conform." _No Silver Bullet_ by
     Fred Brooks
 
-    ![XKCD](./images/xkcd-simplicity.png)
-
 Essentially complexity contrasted with accidentally complexity
 - Essentially complex code is difficult to understand because the problem domain
     is complex
