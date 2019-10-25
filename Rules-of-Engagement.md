@@ -1,8 +1,3 @@
-## FYI
-This workshop's content is going to eventually find it's way into my nascent
-book tentatively titled _Becoming a 10X Engineer_. Keep that in mind when
-distributing the content...
-
 ## Informal and Fun
 This is a _fairly_ informal workshop. Feel free to stop the facilitator to ask
 questions at any time.
@@ -35,8 +30,12 @@ There will be a 15 minute break around the 1/2 way point. Plan your coffee
 intake accordingly.
 
 ## Feedback
-Take one of my business cards and provide me with your feedback. If it's good
-stuff, I'll acknowledge you in my book.
+I want all your feedback, good and bad. Please take my card and contact me with
+your thoughts.
+
+This workshop's content is going to eventually find it's way into my nascent
+book tentatively titled _Becoming a 10X Engineer_. If I like your feedback, I'll
+acknowledge you in the book.
 
 Without further ado, let's get right into it!
 
