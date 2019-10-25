@@ -15,8 +15,8 @@ and loose with the schedule. If time becomes a problem:
 ## Discussion Questions, Exercises, etc..
 The success of this workshop is highly dependant on participation. Exercises and
 discussion questions will be completed by bands of merry software professionals.
-
 For the purposes of this workshop:
+
 - Form street gangs of 3-4 people
 - Work with your gang to complete the exercises and discussion questions
 - Give a thumbs to the facilitator when you've completed the exercises
