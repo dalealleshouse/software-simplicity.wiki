@@ -16,7 +16,7 @@ If the box is empty, there is a state of maximum entropy; no work is
 accomplished. Gears must be added to bring order to the chaos. Each new gear
 adds some utility. With one gear, not much happens. With two gears, there are a
 few possibilities for modifying rotation direction, speed, or torque. The right
-combination of gears accomplishes intended work. 
+combination of gears accomplishes specific purpose. 
 
 #### Efficient System
 ![Efficient System](./images/efficient_system.png)
