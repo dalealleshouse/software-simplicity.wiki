@@ -2,7 +2,6 @@ Mastering the _concept_ of simplicity is the single most important thing a
 software professional can do to ensure a successful career.
 
 Pretty much every software engineering luminary espouses simplicity:
-
 - "[Software design is] a craft… and it has a lot to do with valuing simplicity
     over complexity" Barbara Liskov
 - "We need to build simple systems, if we want to build good systems" Rich
@@ -21,7 +20,6 @@ Pretty much every software engineering luminary espouses simplicity:
     smart enough to debug it." Brian Kernighan
  
 Personal observations:
-
 - Every _enduring_ system that I've ever contributed to was developed with a
     incessant focus on simplicity
 - The most successful engineers I've ever worked with were tenacious advocates
