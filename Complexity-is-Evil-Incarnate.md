@@ -45,7 +45,7 @@ quote but I'm pretty sure that's what he meant)
 
 > ### Discussion Question:
 >
-> What are your favorite methods of combating complexity? Can you give examples
-> of when you have applied the concept in your professional career?
+> How do you identify complexity? Can you provide any concrete examples of
+> complexity in a system that you've worked with? Was it evil?
 
 [[Next ->|Identifying Complexity]]
