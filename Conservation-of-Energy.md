@@ -16,10 +16,8 @@ Gears transfer their energy between each other to fulfill a purpose
 - With no gears a state of maximum entropy exists 
 - A single gear cannot transfer any energy so nothing is accomplished
 - It takes at least two gears to bring order to the chaos
-- When a gear transfers it's energy to another gear it can change:
-    * Rotation direction
-    * Torque
-    * Speed
+- When a gear transfers it's energy to another gear it can change: rotation
+    direction, torque, speed
 - The right combination of gears accomplishes a specific purpose
 
 **Important Note**: energy is not being created here, it's simply transferred
