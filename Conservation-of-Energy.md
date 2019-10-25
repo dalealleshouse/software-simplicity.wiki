@@ -25,18 +25,30 @@ Gears transfer their energy between each other to fulfill a purpose
 **Important Note**: energy is not being created here, it's simply transferred
 from one form to another
 
-#### Efficient System
 ![Efficient System](./images/efficient_system.png)
 
-One important thing to note is that **adding a gears has an associated cost**.
-First of all, gears aren't free. Even if you don't have to pay for the gear, it
-cost money to engineer gears into the box.
+Oooo... Ahhhh... pretty gears!
 
-Transfer of energy between gears is not 100% efficient. According to the law of
-conservation of energy, that energy isn't lost; it's transformed to heat which
-radiates away as waste.
+Gears are SOOOOO awesome, why not add as many as possible. A single gear box
+could solve all the world's problems!
+- Ideally, we want to fulfill our purpose with as little cost as possible in
+    order to maximize profits
+- Sadly, adding gears has an associated cost; even if the gear itself were free,
+    it costs money to engineer and maintain
+- Each added gear has an increasingly deleterious consequence: the loss of
+    energy
 
-#### Inefficient System
+**An Unfortunate Truth**: the energy transfer between gears is not 100%
+efficient
+- According to the law of conservation of energy, that energy isn't lost
+- The lost energy is converted to heat 
+    - In the best case, the heat radiates away as waste
+    - In the worst case, the heat will melt your ice create, eat your lunch,
+        clog the shower, use all the hot water, watch Netflix while you're
+        trying to sleep, borrow the car and refuse to fill the gas tank, leave
+        the toilet seat up, drain your phone batteries, slap puppies, and even
+        give you a wedgie
+
 ![Inefficient System](./images/inefficient_system.png)
 
 The goal is to use as few gears as possible to realize the intended purpose. Too
