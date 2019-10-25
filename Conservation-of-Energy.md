@@ -44,18 +44,22 @@ lost, it's converted to heat.
 - In the worst case, the heat will melt your ice cream, eat your lunch, clog the
     shower, use all the hot water, watch Netflix while you're trying to sleep,
     borrow the car and refuse to fill the gas tank, leave the toilet seat up,
-    drain your phone batteries, slap puppies, kick kittens and even give you a
+    drain your phone batteries, slap puppies, kick kittens, and even give you a
     wedgie
 
 ![Inefficient System](./images/inefficient_system.png)
 
-The goal is to use as few gears as possible to realize the intended purpose. Too
-many gears results in wasted energy. Too few gears results in falling short of
-the goal.
+The goal is to use as few gears as possible to realize the intended purpose
+- A gear deficit = failure to meet goals
+- Superfluous gears = waste and destruction
+
+In case anyone missed it extraneous gears are analogous to accidental complexity
+in a software system
 
 > ### Key Concept:
 >
 > The law of the conservation of energy applies to software systems. Any energy
-> expended that does not directly contribute to the end goal is wasted.
+> expended that does not directly contribute to the end goal is wasted and
+> potentially destructive.
 
 [[Next ->|Conservation of Energy]]
