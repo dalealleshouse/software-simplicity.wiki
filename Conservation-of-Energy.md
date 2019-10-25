@@ -41,11 +41,11 @@ could solve all the world's problems!
 efficient. According to the law of conservation of energy, that energy isn't
 lost, it's converted to heat.
 - In the best case, the heat radiates away as waste
-- In the worst case, the heat will melt your ice create, eat your lunch, clog
-    the shower, use all the hot water, watch Netflix while you're trying to
-    sleep, borrow the car and refuse to fill the gas tank, leave the toilet seat
-    up, drain your phone batteries, slap puppies, kick kittens and even give you
-    a wedgie
+- In the worst case, the heat will melt your ice cream, eat your lunch, clog the
+    shower, use all the hot water, watch Netflix while you're trying to sleep,
+    borrow the car and refuse to fill the gas tank, leave the toilet seat up,
+    drain your phone batteries, slap puppies, kick kittens and even give you a
+    wedgie
 
 ![Inefficient System](./images/inefficient_system.png)
 
