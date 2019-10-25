@@ -1,0 +1,44 @@
+## FYI
+This workshop's content is going to eventually find it's way into my nascent
+book tentatively titled _Becoming a 10X Engineer_. Keep that in mind when
+distributing the content...
+
+## Informal and Fun
+This is a _fairly_ informal workshop. Feel free to stop the facilitator to ask
+questions at any time.
+
+Make note that it's _fairly_ informal. Please adhere to unwritten societal rules
+of workplace decorum.
+
+## Keeping on Schedule
+There is a lot of material to cover in 3.5 hours so be ready for an exhilarating
+ride on the knowledge roller coaster. The plan is to play fast and loose with
+the schedule. If time becomes a problem:
+- Some sections may be relegated to self-study
+- Questions may be placed in a "parking lot" and addressed post-facto
+
+## Discussion Questions, Exercises, etc..
+The success of this workshop is highly dependant on participation. Exercises and
+discussion questions will be completed by bands of merry software professionals.
+
+For the purposes of this workshop:
+- Form street gangs of 3-4 people
+- Work with your gang to complete the exercises and discussion questions
+- Give a thumbs to the facilitator when you've completed the exercises
+- Be prepared to articulate your conclusions to everyone in the world (at least
+    the ones attending this workshop)
+    * There are no wrong answers (unless of course it is in disagreement with
+        the facilitator)
+
+## Breaks
+There will be a 15 minute break around the 1/2 way point. Plan your coffee
+intake accordingly.
+
+## Feedback
+Take one of my business cards and provide me with your feedback. If it's good
+stuff, I'll acknowledge you in my book.
+
+Without further ado, let's get right into it!
+
+[[Next ->|Importance of Simplicity]]
+

@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Introduction]]
+- [[Rules of Engagement]]
 - Part X: Level Setting
     * [[Importance of Simplicity]]
 - Part X: Concept of Simplicity
