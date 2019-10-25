@@ -8,6 +8,7 @@
 
 
 
+## In Progress
 - Part X: Concept of Simplicity
     * [[Conveying a Concept]]
     * [[Dreyfus Model]]
@@ -15,7 +16,6 @@
 - Part X: Simplicity Defined
     * [[Conservation of Energy]]
 
-## In Progress
 Part 2: Conceptualizing Simplicity
     * Counterarguments
 - Code as Art
