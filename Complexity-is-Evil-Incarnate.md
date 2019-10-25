@@ -1,3 +1,5 @@
+Complexity even has a logo:
+
 ![Evil Incarnate](./images/evilincarnate_large.jpg)
 
 Complexity has many undesirable side effects:
