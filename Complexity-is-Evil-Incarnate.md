@@ -36,7 +36,7 @@ quote but I'm pretty sure that's what he meant)
 
 > ### Key Concept:
 >
-> Software complexity is a serious dilemma that increases cost, defects, and
+> Unconstrained complexity is a tragedy that increases cost, defects, and
 > employee turnover.
 
 > ### Discussion Question:
