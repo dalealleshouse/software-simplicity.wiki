@@ -16,7 +16,7 @@ Complexity has many undesirable side effects:
 
 It's difficult to quantitatively assess the cost of complexity; however,
 according to _Technical Debt in Large Systems: Understanding the cost of
-complexity_ by Dan Sturtevant;, complexity causes:
+complexity_ by Dan Sturtevant;, complexity results in:
 - 2X increase in cycle time (50% decrease in developer productivity)
 - 310% increase in defect density
 - 10X increase in employee turnover
@@ -29,10 +29,10 @@ complexity_ by Dan Sturtevant;, complexity causes:
 - Malleability is the key to creating code and architectures that evolve over
     time
 
-The most detestable wickedness, the most horrid cruelties, and the greatest
+"The most detestable wickedness, the most horrid cruelties, and the greatest
 miseries, that have afflicted the human race have had their origin in this thing
-called [software complexity] - Thomas Paine (not an exact quote but I'm pretty
-sure that's what he meant)
+called [software complexity]" _The Age of Reason_ by Thomas Paine (not an exact
+quote but I'm pretty sure that's what he meant)
 
 > ### Key Concept:
 >
