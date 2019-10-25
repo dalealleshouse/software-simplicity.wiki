@@ -1,3 +1,5 @@
+![Evil Incarnate](./images/evilincarnate_large.jpg)
+
 Complexity has many undesirable side effects:
 
 - Complex software is _unreliable_
