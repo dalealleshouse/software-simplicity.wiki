@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Introduction]]
-- Part 1: Approach
+- Part 1: Level Setting
+    * [[]]
     * [[Complexity Competency]]
     * [[Workshop Goals]]
 - Part 2: Simplicity Defined
