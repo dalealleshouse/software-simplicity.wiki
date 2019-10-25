@@ -29,4 +29,4 @@ So... go ahead and introduce yourselves already!
 > With everyone's eyes closed (those who peek will be prosecuted to the full
 > extent of the law), hold up one to five fingers indicating your rating.
 
-[[Next ->|Importance-of-Simplcity]]  
+[[Next ->|Importance-of-Simplicity]]  
