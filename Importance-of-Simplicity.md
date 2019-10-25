@@ -44,7 +44,7 @@ dedication and perseverance.
     Bullet_ by Fred Brooks
 - "Simplicity is the most intensely intellectual of the XP values" XP Explained
     by Kent Beck
-- I would have written a shorter letter, but I did not have the time. Blaise
+- "I would have written a shorter letter, but I did not have the time" Blaise
     Pascal (many authors have been attributed with this quote, feel free to pick
     your favorite)
 
