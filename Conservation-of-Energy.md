@@ -8,8 +8,9 @@ boundary and gears represent tools and processes.
 
 ![gear box analogy](./images/ce_analogy.png)
 
-The gear box is show in two dimensions. The learner is encouraged to project the
-concept into three dimensions using the transcendent power of imagination.
+Due to the creator's limited visualization prowess, the gear box is show in two
+dimensions. The learner is encouraged to project the concept into three
+dimensions using the transcendent power of imagination.
 
 If the box is empty, there is a state of maximum entropy; no work is
 accomplished. Gears must be added to bring order to the chaos. Each new gear
