@@ -54,8 +54,8 @@ The goal is to use as few gears as possible to realize the intended purpose
 - A gear deficit = failure to meet goals
 - Superfluous gears = waste and destruction
 
-In case anyone missed it extraneous gears are analogous to accidental complexity
-in a software system. 
+In case anyone missed it: extraneous gears are analogous to accidental
+complexity in a software system. 
 
 > ### Key Concept:
 >
