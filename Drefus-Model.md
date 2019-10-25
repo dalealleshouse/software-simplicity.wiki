@@ -43,9 +43,10 @@ If you want a better understanding of skill acquisition:
 
 > ### Key Concept:
 >
-> Your ability to recognize complexity is limited by your competency. Beginners
-> require explicit rules whereas experts typically operate by intuition. Knowing
-> where you are on the continuum increases your effectiveness.
+> Your ability to recognize complexity is limited by your progression across the
+> Dreyfus model continuum. Beginners require explicit rules whereas experts
+> typically operate by intuition. Knowing where you are on the continuum
+> increases your effectiveness.
 
 > ### Exercise:
 >

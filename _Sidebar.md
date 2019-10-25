@@ -2,7 +2,7 @@
 - [[Introduction]]
 - Part 1: Level Setting
     * [[]]
-    * [[Complexity Competency]]
+    * [[Dreyfus Model]]
     * [[Workshop Goals]]
 - Part 2: Simplicity Defined
     * [[Case for Simplicity]]
