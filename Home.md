@@ -8,15 +8,13 @@ href='https://www.qr-code-generator.com/a1/?ut_source=google_t&ut_medium=cpc&ut_
 
 ```
 if (you.outlook == Optimist)  
-    &nbsp;&nbsp;&nbsp;&nbsp;echo "Welcome to the **Software Simplicity**
-    Workshop"
+    "Welcome to the Software Simplicity Workshop"
 
 if (you.outlook == Pessimist)  
-    &nbsp;&nbsp;&nbsp;&nbsp;echo "Welcome to the **Software Complexity**
-    Workshop"
+    "Welcome to the Software Complexity Workshop"
 
 if (you.shouldBe != Here)  
-    &nbsp;&nbsp;&nbsp;&nbsp;echo "Feel free to sleep for the next couple hours"
+    "Feel free to sleep for the next couple hours"
 ```
 
 On the surface, the concept of software simplicity seems almost benign. However,
