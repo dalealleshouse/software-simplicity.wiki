@@ -15,7 +15,8 @@ The success of this workshop is highly dependant on participation. Exercises and
 discussion questions will be completed by bands of merry software professionals.
 For the purposes of this workshop:
 
-- Form street gangs of 3-4 people
+- Form street gangs of 3-4 people (don't forget to institute elaborate and
+    sadistic enrollment rituals)
 - Work with your gang to complete the exercises and discussion questions
 - Give a thumbs up to the facilitator when you've completed the exercises
 - Be prepared to articulate your conclusions to everyone in the world (at least
