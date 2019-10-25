@@ -20,9 +20,6 @@
 
 
 
-- [[Conveying a Concept]]
-- [[Workshop Goals]]
-
 - [[Complexity Taxonomy]]
     * [[Automated Complexity]]
     * [[Localized Complexity]]
