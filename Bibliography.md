@@ -51,3 +51,5 @@
     (https://www.psychologytoday.com/us/blog/beastly-behavior/201907/why-are-symmetrical-faces-so-attractive)
 - The Power of Myth, Joseph Campbell
     (https://www.amazon.com/dp/B004QZACH6/ref=cm_sw_em_r_mt_dp_U_ZrVSDbM4ZSP2H)
+- The Emperor's Old Clothes, Tony Hoare
+    (https://zoo.cs.yale.edu/classes/cs422/2014/bib/hoare81emperor.pdf)

@@ -6,7 +6,7 @@ Complexity has many undesirable side effects:
     * "I conclude that there are two ways of constructing a software design: One
         way is to make it so simple that there are obviously no deficiencies and
         the other way is to make it so complicated that there are no obvious
-        deficiencies." - Tony Hoare
+        deficiencies." - _The Emperor's Old Clothes_ by Tony Hoare
 - Complex software is _confusing_
     * Increased probability of misuse
     * Increased cycle time
