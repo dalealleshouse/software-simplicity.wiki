@@ -43,6 +43,8 @@ Essentially complexity contrasted with accidentally complexity
 - Accidentally complex code will be difficult to understand until it's
     re-written
 
+![XKCD](./images/xkcd-simplicity.png)
+
 The bifurcation of complexity isn't binary, it's a continuum
 - Accepting some sources of accidental complexity can restrict even greater
     complexity
@@ -57,8 +59,6 @@ In other domains, it's considered common sense to avoid it.
 - Mathematicians often employ naive set theory instead of Zermelo Fraenkel set
     theory in spite of Russel's paradox
 - Nobody uses a semi truck to pick up groceries
-
-![XKCD](./images/xkcd-simplicity.png)
 
 > ### Key Concept:
 >
