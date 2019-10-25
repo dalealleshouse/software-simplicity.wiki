@@ -66,7 +66,7 @@ The natural conclusion is:
 >
 > On some level, software complexity is subjective. However, it is not
 > subjective in the same way art is. Any software construct that does not
-> directly contribute to its utility has **NO VALUE**. The only intrinsic value
-> that code has is the utility it provides to a user.
+> directly contribute to its utility has **NO VALUE**. The only value that code
+> has is the utility it provides to a user.
 
 [[Next ->|Elegance]]

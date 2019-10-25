@@ -6,6 +6,7 @@ href='https://www.qr-code-generator.com/a1/?ut_source=google_t&ut_medium=cpc&ut_
 
 # Software Simplicity/Complexity Workshop
 
+```
 if (you.outlook == Optimist)  
     &nbsp;&nbsp;&nbsp;&nbsp;echo "Welcome to the **Software Simplicity**
     Workshop"
@@ -16,6 +17,7 @@ if (you.outlook == Pessimist)
 
 if (you.shouldBe != Here)  
     &nbsp;&nbsp;&nbsp;&nbsp;echo "Feel free to sleep for the next couple hours"
+```
 
 On the surface, the concept of software simplicity seems almost benign. However,
 complexity remains a cancerous growth that's sucking the lifeblood from our
