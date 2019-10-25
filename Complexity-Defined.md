@@ -8,8 +8,8 @@ complex so my software is complex" (too bad they didn't read the following two
 papers)
 
 Two papers about complexity that every software professional should read:
-- _No Silver Bullet_ by Fred Brooks (1986)
-- _Out of the Tar Pit_ by Ben Moseley and Peter Marks (2006)
+- _No Silver Bullet_ by Fred Brooks
+- _Out of the Tar Pit_ by Ben Moseley and Peter Marks
 
 Fred Brooks introduced the concept of complexity bifurcation. He postulated that
 there are two types: essential and accidental. Ben Moseley and Peter Marks
@@ -27,9 +27,11 @@ expanded the concept.
     * Build processes
     * Frameworks
 
-"Much of the complexity that [a programmer] must master is arbitrary complexity,
-forced without rhyme or reason by the many human institutions and systems to
-which his interfaces must conform." _No Silver Bullet_ by Fred Brooks
+Accidental Complexity is much more common than essential complexity
+- "Much of the complexity that [a programmer] must master is arbitrary
+    complexity, forced without rhyme or reason by the many human institutions
+    and systems to which his interfaces must conform." _No Silver Bullet_ by
+    Fred Brooks
 
 Essentially complex code is different than accidentally complex code
 - Essentially complex code is difficult to understand because the problem domain
