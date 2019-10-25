@@ -48,8 +48,8 @@ dedication and perseverance.
     Pascal (many authors have been attributed with this quote, feel free to pick
     your favorite)
 
-Take heart, dear friends, nothing worth doing is easy and difficulty is
-proportional the reward. Hardship and joy have a osmotic relationship.
+Take heart, dear friends, nothing worth doing; hardship and joy have a osmotic
+relationship.
 - "What if pleasure and displeasure were so tied together that whoever wanted to
     have as much as possible of one must also have as much as possible of the
     other — that whoever wanted to learn to “jubilate up to the heavens” would
