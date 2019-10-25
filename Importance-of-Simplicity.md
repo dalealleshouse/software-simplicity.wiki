@@ -38,7 +38,7 @@ in order to be become a _10X Engineer_**.
 Concisely stated, competency in software simplicity will make you a **highly
 sought after software professional**.
 
-Fair warning: taming the complexity beast is not an easy task. It requires
+**Fair warning**: taming the complexity beast is not an easy task. It requires
 dedication and perseverance.
 - "It's impossible for simplicity to spring from simple thinking" _No Silver
     Bullet_ by Fred Brooks
