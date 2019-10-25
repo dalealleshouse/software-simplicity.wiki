@@ -12,7 +12,7 @@ boundary and gears represent tools and processes.
 show in two dimensions. The learner is encouraged to project the concept into
 three dimensions using the transcendent power of imagination.
 
-Gears transfer their energy between each other to accomplish a task
+Gears transfer their energy between each other to fulfill a purpose
 - With no gears a state of maximum entropy exists 
 - A single gear cannot transfer any energy so nothing is accomplished
 - It takes at least two gears to bring order to the chaos
