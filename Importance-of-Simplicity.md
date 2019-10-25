@@ -19,7 +19,8 @@ Pretty much every software engineering luminary espouses simplicity:
     if you write the code as cleverly as possible, you are, by definition, not
     smart enough to debug it." Brian Kernighan
  
-Personal observations:
+Lets I be accused of the _Appeal to Authority_ fallacy, allow me to add some
+personal observations:
 - Every _enduring_ system that I've ever contributed to was developed with a
     incessant focus on simplicity
 - The most successful engineers I've ever worked with were tenacious advocates
