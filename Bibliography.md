@@ -53,3 +53,5 @@
     (https://www.amazon.com/dp/B004QZACH6/ref=cm_sw_em_r_mt_dp_U_ZrVSDbM4ZSP2H)
 - The Emperor's Old Clothes, Tony Hoare
     (https://zoo.cs.yale.edu/classes/cs422/2014/bib/hoare81emperor.pdf)
+- The Single Responsibility Principal, Clean Code: SOLID Principles, Episode 9,
+    Robert Martin (https://cleancoders.com/video-details/clean-code-episode-9)
