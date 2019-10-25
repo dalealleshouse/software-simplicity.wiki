@@ -27,7 +27,7 @@ expanded the concept.
     * Build processes
     * Frameworks
 
-Accidental Complexity is much more common than essential complexity
+Accidental Complexity is far more prevalent than essential complexity
 - "Much of the complexity that [a programmer] must master is arbitrary
     complexity, forced without rhyme or reason by the many human institutions
     and systems to which his interfaces must conform." _No Silver Bullet_ by
