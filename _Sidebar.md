@@ -11,9 +11,9 @@
 - [[Intermission]]
 - Holistic View of Complexity
     * [[Complexity Taxonomy]]
-        - [[Automated Complexity]]
-        - [[Localized Complexity]]
-        - [[System Complexity]]
+        - [[Automated|Automated Complexity]]
+        - [[Localized|Localized Complexity]]
+        - [[System|System Complexity]]
 
 
 
