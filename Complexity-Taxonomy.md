@@ -9,6 +9,9 @@ Presetting The Alleshouse Software Complexity Taxonomy
 > 1. Drink the Alleshouse Software Complexity Taxonomy Kool-Aid (mmmmmm, good
 >    stuff) and embrace the burgeoning religion.
 
+Alleshouse Software Complexity Taxonomy
+![Alleshouse Software Complexity Taxonomy](./images/taxonomy.png)
+
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
     * "characterized by comprehension of the parts of something as intimately
@@ -18,6 +21,7 @@ The taxonomy was designed for two specific purposes
         into the concept as a whole
 - Act as a forcing function to move adherents along the Dreyfus model continuum
 
+There are three 
 1. Automated Complexity
 1. Localized Complexity
 1. System Complexity
