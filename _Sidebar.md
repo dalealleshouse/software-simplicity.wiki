@@ -9,11 +9,10 @@
     * [[Subjectivity]]
     * [[Dreyfus Model]]
 - [[Intermission]]
-- Holistic View of Complexity
-    * [[Complexity Taxonomy]]
-        - [[Automated|Automated Complexity]]
-        - [[Localized|Localized Complexity]]
-        - [[System|System Complexity]]
+- [[Complexity Taxonomy]]
+    * [[Automated|Automated Complexity]]
+    * [[Localized|Localized Complexity]]
+    * [[System|System Complexity]]
 
 
 
