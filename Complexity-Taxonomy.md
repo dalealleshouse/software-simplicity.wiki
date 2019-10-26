@@ -72,7 +72,8 @@ commitment for mastery
 >       ```
 > 1. Complicated constructors
 >       ``` JavaScript
->       const dep1 = new SuperService(new KindaUsefulService(), new BarelyUsefulService());
+>       const dep1 = new SuperService(new KindaUsefulService(), 
+>                                       new BarelyUsefulService());
 >       const superUseful = new SuperUseful(dep1, new KindaUselessService());
 >       ```
 
