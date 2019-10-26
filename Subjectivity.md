@@ -12,6 +12,8 @@ mean it's completely subjective?
     * Too many choices cause anxiety _Paradox of Choice_ by Barry Schwartz
     * e.g. "Exercises in Programming Style" by Cristina Videira Lopes shows how
         to write a valid program using 33 different styles in Python
+- If complexity is completely subjective, how is it any different from
+    gnosticism?
 - The real question is, just how subjective is it?
 
 ### Subjectivity Continuum
@@ -19,12 +21,12 @@ mean it's completely subjective?
 
 > ### Discussion Question
 >
-> Before reading ahead, where would you place software on the subjectivity
-> continuum shown above?
+> Before reading ahead, where would you place software complexity on the
+> subjectivity continuum shown above?
 
 ### Is software complexity a science?
 - "The word "science" is derived from the Latin word scientia, which is
-    knowledge based on demonstrable and reproducible data" Miriam Webster
+    knowledge based on demonstrable and reproducible data" Merriam-Webster
     Dictionary
     * Those prescribing to the postmodernist view of philosophy will take
         exception to this definition, but at least for the purposes of this
@@ -43,52 +45,53 @@ mean it's completely subjective?
         which to compare?" _The Psychology of Computer Programming_ by Gerald
         Weinberg
 
+**Final prognosis**: Although there are a few sources of demonstrable and
+reproducible data, it would be difficult to categorize software complexity as a
+science. Generally, we are forced to identify complexity the same way Justice
+Potter identifies pornography: "I know it when I see it".
+
 ### Is software complexity an art?
-- There are a litany of sources that claim software engineering is an art
-- 
-
-
-
-
-
-We are forced to identify complexity the same way Justice Potter identifies
-pornography: "I know it when I see it".
-- The result is attitudes reassembling gnosticism and arguments based on
-    ascetics (FYI ascetics is a fascinating branch of philosophy)
-    * Which of these is the least complex?
- 
-It's reminiscent of one of the one of the great debates in philosophy: the
-existence of objective truth
-- Desecrates conception of solipsism denied absolute knowledge of anything
-    outside of one's own mind
-- Kant postulated that it's impossible to perceive objects in the world with
-    subjectivity because the perceiving subject filters the object through their
-    senses
-- The philosophy of scientism teaches that the scientific method is sufficient
-    to overcome one's biases and arrive at objective truth
-- Nietzsche denies the existence of truth at all, there are actually multiple
-    truths depending on perspective
-- Husserl  points out that math represents objective truth so it much exist. One
-    plus one is two regardless of how it is encountered
-
-The question remains, is complexity completely subjective? Many people say
-software engineering is an art and art is completely subjective. 
-
-It's true that code and art share many qualities; however, there is a
-elephantine difference: **art has intrinsic value in and of itself**. 
-- In _Critique of Judgment_, Kant said that art, particularly beautiful art, is
-    purposiveness without purpose.
-    * Software most definitely has a purpose!
-- Art has many properties that code does not
+- "Art, particularly beautiful art, is purposiveness without purpose" _Critique
+    of Judgment_, Immanuel Kant 
+- The departure between art and software
+    * **art has intrinsic value in and of itself** 
+    * **software's only value is the utility it provides to users**
+- Art has many purposes that software does not
     * Invoke emotions
     * Illuminate societal attitudes
     * Convey political perspectives
-- The only intrinsic value that code has is the utility it provides to a user.
+- Many sources place a high degree of value on ascetics (a absolutely
+    fascinating branch of philosophy) in software which seems to imply a shared
+    kinship with art.
 - For a full treatment of this topic, read _Geek Sublime: The Beauty of Code,
     the Code of Beauty_ by Vikram Chandra
 
+**Final prognosis**: There are very few similarities between art and software
+complexity. The divergence between the two is in where the value lies. Art has
+intrinsic value in and of itself whereas the only value software has is the
+utility it provides to users.
+
+### Is software complexity a craft?
+- A craftsman is defined as "one who creates or performs with skill or dexterity
+    especially in the manual arts" Merriam-Webster Dictionary
+- Craft seems accurate because I'm positive I've seen code that looked like it
+    was created by a kindergartner in art class...
+- Craft sits somewhere between the two extremes
+    * Utilizes as much data as possible
+    * Makes qualitative judgements based on observations
+    * Commitment to ascetics
+- Craftsmanship requires **skill earned through experience** (more on this
+    later)
+
+**Final Prognosis**: Software complexity has more in common with craftsmanship
+than either art or science. 
+
+![Complexity Subjectivity](./images/complexity-subjectivity.png)
 
 
+
+The question remains, is complexity completely subjective? Many people say
+software engineering is an art and art is completely subjective. 
 
 Simplicity is a craft, not an art
 
