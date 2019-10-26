@@ -41,47 +41,45 @@ call it a holy grail). The subject is WAY too arcane to give it justice here.
     circles, they are a recondite concept in practice (outside of cyclomatic
     complexity)
     * Don't interpret this as a value judgement
-- For a full treatment of this topic, please read _Software complexity: Measures
+- For a full treatment of this topic, please read _Software Complexity: Measures
     and Methods_ by Horst Zuse
 
+Automated Complexity measures are **EASY and IMPORTANT**; ignore them at your
+own peril.
+- Encourage behaviors such as (non-exhaustive):
+    * Simple logic
+    * Small functions
+    * Modular design
+- The **ONLY** complexity mitigation technique that is backed by actual
+    empirical data.
+    * _Software Defect Prevention Using McCabe's Complexity Metric_ by William
+        T. Ward found "64% statistical correlation between cyclomatic complexity
+        and defect density"
 
+Automated complexity metrics have a dark side. 
+- It's **never** favorable to dogmatically enforce a target complexity metric
+    * Control Theory 101: never place pressure directly on a measure point
+    * Goodhart's Law: "Any observed statistical regularity will tend to
+        collapse once pressure is placed upon it for control purposes" (More
+        concisely, when a measure becomes a target, it ceases to be a good
+        measure)
+   * Perverse Incentives: A term common in both game theory and system theory.
+       When enforcing a measurable target, people will find ways to meet them
+       that you didn't intent resulting in the opposite of the desired behavior.
+   * To sum it up, it's fairly easy to "game" complexity metrics
+- Can never access cognitive complexity (complexity as perceived by humans)
+    - Variable naming, proper decomposition, readability, superfluous features,
+        etc..
+- It may be necessarily to increase an automated complexity measure in order to
+    decrease local or global complexity
 
-
-
-
-Most controversial of all complexity mitigation techniques. However, its' the
-**ONLY** technique that is backed by actual empirical data.
-- _Software Defect Prevention Using McCabe's Complexity Metric_ by William T.
-    Ward found "64% statistical correlation between cyclomatic complexity and
-    defect density"
-
-Automated Complexity measures are easy and IMPORTANT. Ignore them at your own
-peril. They encourage things like (non-exhaustive):
-- Simple logic
-- Small functions
-- Modular design
-
-
-
-
-
-
-Automated measure are not perfect. There are some shortcomings because they:
-- Gameable
-- Overly focused on Algorithmic Complexity
-- Can not access how easy software is for a human to understand.
-
-On the down side, in spite of the many advantages, automated measures can never
-truly access how easy software is for a human to understand. Algorithmic
-complexity doesn't access even simple things such as meaningful variable names.
-Additionally, 
-Therefore, it's never a good idea to impose oppressive controls based on
-automated complexity measures.
+**Official Recommendation**: Use automated complexity measures as "canary
+metrics" to guide your complexity mitigation endeavors.
 
 > Key Concept:
 >
-> It is possible to game automated complexity measurements. Additionally, lower
-> complexity measures don't necessarily equate to lower perceived complexity.
-> However, they are an excellent "canary" metric.
+> Imposing draconian controls around automated complexity measures will likely
+> induce unintended behavior. However, employing them as "canary metrics" can
+> greatly reduce the complexity of the code base.
 
 [[Next ->|Localized Complexity]]
