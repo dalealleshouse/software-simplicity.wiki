@@ -50,7 +50,7 @@ commitment for mastery
 > one complexity classification to reduce it in another.
 
 > ### Quiz
-
+>
 > Specify where each source of complexity falls in the Alleshouse Complexity
 > Taxonomy
 >
@@ -75,6 +75,20 @@ commitment for mastery
 >       const dep1 = new SuperService(new KindaUsefulService(), 
 >                                       new BarelyUsefulService());
 >       const superUseful = new SuperUseful(dep1, new KindaUselessService());
+>       ```
+> 1. Poorly named methods
+>       ``` JavaScript
+>       class MonkeyPunch {
+>           // Seriously, what kind of name is this?
+>           public doSomethingIntersting(data) {
+>               ...
+>           }
+
+>           // I know they are arguments, 
+>           public doItNow(argument1, argument2) {
+>               ...
+>           }
+>       }
 >       ```
 
 [[Next ->|Automated Complexity]]
