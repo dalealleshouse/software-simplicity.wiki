@@ -31,7 +31,7 @@ The taxonomy maps cleanly to the Dreyfus Model
  
 ![Taxonomy Dreyfus Overlay](./images/taxonomy_dreyfus_overlay.png)
 
-The taxonomy classifications are not a hierarchy
+The taxonomy classifications do **not** form a hierarchy
 - A decrease in local complexity may lead to an increase in global complexity
 - Often times, trade off are necessary
 
