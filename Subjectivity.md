@@ -14,7 +14,8 @@ mean it's completely subjective?
         to write a valid program using 33 different styles in Python
 - If complexity is completely subjective, how is it any different from
     gnosticism?
-- The real question is, just how subjective is it?
+
+The real question is, just how subjective is it?
 
 ### Subjectivity Continuum
 ![Subjectivity Continuum](./images/subjectivity.png)
