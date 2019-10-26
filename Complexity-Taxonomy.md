@@ -1,7 +1,7 @@
 Presetting The Alleshouse Software Complexity Taxonomy
 
 > ### Exercises
-
+>
 > 1. Spontaneous break into uproarious applause and fits of elation to celebrate
 >    the beautiful elegance of this seminal taxonomy that will surely solve all
 >    the world's problems.
