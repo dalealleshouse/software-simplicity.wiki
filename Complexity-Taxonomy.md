@@ -89,22 +89,30 @@ commitment for mastery
 >
 >    **Global Complexity**: Complicated constructors often lower local
 >    complexity because they make testing easier. From a global perspective,
->    they make it difficult to consume modules.
+>    they make it difficult to consume.
 >    </details>
 >
-> 1. Poorly named methods
+> 1. Poorly named variables
 >       ``` JavaScript
 >       class MonkeyPunch {
 >           // Seriously, what kind of name is this?
->           public doSomethingIntersting(data) {
->               ...
->           }
+>           var somethingIntersting;
 >
->           // I know they are arguments, 
+>           // I know they are arguments!?!? What is the purpose?
 >           public doItNow(argument1, argument2) {
 >               ...
 >           }
 >       }
 >       ```
+>
+>    <details>
+>        <summary>Answer</summary>
+>
+>    **Local Complexity**: Poorly named variables make it nearly impossible to
+>    infer the original author's intention without thoroughly reading the code.
+>
+>    You get a half point if chose Global complexity because poor _method_ names
+>    is an interface design concern.
+>    </details>
 
 [[Next ->|Automated Complexity]]
