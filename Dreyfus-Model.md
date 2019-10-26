@@ -1,5 +1,5 @@
 The previous section postulated that your ability to combat complexity is
-proportional to you level of skill you possess. This section provides insight on
+proportional to the level of skill you possess. This section provides insight on
 recognizing your skill level.
 
 ![The Dreyfus Model](./images/The-Dreyfus-Model.jpg)
