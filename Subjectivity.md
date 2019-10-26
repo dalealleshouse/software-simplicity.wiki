@@ -47,7 +47,7 @@ question remains, just how subjective is it?
         which to compare?" _The Psychology of Computer Programming_ by Gerald
         Weinberg
 
-**Final Final prognosis**: Although there are a few sources of demonstrable and
+**Final prognosis**: Although there are a few sources of demonstrable and
 reproducible data, it would be difficult to categorize software complexity as a
 science. Generally, we are forced to identify complexity the same way Justice
 Potter identifies pornography: "I know it when I see it".
@@ -68,7 +68,7 @@ Potter identifies pornography: "I know it when I see it".
 - For a full treatment of this topic, read _Geek Sublime: The Beauty of Code,
     the Code of Beauty_ by Vikram Chandra
 
-**Final Final Final prognosis**: There are very few similarities between art and
+**Final Final prognosis**: There are very few similarities between art and
 software complexity. The divergence between the two is in where the value lies.
 Art has intrinsic value in and of itself whereas the only value software has is
 the utility it provides to users.
@@ -88,8 +88,8 @@ the utility it provides to users.
 - For a full treatment of the topic, read _The Software Craftsman:
     Professionalism, Pragmatism, Pride_ by Sandro Mancuso
 
-**Final Prognosis**: Software complexity has more in common with craftsmanship
-than either art or science. 
+**Final Final Final Prognosis**: Software complexity has more in common with
+craftsmanship than either art or science. 
 
 ![Complexity Subjectivity](./images/complexity_subjectivity.png)
 
