@@ -3,7 +3,6 @@ Complexity even has a logo:
 ![Evil Incarnate](./images/evilincarnate_large.jpg)
 
 Complexity has many undesirable side effects:
-
 - Complex software is _unreliable_
     * "Bugs most commonly come from somebody's failure to reduce complexity"
         _Understanding Software_ by Max Kanat-Alexander

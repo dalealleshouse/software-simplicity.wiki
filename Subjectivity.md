@@ -1,3 +1,22 @@
+It was stated earlier that simplicity is a _philosophical concept_, does that
+mean it's completely subjective?
+- There is no denying that there is subjective component. For instance, which of
+    the following is least complex?
+    ``` javascript
+    var answer = 1 + 1;
+    vs.
+    var answer = add(1, 1);
+    ```
+- The real question is, just how subjective is it?
+
+> ### Exercise
+>
+> Where does software belong on the subjectivity continuum?
+> ![Subjectivity Continuum](./images/subjectivity.png)
+
+
+
+
 _Simplicity_ and _complexity_ are subjective on some level. Without any standard
 and repeatable means of accessing the virtue of a software system, it's open to
 interpretation.
@@ -22,11 +41,6 @@ pornography: "I know it when I see it".
 - The result is attitudes reassembling gnosticism and arguments based on
     ascetics (FYI ascetics is a fascinating branch of philosophy)
     * Which of these is the least complex?
-    ``` javascript
-    var answer = 1 + 1;
-    vs.
-    var answer = add(1, 1);
-    ```
  
 It's reminiscent of one of the one of the great debates in philosophy: the
 existence of objective truth
