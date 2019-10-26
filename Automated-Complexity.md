@@ -7,9 +7,11 @@ The most popular automated complexity metric is Cyclomatic Complexity
     Measure_
 - Code is modeled as a graph where a Node = computation and an Edge = transfer
     of control
+    * Complexity (M)
+    * Number of edges (E)
+    * Number of nodes (N)
     * ![Cyclomatic
         Complexity](https://latex.codecogs.com/gif.latex?M=E-N&plus;2)
-    * Complexity = (number of edges) - (number of nodes) + 2
 - The most common accepted Cyclomatic Complexity limit is 10, but it's just a
     guideline
     * For those fascinated by Psychology, look up _The Magic Number 7, Plus or
