@@ -73,9 +73,9 @@ commitment for mastery
 >
 >    <details>
 >        <summary>Answer</summary>
->    
->    Automated Complexity: This is the type of complexity that a algorithm can
->    identify
+>
+>    **Automated Complexity**: This is the type of complexity that a algorithm
+>    can identify
 >    </details>
 >
 > 1. Complicated constructors
@@ -86,10 +86,10 @@ commitment for mastery
 >       ```
 >    <details>
 >        <summary>Answer</summary>
->    
->    Global Complexity: Complicated constructors often lower local complexity
->    because they make testing easier. From a global perspective, they make it
->    difficult to consume modules.
+>
+>    **Global Complexity**: Complicated constructors often lower local
+>    complexity because they make testing easier. From a global perspective,
+>    they make it difficult to consume modules.
 >    </details>
 >
 > 1. Poorly named methods
