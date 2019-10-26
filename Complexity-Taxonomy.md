@@ -10,8 +10,8 @@
 > 1. Drink the _Alleshouse Software Complexity Taxonomy_ Kool-Aid (mmmmmm, good
 >    stuff) and embrace the burgeoning religion.
 
-A more comprehensive exploration of each classification in the taxonomy is coming
-posthaste. 
+A more comprehensive exploration of each classification in the taxonomy is
+coming posthaste. 
 
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
@@ -22,18 +22,18 @@ The taxonomy was designed for two specific purposes
         insight into the concept as a whole
 - Act as a forcing function to move adherents along the Dreyfus model continuum
 
+The taxonomy maps cleanly to the Dreyfus Model
+- Novices can apply _automated complexity_ mitigation techniques with little to
+    no training but will struggle with the other two
+- Advanced beginner - competent practitioners can apply _local complexity_
+    mitigation techniques but struggle with global complexity
+- _Global complexity_  mitigation requires competent - expert practitioners
+ 
+![Taxonomy Dreyfus Overlay](./images/taxonomy_dreyfus_overlay.png)
+
 The taxonomy classifications are not a hierarchy
 - A decrease in local complexity may lead to an increase in global complexity
 - Often times, trade off are necessary
-
-The taxonomy maps fairly cleanly to the Dreyfus Model
-- Novices can apply _automated complexity_ mitigation techniques with little to
-    no training but will struggle with the other two
-- Advanced Beginner - Competent practitioners can apply _local complexity_
-    mitigation but struggle effectively
-- _Global complexity_  mitigation requires Competent - Expert practitioners
- 
-![Taxonomy Dreyfus Overlay](./images/taxonomy_dreyfus_overlay.png)
 
 ![Complexity Comprehension Levels](./images/complexity-comprehension.png)
 
