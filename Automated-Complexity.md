@@ -82,4 +82,4 @@ metrics" to guide your complexity mitigation endeavors.
 > induce unintended behavior. However, employing them as "canary metrics" can
 > greatly reduce the complexity of the code base.
 
-[[Next ->|Localized Complexity]]
+[[Next ->|Local Complexity]]
