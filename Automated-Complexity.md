@@ -2,13 +2,13 @@ There are amazing algorithms that are capable of identifying complexity via
 static code analysis. This is the easiest type of complexity to mitigate.
 
 Cyclomatic Complexity 
-- First introduced in 1976 by Thomas J. McCabe in seminal paper *A Complexity
-    Measure*
+- First introduced in 1976 by Thomas J. McCabe in seminal paper _A Complexity
+    Measure_
 - Code is modeled as a graph where a Node = computation and an Edge = transfer
     of control
     * ![Cyclomatic
         Complexity](https://latex.codecogs.com/gif.latex?M=E-N&plus;2)
-        (Complexity = (number of edges) - (number of nodes) + 2)
+    * Complexity = (number of edges) - (number of nodes) + 2
 - The most common accepted limit is 10, but it's just a guideline
     * For those fascinated by Psychology, look up *The Magic Number 7, Plus or
         Minus Two* for some insight into that number
