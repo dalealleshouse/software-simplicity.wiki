@@ -10,8 +10,9 @@ Cyclomatic Complexity
         Complexity](https://latex.codecogs.com/gif.latex?M=E-N&plus;2)
     * Complexity = (number of edges) - (number of nodes) + 2
 - The most common accepted limit is 10, but it's just a guideline
-    * For those fascinated by Psychology, look up *The Magic Number 7, Plus or
-        Minus Two* for some insight into that number
+    * For those fascinated by Psychology, look up _The Magic Number 7, Plus or
+        Minus Two_ that was published in the Psychological Review for some
+        insight into that number
 - Many attempts to improve:
     * LCOM4
     * NPath
@@ -21,6 +22,13 @@ Coupling is another popular automated complexity measure
 - Afferent Coupling (Ca) = number of incoming references
 - Efferent Coupling (Ce) = number of outgoing references
 - Instability (I) = ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I=\frac{Ce}{Ce&plus;Ca})
+
+There are many more which fall outside the purview of this workshop
+- Branching complexity (Sneed Metric)
+- Data access complexity (Card Metric)
+- Data complexity (Chapin Metric)
+- Data flow complexity (Elshof Metric)
+- Decisional complexity (McClure Metric)
 
 Measuring software complexity is an ongoing academic pursuit (some would even
 call it a holy grail). The subject is WAY to deep to give it justice here.
