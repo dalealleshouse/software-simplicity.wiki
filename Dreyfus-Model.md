@@ -6,6 +6,8 @@ recognizing your skill level.
 
 The Dreyfus Model as applied to software complexity
 - At the novice-beginner level, developers require recipes or specific rules
+    * Recall that complexity defies codification, so recipes aren't really an
+        option
 - At the competent-proficient level, developers can recognize complexity based
     on context. They recognize the grey area where recipes are insufficient.
 - At the expert level, developers recognize complexity by intuition and often
