@@ -70,6 +70,13 @@ commitment for mastery
 >          }
 >       }
 >       ```
+> <details>
+>     <summary>Answer</summary>
+> 
+> Automated Complexity: This is the type of complexity that a algorithm can
+> identify
+> </details>
+>
 > 1. Complicated constructors
 >       ``` JavaScript
 >       const dep1 = new SuperService(new KindaUsefulService(), 
@@ -83,7 +90,7 @@ commitment for mastery
 >           public doSomethingIntersting(data) {
 >               ...
 >           }
-
+>
 >           // I know they are arguments, 
 >           public doItNow(argument1, argument2) {
 >               ...
