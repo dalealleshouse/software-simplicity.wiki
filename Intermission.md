@@ -1,5 +1,5 @@
 ![Intermission](images/intermission.jpg)
 
-### All together, let's sing _Let's All Go to the Lobby_
+![Let's All Go To The Lobby Sheet Music](./images/lobby_song.png)
 
 [[Next ->|Complexity Taxonomy]]
