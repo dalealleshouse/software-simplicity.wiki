@@ -9,10 +9,12 @@ mean it's completely subjective?
     ```
 - The real question is, just how subjective is it?
 
-> ### Exercise
+### Subjectivity Continuum
+![Subjectivity Continuum](./images/subjectivity.png)
+
+> ### Discussion Question
 >
-> Where does software belong on the subjectivity continuum?
-> ![Subjectivity Continuum](./images/subjectivity.png)
+> Where would you place software on the subjectivity continuum shown above?
 
 
 
