@@ -10,6 +10,9 @@
 > 1. Drink the _Alleshouse Software Complexity Taxonomy_ Kool-Aid (mmmmmm, good
 >    stuff) and embrace the burgeoning religion.
 
+A more comprehensive exploration of each component in the taxonomy is coming
+posthaste. 
+
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
     * "characterized by comprehension of the parts of something as intimately
@@ -19,12 +22,18 @@ The taxonomy was designed for two specific purposes
         into the concept as a whole
 - Act as a forcing function to move adherents along the Dreyfus model continuum
 
-There are three 
-1. Automated Complexity
-1. Localized Complexity
-1. System Complexity
+The taxonomy components are not a hierarchy
+- This not a hierarchy. A decrease in local complexity may lead to an increase
+    in global complexity
+- Often times, trade off are necessary
+
+The taxonomy maps fairly cleanly to the Dreyfus Model
+- Novices can apply _automated complexity_ mitigation techniques with little to
+    no training but will struggle with the other two
+- Advanced Beginner - Competent practitioners can apply _local complexity_
+    mitigation but struggle effectively
+- _Global complexity_  mitigation requires Competent - Expert practitioners
 
 ![Complexity Comprehension Levels](./images/complexity-comprehension.png)
-
 
 [[Next ->|Automated Complexity]]
