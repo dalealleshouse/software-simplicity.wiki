@@ -35,7 +35,8 @@ The taxonomy classifications are not a hierarchy
 - A decrease in local complexity may lead to an increase in global complexity
 - Often times, trade off are necessary
 
-Each successive classification in the taxonomy can takes longer to master
+Each successive classification in the taxonomy requires a greater time
+commitment for mastery
 - Automated Complexity - mastery in weeks
 - Local Complexity - mastery in months
 - Global Complexity - mastery in years
