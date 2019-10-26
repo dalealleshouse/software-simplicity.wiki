@@ -59,3 +59,5 @@
     (https://www.amazon.com/dp/B002GYWP2E/ref=cm_sw_em_r_mt_dp_U_a91SDb65DRWVJ)
 - The Software Craftsman: Professionalism, Pragmatism, Pride, Sandro Mancuso
     (https://www.amazon.com/dp/0134052501/ref=cm_sw_em_r_mt_dp_U_W6fTDb75J6DY4)
+- Pragmatic Thinking and Learning: Refactor Your Wetware, Andy Hunt
+    (https://www.amazon.com/dp/B00A32NYYE/ref=cm_sw_em_r_mt_dp_U_H1gTDb1ZS4BKW)

@@ -21,7 +21,7 @@ It's possible to draw the same parallels using Bloom's taxonomy if you prefer
 that abstraction
 
 The Dreyfus model does not have a normal distribution.
-- Experts make up from 1-5% of the population
+- Experts make up from 1-3% of the population
 - 70-80% of the population fall between beginner and competent
 
 ![Dreyfus Model Distribution](./images/dreyfus-dist.png)
@@ -37,11 +37,16 @@ achieving expertise requires 10 years of **deliberate practice**
 For a full treatment of the Dreyfus Model:
 - _A Five-Stage Model of the Mental Activities Involved in Directed Skill
     Acquisition_ by Stuart Dreyfus and Hubert Dreyfus
-- Chapter 2 of _Pragmatic Thinking and Learning_ by Andy Hunt
+- Chapter 2 of _Pragmatic Thinking and Learning: Refactor Your Wetware_ by Andy
+    Hunt
 
 If you want a better understanding of skill acquisition:
 - _The Cambridge Handbook of Expertise and Expert Performance_ by K. Anders
     Ericsson, et al
+
+For a more accessible source, try this excellent blog post:
+- _The Step-by-Step Guide to Go From Novice to Expert in Any Skill_ by Nat
+    Eliason
 
 > ### Key Concept:
 >
@@ -52,7 +57,10 @@ If you want a better understanding of skill acquisition:
 
 > ### Exercise:
 >
-> Take a few minutes to access your place on the Dreyfus model continuum. You do
-> not need to share your conclusion with anyone else.
+> Take a few minutes to access your place on the Dreyfus model continuum using
+> the flow cart below (chart shamelessly copied from Nat Eliason). You do not
+> need to share your conclusion with anyone else if you do not want to.
+> ![Dreyfus Flow Chart](./images/dreyfus_flow_chart.png)
+
 
 [[Next ->|Intermission]]
