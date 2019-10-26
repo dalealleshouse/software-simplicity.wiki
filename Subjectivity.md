@@ -15,7 +15,8 @@ mean it's completely subjective?
 - If complexity is completely subjective, how is it any different from
     gnosticism?
 
-The real question is, just how subjective is it?
+It's established that there is a subjective aspect to software complexity; the
+question remains, just how subjective is it?
 
 ### Subjectivity Continuum
 ![Subjectivity Continuum](./images/subjectivity.png)
