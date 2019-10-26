@@ -86,7 +86,7 @@ utility it provides to users.
 **Final Prognosis**: Software complexity has more in common with craftsmanship
 than either art or science. 
 
-![Complexity Subjectivity](./images/complexity-subjectivity.png)
+![Complexity Subjectivity](./images/complexity_subjectivity.png)
 
 
 
