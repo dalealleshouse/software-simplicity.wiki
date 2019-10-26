@@ -11,8 +11,8 @@
 - [[Intermission]]
 - [[Complexity Taxonomy]]
     * [[Automated Complexity]]
-    * [[Localized Complexity]]
-    * [[System Complexity]]
+    * [[Local Complexity]]
+    * [[Global Complexity]]
 
 
 
