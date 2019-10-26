@@ -22,7 +22,7 @@ The most popular automated complexity metric is Cyclomatic Complexity
     * NPath
     * etc...
 
-Coupling is another popular automated complexity measure
+Coupling is a popular automated complexity measure for architectures
 - Instability (I)
 - Afferent Coupling (Ca) = number of incoming references
 - Efferent Coupling (Ce) = number of outgoing references
