@@ -6,6 +6,7 @@
 - [[Conservation of Energy]]
 - [[Complexity is Evil Incarnate]]
 - [[Subjectivity]]
+- [[Intermission]]
 - [[Dreyfus Model]]
 
 

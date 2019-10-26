@@ -119,10 +119,10 @@ philosophy: the existence of objective truth
 > complexity requires a data aware pragmatic approach with an empathises on
 > ascetics. Mastering a craft requires skill.
 
-> ### Discussion Question
+> ### Crafts
 >
 > Using construction paper, crayons, barbed wire, concrete, natural herbs,
 > iowaska, latex, aardvarks, breakfast cereal, and glue craft a software
 > complexity diorama that captures the very essence of the concept.
 
-[[Next ->|Dreyfus Model]]
+[[Next ->|Intermission]]
