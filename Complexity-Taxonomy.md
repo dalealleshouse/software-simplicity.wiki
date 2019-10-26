@@ -55,20 +55,20 @@ commitment for mastery
 > Taxonomy
 >
 > 1. Excessive branching
->   ``` JavaScript
->   if(foo) {
->       if (bar) {
->          if (fizz && buzz) {
->              console.log("Fizz Buzz");
->          } else if (fizz and !buzz) {
->              console.log("Fizz");
->          } else if (!fizz and buzz) {
->              console.log("Buzz");
->          } else {
->              console.log("Not Fizz or Buzz");
+>       ``` JavaScript
+>       if(foo) {
+>           if (bar) {
+>              if (fizz && buzz) {
+>                  console.log("Fizz Buzz");
+>              } else if (fizz and !buzz) {
+>                  console.log("Fizz");
+>              } else if (!fizz and buzz) {
+>                  console.log("Buzz");
+>              } else {
+>                  console.log("Not Fizz or Buzz");
+>              }
 >          }
->      }
->   }
->   ```
+>       }
+>       ```
 
 [[Next ->|Automated Complexity]]
