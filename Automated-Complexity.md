@@ -63,9 +63,9 @@ Automated complexity metrics have a dark side.
         collapse once pressure is placed upon it for control purposes" (More
         concisely, when a measure becomes a target, it ceases to be a good
         measure)
-   * Perverse Incentives: A term common in both game theory and system theory.
-       When enforcing a measurable target, people will find ways to meet them
-       that you didn't intent resulting in the opposite of the desired behavior.
+   * Perverse Incentives (concept common in both game and system theory):
+       Enforcing a measurable target often results in unintended consequences
+       because people tend to find "creative" methods for forcing results
    * To sum it up, it's fairly easy to "game" complexity metrics
 - Can never access cognitive complexity (complexity as perceived by humans)
     - Variable naming, proper decomposition, readability, superfluous features,
