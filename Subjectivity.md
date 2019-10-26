@@ -7,6 +7,11 @@ mean it's completely subjective?
     vs.
     var answer = add(1, 1);
     ```
+- For any given code you want to write, there are likely multiple way to write
+    it, and not a lot of wisdom about which one to choose.
+    * Too many choices cause anxiety _Paradox of Choice_ by Barry Schwartz
+    * e.g. "Exercises in Programming Style" by Cristina Videira Lopes shows how
+        to write a valid program using 33 different styles in Python
 - The real question is, just how subjective is it?
 
 ### Subjectivity Continuum
@@ -14,7 +19,29 @@ mean it's completely subjective?
 
 > ### Discussion Question
 >
-> Where would you place software on the subjectivity continuum shown above?
+> Before reading ahead, where would you place software on the subjectivity
+> continuum shown above?
+
+Is software complexity a science?
+- "The word "science" is derived from the Latin word scientia, which is
+    knowledge based on demonstrable and reproducible data" Miriam Webster
+    Dictionary
+    * Those prescribing to the postmodernist view of philosophy will take
+        exception to this definition, but at least for the purposes of this
+        workshop let's assume it's accurate.
+- Is there "demonstrable and reproducible data" for complexity?
+    * Complexity measures such as cyclomatic complexity exist; however, they
+        only tell part of the story (more on this later in the workshop)
+    * "One of the tragedies of software engineering is that, in industry at
+        least, we've successfully avoided the metrics-based quality revolution
+        that transformed manufacturing." _Taming Complexity_ by Jack Ganssle
+    * "We shall be hampered by our inability to measure the goodness of programs
+        on an absolute scale. But can we perhaps measure them on a relative
+        scale—can we say that program A is better or worse than program B?
+        Unfortunately, we will generally not even be able to do that, for
+        several reasons. First of all, when is there ever another program with
+        which to compare?" _The Psychology of Computer Programming_ by Gerald
+        Weinberg
 
 
 
@@ -22,21 +49,6 @@ mean it's completely subjective?
 _Simplicity_ and _complexity_ are subjective on some level. Without any standard
 and repeatable means of accessing the virtue of a software system, it's open to
 interpretation.
-- "One of the tragedies of software engineering is that, in industry at least,
-    we've successfully avoided the metrics-based quality revolution that
-    transformed manufacturing." - Jack Ganssle
-- "We shall be hampered by our inability to measure the goodness of programs on
-    an absolute scale. But can we perhaps measure them on a relative scale—can
-    we say that program A is better or worse than program B? Unfortunately, we
-    will generally not even be able to do that, for several reasons. First of
-    all, when is there ever another program with which to compare?" - Gerald
-    Weinberg
-- For any given code you want to write, there are likely multiple way to write
-    it, and not a lot of wisdom about which one to choose.
-    * _Paradox of Choice_ by Barry Schwartz - more choices do not make us
-        happier
-    * e.g. "Exercises in Programming Style" by Cristina Videira Lopes shows how
-        to write a valid program using 33 different styles in Python
 
 We are forced to identify complexity the same way Justice Potter identifies
 pornography: "I know it when I see it".
