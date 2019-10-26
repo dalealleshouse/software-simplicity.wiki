@@ -32,6 +32,8 @@ The taxonomy maps fairly cleanly to the Dreyfus Model
 - Advanced Beginner - Competent practitioners can apply _local complexity_
     mitigation but struggle effectively
 - _Global complexity_  mitigation requires Competent - Expert practitioners
+ 
+![Taxonomy Dreyfus Overlay](./images/taxonomy_dreyfus_overlay.png)
 
 ![Complexity Comprehension Levels](./images/complexity-comprehension.png)
 
