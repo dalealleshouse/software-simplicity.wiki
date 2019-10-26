@@ -61,3 +61,5 @@
     (https://www.amazon.com/dp/B00A32NYYE/ref=cm_sw_em_r_mt_dp_U_H1gTDb1ZS4BKW)
 - The Step-by-Step Guide to Go From Novice to Expert in Any Skill, Nat Eliason
     (https://www.nateliason.com/blog/become-expert-dreyfus)
+- Software complexity: Measures and methods, Horst Zuse
+    (https://www.amazon.com/Software-complexity-Measures-methods-Programming/dp/0899256406)
