@@ -21,9 +21,10 @@ The most popular automated complexity metric is Cyclomatic Complexity
     * etc...
 
 Coupling is another popular automated complexity measure
+- Instability (I)
 - Afferent Coupling (Ca) = number of incoming references
 - Efferent Coupling (Ce) = number of outgoing references
-- Instability (I) = ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I=\frac{Ce}{Ce&plus;Ca})
+- ![I = Ce / (Ce + Ca)](https://latex.codecogs.com/gif.latex?I=\frac{Ce}{Ce&plus;Ca})
 
 There are many more which fall outside the purview of this workshop
 - Branching complexity (Sneed Metric)
