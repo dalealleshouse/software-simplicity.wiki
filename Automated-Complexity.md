@@ -1,5 +1,5 @@
 There are amazing algorithms that are capable of identifying complexity via
-static code analysis. This is the easiest type of complexity to mitigate. Simply
+static code analysis. This is the easiest type of complexity to mitigate; simply
 obtain a static analysis tool and get to analysing your code base.
 
 The most popular automated complexity metric is Cyclomatic Complexity 
