@@ -70,6 +70,7 @@ commitment for mastery
 >          }
 >       }
 >       ```
+>
 > <details>
 >     <summary>Answer</summary>
 > 
@@ -77,12 +78,20 @@ commitment for mastery
 > identify
 > </details>
 >
-> 1. Complicated constructors
+> 2. Complicated constructors
 >       ``` JavaScript
 >       const dep1 = new SuperService(new KindaUsefulService(), 
 >                                       new BarelyUsefulService());
 >       const superUseful = new SuperUseful(dep1, new KindaUselessService());
 >       ```
+> <details>
+>     <summary>Answer</summary>
+> 
+> Global Complexity: Complicated constructors often lower local complexity
+> because they make testing easier. From a global perspective, they make it
+> difficult to consume modules.
+> </details>
+>
 > 1. Poorly named methods
 >       ``` JavaScript
 >       class MonkeyPunch {
