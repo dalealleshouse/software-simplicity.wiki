@@ -10,9 +10,9 @@
     * [[Dreyfus Model]]
 - [[Intermission]]
 - [[Complexity Taxonomy]]
-    * [[Automated|Automated Complexity]]
-    * [[Localized|Localized Complexity]]
-    * [[System|System Complexity]]
+    * [[Automated Complexity]]
+    * [[Localized Complexity]]
+    * [[System Complexity]]
 
 
 
