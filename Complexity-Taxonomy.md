@@ -33,7 +33,7 @@ The taxonomy maps cleanly to the Dreyfus Model
 
 The taxonomy classifications do **not** form a hierarchy
 - A decrease in local complexity may lead to an increase in global complexity
-- Often times, trade off are necessary
+- Often times, trade offs are necessary
 
 Each successive classification in the taxonomy requires a greater time
 commitment for mastery
