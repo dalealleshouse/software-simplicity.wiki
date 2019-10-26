@@ -23,8 +23,7 @@ The taxonomy was designed for two specific purposes
 - Act as a forcing function to move adherents along the Dreyfus model continuum
 
 The taxonomy classifications are not a hierarchy
-- This not a hierarchy. A decrease in local complexity may lead to an increase
-    in global complexity
+- A decrease in local complexity may lead to an increase in global complexity
 - Often times, trade off are necessary
 
 The taxonomy maps fairly cleanly to the Dreyfus Model
