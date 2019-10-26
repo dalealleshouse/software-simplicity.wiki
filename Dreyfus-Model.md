@@ -1,6 +1,6 @@
-Like any competency, understanding software complexity isn't binary. There are
-levels of understanding. Your ability to combat complexity is limited by your
-competency.
+The previous section postulated your ability to combat complexity is
+proportional to you level of skill you possess. This section provides insight on
+recognizing your skill level.
 
 ![The Dreyfus Model](./images/The-Dreyfus-Model.jpg)
 
