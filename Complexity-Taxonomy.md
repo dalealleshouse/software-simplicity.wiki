@@ -43,4 +43,32 @@ commitment for mastery
 
 ![Complexity Comprehension Levels](./images/complexity-comprehension.png)
 
+> ### Key Concept:
+>
+> The ability to mitigate specific categorizations of complexity is proportional
+> to your skill level. It is sometimes necessary to increase the complexity in
+> one complexity classification to reduce it in another.
+
+> ### Quiz
+
+> Specify where each source of complexity falls in the Alleshouse Complexity
+> Taxonomy
+>
+> 1. Excessive branching
+>   ``` JavaScript
+>   if(foo) {
+>       if (bar) {
+>          if (fizz && buzz) {
+>              console.log("Fizz Buzz");
+>          } else if (fizz and !buzz) {
+>              console.log("Fizz");
+>          } else if (!fizz and buzz) {
+>              console.log("Buzz");
+>          } else {
+>              console.log("Not Fizz or Buzz");
+>          }
+>      }
+>   }
+>   ```
+
 [[Next ->|Automated Complexity]]
