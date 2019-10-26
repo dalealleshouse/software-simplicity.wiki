@@ -31,11 +31,10 @@ There are many more which fall outside the purview of this workshop
 - Data flow complexity (Elshof Metric)
 - Decisional complexity (McClure Metric)
 
-For a full treatment of this topic, please read _Software complexity: Measures
-and methods_ by Horst Zuse
-
 Measuring software complexity is an ongoing academic pursuit (some would even
 call it a holy grail). The subject is WAY to deep to give it justice here.
+- For a full treatment of this topic, please read _Software complexity: Measures
+    and methods_ by Horst Zuse
 
 Most controversial of all complexity reduction techniques. However, its' the
 **ONLY** technique that is backed by actual empirical data.
