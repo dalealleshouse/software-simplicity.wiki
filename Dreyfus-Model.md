@@ -57,13 +57,15 @@ For a more accessible source, try this excellent blog post:
 > typically operate by intuition. Knowing where you are on the continuum
 > increases your effectiveness.
 
-> ### Exercise:
+> ### Discussion Question
 >
 > Take a few minutes to access your place on the Dreyfus model continuum using
 > the flow cart (shamelessly copied from Nat Eliason) below. You do not need to
 > share your conclusion with anyone else if you do not want to.
 >
 > ![Dreyfus Flow Chart](./images/dreyfus_flow_chart.png)
+>
+> Where you surprised by where you fall on the continuum?
 
 
 [[Next ->|Intermission]]
