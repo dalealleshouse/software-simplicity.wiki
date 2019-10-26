@@ -1,4 +1,4 @@
-The previous section postulated your ability to combat complexity is
+The previous section postulated that your ability to combat complexity is
 proportional to you level of skill you possess. This section provides insight on
 recognizing your skill level.
 
