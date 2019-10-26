@@ -112,7 +112,7 @@ commitment for mastery
 >    infer the original author's intention without thoroughly reading the code.
 >
 >    You get a half point if chose Global complexity because poor _method_ names
->    is an interface design concern.
+>    are an interface design concern.
 >    </details>
 
 [[Next ->|Automated Complexity]]
