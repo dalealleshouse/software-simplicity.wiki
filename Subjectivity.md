@@ -125,4 +125,4 @@ philosophy: the existence of objective truth
 > iowaska, latex, aardvarks, breakfast cereal, and glue craft a software
 > complexity diorama that captures the very essence of the concept.
 
-[[Next ->|Intermission]]
+[[Next ->|Dreyfus Model]]

@@ -1,13 +1,14 @@
 - [[Home]]
 - [[Introduction]]
 - [[Rules of Engagement]]
-- [[Importance of Simplicity]]
-- [[Complexity Defined]]
-- [[Conservation of Energy]]
-- [[Complexity is Evil Incarnate]]
-- [[Subjectivity]]
+- Complexity as a Concept
+    * [[Importance of Simplicity]]
+    * [[Complexity Defined]]
+    * [[Conservation of Energy]]
+    * [[Complexity is Evil Incarnate]]
+    * [[Subjectivity]]
+    * [[Dreyfus Model]]
 - [[Intermission]]
-- [[Dreyfus Model]]
 
 
 
