@@ -22,7 +22,7 @@ mean it's completely subjective?
 > Before reading ahead, where would you place software on the subjectivity
 > continuum shown above?
 
-Is software complexity a science?
+### Is software complexity a science?
 - "The word "science" is derived from the Latin word scientia, which is
     knowledge based on demonstrable and reproducible data" Miriam Webster
     Dictionary
@@ -43,12 +43,13 @@ Is software complexity a science?
         which to compare?" _The Psychology of Computer Programming_ by Gerald
         Weinberg
 
+### Is software complexity an art?
+- There are a litany of sources that claim software engineering is an art
+- 
 
 
 
-_Simplicity_ and _complexity_ are subjective on some level. Without any standard
-and repeatable means of accessing the virtue of a software system, it's open to
-interpretation.
+
 
 We are forced to identify complexity the same way Justice Potter identifies
 pornography: "I know it when I see it".
