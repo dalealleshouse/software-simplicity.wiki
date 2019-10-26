@@ -18,11 +18,11 @@ The taxonomy was designed for two specific purposes
     * "characterized by comprehension of the parts of something as intimately
         interconnected and explicable only by reference to the whole."
         Merriam-Webster Dictionary
-    * Understanding each component in the taxonomy provides synergistic insight
-        into the concept as a whole
+    * Understanding each classification in the taxonomy provides synergistic
+        insight into the concept as a whole
 - Act as a forcing function to move adherents along the Dreyfus model continuum
 
-The taxonomy components are not a hierarchy
+The taxonomy classifications are not a hierarchy
 - This not a hierarchy. A decrease in local complexity may lead to an increase
     in global complexity
 - Often times, trade off are necessary
