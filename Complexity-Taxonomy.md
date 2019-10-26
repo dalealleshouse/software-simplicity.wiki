@@ -7,9 +7,8 @@
 >    the beautiful elegance of this seminal taxonomy that will surely solve all
 >    the world's problems.
 >
-> 1. Drink the Alleshouse Software Complexity Taxonomy Kool-Aid (mmmmmm, good
+> 1. Drink the _Alleshouse Software Complexity Taxonomy_ Kool-Aid (mmmmmm, good
 >    stuff) and embrace the burgeoning religion.
-
 
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
