@@ -10,7 +10,7 @@
 > 1. Drink the _Alleshouse Software Complexity Taxonomy_ Kool-Aid (mmmmmm, good
 >    stuff) and embrace the burgeoning religion.
 
-A more comprehensive exploration of each component in the taxonomy is coming
+A more comprehensive exploration of each classification in the taxonomy is coming
 posthaste. 
 
 The taxonomy was designed for two specific purposes
