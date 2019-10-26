@@ -6,6 +6,7 @@
 - [[Conservation of Energy]]
 - [[Complexity is Evil Incarnate]]
 - [[Subjectivity]]
+- [[Dreyfus Model]]
 
 
 
@@ -13,10 +14,9 @@
 
 
 ## In Progress
-- [[Dreyfus Model]]
+
 
 - [[Elegance]]
-
 
 
 - [[Complexity Taxonomy]]
@@ -24,12 +24,13 @@
     * [[Localized Complexity]]
     * [[System Complexity]]
 
+
+
+
+- [[Recognizing Complexity]]
+- [[Causes of Complexity]]
+- [[Managing Complexity]]
+- [[Wrap it Up]]
+- [[Thank You]]
+
 - [[Bibliography]]
-
-
-
-    * [[Recognizing Complexity]]
-    * [[Causes of Complexity]]
-    * [[Managing Complexity]]
-    * [[Wrap it Up]]
-        [[Thank You]]

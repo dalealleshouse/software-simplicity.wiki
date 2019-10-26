@@ -16,25 +16,6 @@ mean it's completely subjective?
     gnosticism?
 - The real question is, just how subjective is it?
 
-<details>
-    <summary>Supplementary</summary>
-
-It's reminiscent of one of the one of the great debates in philosophy: the
-existence of objective truth
-- Desecrates conception of solipsism denied absolute knowledge of anything
-    outside of one's own mind
-- Kant postulated that it's impossible to perceive objects in the world with
-    subjectivity because the perceiving subject filters the object through their
-    senses
-- The philosophy of scientism teaches that the scientific method is sufficient
-    to overcome one's biases and arrive at objective truth
-- Nietzsche denies the existence of truth at all, there are actually multiple
-    truths depending on perspective
-- Husserl  points out that math represents objective truth so it much exist. One
-    plus one is two regardless of how it is encountered
-
-</details>
-
 ### Subjectivity Continuum
 ![Subjectivity Continuum](./images/subjectivity.png)
 
@@ -110,16 +91,36 @@ than either art or science.
 
 ![Complexity Subjectivity](./images/complexity_subjectivity.png)
 
+<details>
+    <summary>Random Observation</summary>
 
-The natural conclusion is:
-- Libraries and frameworks have no value unless they reduce complexity
-- Design patterns have no value unless they reduce complexity
+This section is reminiscent of one of the one of the great debates in
+philosophy: the existence of objective truth
+- Desecrates conception of solipsism denied absolute knowledge of anything
+    outside of one's own mind
+- Kant postulated that it's impossible to perceive objects in the world with
+    subjectivity because the perceiving subject filters the object through their
+    senses
+- The philosophy of scientism teaches that the scientific method is sufficient
+    to overcome one's biases and arrive at objective truth
+- Nietzsche denies the existence of truth at all, there are actually multiple
+    truths depending on perspective
+- Husserl  points out that math represents objective truth so it much exist. One
+    plus one is two regardless of how it is encountered
+
+</details>
 
 > ### Key Concept:
 >
-> On some level, software complexity is subjective. However, it is not
-> subjective in the same way art is. Any software construct that does not
-> directly contribute to its utility has **NO VALUE**. The only value that code
-> has is the utility it provides to a user.
+> On a subjectivity continuum with art at one end and science at the other,
+> software complexity sits between the two in the category of craft. Controlling
+> complexity requires a data aware pragmatic approach with an empathises on
+> ascetics. Mastering a craft requires skill.
 
-[[Next ->|Elegance]]
+> ### Discussion Question
+>
+> Using construction paper, crayons, barbed wire, concrete, natural herbs,
+> iowaska, latex, aardvarks, breakfast cereal, and glue craft a software
+> complexity diorama that captures the very essence of the concept.
+
+[[Next ->|Dreyfus Model]]
