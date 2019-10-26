@@ -38,8 +38,8 @@ call it a holy grail). The subject is WAY to deep to give it justice here.
 
 Most controversial of all complexity mitigation techniques. However, its' the
 **ONLY** technique that is backed by actual empirical data.
-- 1989 - Software Defect Prevention Using McCabe's Complexity Metric by William
-    T. Ward found "64% statistical correlation between cyclomatic complexity and
+- _Software Defect Prevention Using McCabe's Complexity Metric_ by William T.
+    Ward found "64% statistical correlation between cyclomatic complexity and
     defect density"
 
 Automated Complexity measures are easy and IMPORTANT. Ignore them at your own
