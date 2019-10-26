@@ -47,7 +47,7 @@ commitment for mastery
 >
 > The ability to mitigate specific categorizations of complexity is proportional
 > to your skill level. It is sometimes necessary to increase the complexity in
-> one complexity classification to reduce it in another.
+> one classification to reduce it in another.
 
 > ### Quiz
 >
