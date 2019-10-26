@@ -98,10 +98,10 @@ craftsmanship than either art or science.
 
 This section is reminiscent of one of the one of the great debates in
 philosophy: the existence of objective truth
-- Desecrates conception of solipsism denied absolute knowledge of anything
+- Desecrates' conception of solipsism denied absolute knowledge of anything
     outside of one's own mind
 - Kant postulated that it's impossible to perceive objects in the world with
-    subjectivity because the perceiving subject filters the object through their
+    subjectivity because the perceiving object filters the subject through their
     senses
 - The philosophy of scientism teaches that the scientific method is sufficient
     to overcome one's biases and arrive at objective truth
