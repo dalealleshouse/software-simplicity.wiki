@@ -10,7 +10,7 @@ Presetting The Alleshouse Software Complexity Taxonomy
 >    stuff) and embrace the burgeoning religion.
 
 ### Alleshouse Software Complexity Taxonomy
-P![Alleshouse Software Complexity Taxonomy](./images/taxonomy.png)
+![Alleshouse Software Complexity Taxonomy](./images/taxonomy.png)
 
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
