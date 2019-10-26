@@ -36,7 +36,7 @@ Measuring software complexity is an ongoing academic pursuit (some would even
 call it a holy grail). The subject is WAY too arcane to give it justice here.
 - Although automated complexity metrics are supremely relevant in academic
     circles, it's a recondite concept in practice
-    * Don't take this as a value judgement, just a fact
+    * Don't interpret this as a value judgement
 - For a full treatment of this topic, please read _Software complexity: Measures
     and methods_ by Horst Zuse
 
