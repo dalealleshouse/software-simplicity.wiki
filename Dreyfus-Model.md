@@ -24,7 +24,7 @@ The Dreyfus model does not have a normal distribution.
 - Experts make up from 1-5% of the population
 - 70-80% of the population fall between beginner and competent
 
-![Dreyfus Model Distribution](./images/dreyfus_dist.png)
+![Dreyfus Model Distribution](./images/dreyfus-dist.png)
 
 According _The Cambridge Handbook of Expertise and Expert Performance_,
 achieving expertise requires 10 years of **deliberate practice**
