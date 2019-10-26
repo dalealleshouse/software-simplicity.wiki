@@ -25,9 +25,9 @@ The taxonomy was designed for two specific purposes
 The taxonomy maps cleanly to the Dreyfus Model
 - Novices can apply _automated complexity_ mitigation techniques with little to
     no training but will struggle with the other two
-- Advanced beginner - competent practitioners can apply _local complexity_
+- Advanced beginner thru competent practitioners can apply _local complexity_
     mitigation techniques but struggle with global complexity
-- _Global complexity_  mitigation requires competent - expert practitioners
+- _Global complexity_  mitigation requires competent thru expert practitioners
  
 ![Taxonomy Dreyfus Overlay](./images/taxonomy_dreyfus_overlay.png)
 
