@@ -1,7 +1,8 @@
 There are amazing algorithms that are capable of identifying complexity via
-static code analysis. This is the easiest type of complexity to mitigate.
+static code analysis. This is the easiest type of complexity to mitigate. Simply
+obtain a static analysis tool and get to analysing your code base.
 
-Cyclomatic Complexity 
+The most popular automated complexity metric is Cyclomatic Complexity 
 - First introduced in 1976 by Thomas J. McCabe in seminal paper _A Complexity
     Measure_
 - Code is modeled as a graph where a Node = computation and an Edge = transfer
@@ -32,7 +33,10 @@ There are many more which fall outside the purview of this workshop
 - Decisional complexity (McClure Metric)
 
 Measuring software complexity is an ongoing academic pursuit (some would even
-call it a holy grail). The subject is WAY to deep to give it justice here.
+call it a holy grail). The subject is WAY too arcane to give it justice here.
+- Although automated complexity metrics are supremely relevant in academic
+    circles, it's a recondite concept in practice
+    * Don't take this as a value judgement, just a fact
 - For a full treatment of this topic, please read _Software complexity: Measures
     and methods_ by Horst Zuse
 
@@ -48,7 +52,13 @@ peril. They encourage things like (non-exhaustive):
 - Small functions
 - Modular design
 
+
+
+
+
+
 Automated measure are not perfect. There are some shortcomings because they:
+- Gameable
 - Overly focused on Algorithmic Complexity
 - Can not access how easy software is for a human to understand.
 
