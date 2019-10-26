@@ -3,6 +3,7 @@ proportional to the level of skill you possess. This section provides insight on
 recognizing your skill level.
 
 ![The Dreyfus Model](./images/The-Dreyfus-Model.jpg)
+- image shamelessly copied from Stephen Lethbridge
 
 The Dreyfus Model as applied to software complexity
 - At the novice-beginner level, developers require recipes or specific rules
@@ -25,6 +26,7 @@ The Dreyfus model does not have a normal distribution.
 - 70-80% of the population fall between beginner and competent
 
 ![Dreyfus Model Distribution](./images/dreyfus-dist.png)
+- image shamelessly copied from Nat Eliason
 
 According _The Cambridge Handbook of Expertise and Expert Performance_,
 achieving expertise requires 10 years of **deliberate practice**
@@ -58,8 +60,9 @@ For a more accessible source, try this excellent blog post:
 > ### Exercise:
 >
 > Take a few minutes to access your place on the Dreyfus model continuum using
-> the flow cart below (chart shamelessly copied from Nat Eliason). You do not
-> need to share your conclusion with anyone else if you do not want to.
+> the flow cart (shamelessly copied from Nat Eliason) below. You do not need to
+> share your conclusion with anyone else if you do not want to.
+>
 > ![Dreyfus Flow Chart](./images/dreyfus_flow_chart.png)
 
 
