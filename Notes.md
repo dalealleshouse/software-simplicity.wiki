@@ -87,16 +87,3 @@ https://www.simplethread.com/software-complexity-killing-us/
 The goal of this workshop is to push participants toward the expert end of the
 Dreyfus Model spectrum.
 
-It's reminiscent of one of the one of the great debates in philosophy: the
-existence of objective truth
-- Desecrates conception of solipsism denied absolute knowledge of anything
-    outside of one's own mind
-- Kant postulated that it's impossible to perceive objects in the world with
-    subjectivity because the perceiving subject filters the object through their
-    senses
-- The philosophy of scientism teaches that the scientific method is sufficient
-    to overcome one's biases and arrive at objective truth
-- Nietzsche denies the existence of truth at all, there are actually multiple
-    truths depending on perspective
-- Husserl  points out that math represents objective truth so it much exist. One
-    plus one is two regardless of how it is encountered
