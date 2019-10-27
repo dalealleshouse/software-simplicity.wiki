@@ -178,8 +178,8 @@ A few examples of **MISAPPLICATION**:
 > ### Key Concept:
 >
 > Local complexity mitigation techniques are not checklist item to be applied
-> like a recipe. Rather, they are guidelines and principles that requires
-> understanding the context in which they are applied.
+> like a recipe. Rather, they are guidelines and principles that require
+> awareness of the context in which they are applied.
 
 > ### Exercise:
 >
