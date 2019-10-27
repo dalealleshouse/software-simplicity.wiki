@@ -74,7 +74,7 @@ Two essential attributes of elegant math:
         de Saint-Exupéry
 
 Elegant math is the simplest possible form of _perfect symmetry_ with the world.
-The same is true true of code: **elegant code boils away superfluous constructs
+The same is true of software: **elegant code boils away superfluous constructs
 and has perfect symmetry with its real world purpose**.
 
 > ### Side Bar
@@ -82,6 +82,15 @@ and has perfect symmetry with its real world purpose**.
 > In mathematics, perfect symmetry implies continuous rather than discrete
 > measurement. This is a bit of minutia that we'll ignore. For our purposes,
 > assume perfect symmetry implies congruence with reality.
+
+Elegance is something you have to develop and intuition for which is best
+achieved via careful examination of existing elegant code.
+
+Is the study of algorithms a waste of time?
+- On the one hand, many would say yes because modern day tools shield developers
+    from them
+- The value isn't in regurgitating code, the value lies in the opportunity to
+    assiduously scrutinize the "greatest hits" of elegance in software
 
 Some examples of elegant code:
 http://norvig.com/spell-correct.html
