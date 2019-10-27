@@ -203,12 +203,13 @@ metrics" to guide your complexity mitigation endeavors.
 > }
 >
 > function philosopherFactory(name) {
->  const philosopher = eval(`new ${name}()`);
+>   try {
+>       const philosopher = eval(`new ${name}()`);
+>   } catch (ReferenceError) {
+>       throw new Error('Philosopher not found');
+>   }
 >
->  if(!philosopher)
->      throw new Error('Philosopher not found');
->
->  return philosopher;
+>   return philosopher;
 > }
 > ```
 
