@@ -66,14 +66,13 @@ conceive them without a sense of awe; they are truly beautiful.
 > 1. What is the difference between the elegant formulas and forced symmetries
 >    demonstrated above?
 
-There are two esseintial p
+There are two essential attributes of elegant math
+1. They maintain _perfect symmetry_ with the physical world
+1. It's literally impossible to express them any more concisely
 
-
-What makes the math above truly _elegant_ is that they represent the simplest
-possible form of _perfect symmetry_ with the world. It's impossible to express
-the concepts more concisely. Likewise, this is what is meant by elegant code:
-it's code that boils away any superfluous constructs and has perfect symmetry
-with its real world purpose.
+Elegant math is the simplest possible form of _perfect symmetry_ with the world.
+The same is true true of code: **elegant code boils away superfluous constructs
+and has perfect symmetry with its real world purpose**.
 
 Some examples of elegant code:
 http://norvig.com/spell-correct.html
