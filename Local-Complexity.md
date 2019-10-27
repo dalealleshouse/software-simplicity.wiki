@@ -41,7 +41,6 @@ ingesting these principles**.
 
 A few examples of misapplication
 - Meaningful Names
-    This code gets refactored into:
     ``` JavaScript
     // Orginal
     for(var i = 0; i < someArray.length; i++) {
@@ -51,7 +50,7 @@ A few examples of misapplication
     ```
 
     ``` JavaScript
-    // Refactored to adhear to meaniful name princial
+    // Refactored to conform to meaningful name principle
     let currentPostionInTheLoop = 0;
     let numberOfItemsInArray = someArray.length;
 
