@@ -1,8 +1,8 @@
 Local complexity is associated with the level of cognitive difficulty that a
 humans has in comprehending an individual part of the system.
 
-Local complexity is the focus of most books and tutorial about complexity and is
-the primary focus of the software craftsmanship movement. Because of this, this
+Local complexity is the focus of most software books and tutorials and is the
+primary focus of the software craftsmanship movement. Because of this, this
 workshop provides only a cursory treatment of the topic.
 
 The two most prolific sources for taming local complexity:
