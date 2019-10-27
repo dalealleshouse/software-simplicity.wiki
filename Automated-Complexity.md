@@ -123,23 +123,23 @@ metrics" to guide your complexity mitigation endeavors.
 >       name !== 'Husserl'
 >     )
 >       throw new Error('Philosopher not found');
-
+>
 >     this.name = name;
 >   }
-
+>
 >   getCentury() {
 >     if (name === 'Descartes' || name === 'Kant') return 18;
-
+>
 >     if (name === 'Hegel' || name === 'Nietzsche') return 19;
-
+>
 >     if (name === 'Husserl') return 20;
-
+>
 >     return null;
 >   }
-
+>
 >   getNationality() {
 >     if (name === 'Descartes') return 'French';
-
+>
 >     if (
 >       name === 'Kant' ||
 >       name === 'Hegel' ||
@@ -147,7 +147,7 @@ metrics" to guide your complexity mitigation endeavors.
 >       name === 'Husserl'
 >     )
 >       return 'German';
-
+>
 >     return null;
 >   }
 > }
