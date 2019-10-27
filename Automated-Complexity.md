@@ -110,8 +110,8 @@ metrics" to guide your complexity mitigation endeavors.
 > - getCentury = 6
 > - getNationality = 6
 >
-> What approaches would you use to reduce the cyclomatic complexity of the
-> following JavaScript class.
+> What technique(s) would you use to reduce the cyclomatic complexity of the
+> following JavaScript class?
 > ``` JavaScript
 > class Philosopher {
 >   constructor(name) {
@@ -212,6 +212,7 @@ metrics" to guide your complexity mitigation endeavors.
 >  return philosopher;
 > }
 > ```
+
 > </details>
 
 [[Next ->|Local Complexity]]
