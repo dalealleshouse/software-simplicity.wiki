@@ -38,11 +38,10 @@ ingesting these principles**.
     a "Competent+" skill level
 - This is not the fault of the books, as mentioned in _Complexity is Evil
     Incarnate_, simplicity defines demonstration
-    * Examples small enough to comprehend in a workshop aren't complex enough to
+    * Examples small enough to comprehend in a book aren't complex enough to
         demonstrate salient concepts
     * Demonstrating advanced techniques with simple examples encourages pupils
         to overcomplicate simple code
-- Simplicity is more of a philosophical concept
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
 
