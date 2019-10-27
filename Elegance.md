@@ -67,7 +67,7 @@ conceive them without a sense of awe; they are truly beautiful.
 >    demonstrated above?
 
 There are two essential attributes of elegant math
-1. Maintains _perfect symmetry_ with the physical world
+1. Maintain _perfect symmetry_ with the physical world
 1. It's impossible to express them any more concisely
 
 Elegant math is the simplest possible form of _perfect symmetry_ with the world.
