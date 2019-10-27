@@ -39,20 +39,29 @@ ingesting these principles**.
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
 
-### A Few Examples
-Misuse of meaningful name guideline. A piece of my soul dies every time I see
-code like this.
-``` JavaScript
-let currentPostionInTheLoop = 0;
-let numberOfItemsInArray = someArray.length;
+A few examples of misapplication
+- Meaningful Names
+    This code gets refactored into:
+    ``` JavaScript
+    // Orginal
+    for(var i = 0; i < someArray.length; i++) {
+      writeln(someArray[i]);
+      conole.write(someArray[i]);
+    }
+    ```
 
-for (
-  currentPostionInTheLoop;
-  currentPostionInTheLoop < numberOfItemsInArray;
-  currentPostionInTheLoop++
-) {
-  performActionOnArrayItem(someArray[currentPostionInTheLoop]);
-}
-```
+    ``` JavaScript
+    // Refactored to adhear to meaniful name princial
+    let currentPostionInTheLoop = 0;
+    let numberOfItemsInArray = someArray.length;
+
+    for (
+      currentPostionInTheLoop;
+      currentPostionInTheLoop < numberOfItemsInArray;
+      currentPostionInTheLoop++
+    ) {
+      writeAnArrayItemToTheConsole(someArray[currentPostionInTheLoop]);
+    }
+
 
 [[Next ->|Global Complexity]]
