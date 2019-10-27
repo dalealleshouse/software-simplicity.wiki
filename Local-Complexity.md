@@ -31,7 +31,7 @@ These are great concepts that everyone should know, understand, and apply.
 There's only one problem: **Most people write significantly worse code after
 ingesting these principles**.
 - Application of these principles require judgement and understanding of context
-    * Recall from the _Subjectivity_ section that this is not completely
+    * Recall from the _Subjectivity_ section that this is not a completely
         subjective endeavor: "Controlling complexity requires a data aware,
         pragmatic approach with an empathises on ascetics."
 - Recall the _Dreyfus Model_, proper application of this concept requires
