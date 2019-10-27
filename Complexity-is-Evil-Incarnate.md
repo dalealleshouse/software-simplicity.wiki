@@ -42,7 +42,7 @@ it's a _philosophical concept_
 - Concepts are impossible to codify and therefore difficult to teach
 - "There is something satisfying (and easy!) about teaching and testing a
     collection of facts. There is something unsettling (and difficult!) about
-    teaching a collection of ideas" _Software Creativity 2.0_ by 
+    teaching a collection of ideas" _Software Creativity 2.0_ by Robert Glass
 - This is why learning a new framework is significantly easier than learning
     about asymptotic complexity
 
