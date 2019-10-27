@@ -88,9 +88,11 @@ achieved via careful examination of existing elegant code.
 
 Is the study of algorithms a waste of time?
 - On the one hand, many would say yes because modern tools shield developers
-    from them
+    from them. When was the last time you wrote a sorting algorithm?
 - The value isn't in regurgitating code, the value lies in the opportunity to
     assiduously scrutinize the "greatest hits" of elegance in software
+- Studying examples of elegant code will greatly increase your chances of
+    writing elegant code.
 
 The time deficit prevents review of elegant code during this workshop. However,
 here are some amazing sources:
