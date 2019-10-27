@@ -39,9 +39,9 @@ ingesting these principles**.
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
 
-A few examples of **MISAPPLICATION**:   
 **WARNING**: a piece of my soul dies every time I encounter code that resembles
-the examples below. Reading further could result in depression or general ennui.
+the examples below. Reading further could result in depression or general ennui.  
+A few examples of **MISAPPLICATION**: 
 - Meaningful Names - taking the principle to a ridiculous extreme
     ``` JavaScript
     // Orginal
