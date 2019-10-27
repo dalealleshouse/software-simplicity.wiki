@@ -40,8 +40,9 @@ ingesting these principles**.
     techniques
 
 **WARNING**: a piece of my soul dies every time I encounter code that resembles
-the examples set forth below; continuing is likely to result in depression or
-general ennui.  
+the examples set forth below; continuing is likely to result in depression, loss
+of faith, heartburn, optical nerve swelling, pancreatic dryness, loss of the
+sense of smell, and general ennui.  
 A few examples of **MISAPPLICATION**: 
 - Meaningful Names - taking the principle to a ridiculous extreme
     ``` JavaScript
