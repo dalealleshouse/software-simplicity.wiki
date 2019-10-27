@@ -63,3 +63,9 @@
     (https://www.nateliason.com/blog/become-expert-dreyfus)
 - Software complexity: Measures and methods, Horst Zuse
     (https://www.amazon.com/Software-complexity-Measures-methods-Programming/dp/0899256406)
+- Programming Pearls, Jon Bentley
+    (https://www.amazon.com/dp/B01EAW7XXU/ref=cm_sw_em_r_mt_dp_U_J7BTDbNVSMWFZ)
+- Introduction to Algorithms Thomas Cormen, et al
+    (https://www.amazon.com/dp/B007CNRCAO/ref=cm_sw_em_r_mt_dp_U_G8BTDb71V9H7P)
+- How to Write a Spell Checker, Peter Norvig
+    (http://norvig.com/spell-correct.html)

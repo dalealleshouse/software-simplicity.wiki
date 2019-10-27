@@ -92,16 +92,16 @@ Is the study of algorithms a waste of time?
 - The value isn't in regurgitating code, the value lies in the opportunity to
     assiduously scrutinize the "greatest hits" of elegance in software
 
-Some examples of elegant code:
-http://norvig.com/spell-correct.html
-http://www.norvig.com/sudoku.html
+The time deficit prevents review of elegant code during this workshop. However,
+here are some amazing sources:
+- _How to Write a Spell Corrector_ by Peter Norvig
+- _Programming Pearls_ by Jon Bentley
+- _Introduction to Algorithms_ by Thomas Cormen, et al
 
-It's highly recommended to read the book _Programming Perls_
+> ### Key Concept
 
-
-It's been argued that elegance is a suitable reason for adding complexity.
-However, this is a fundamental misunderstanding of the word's meaning. In no
-uncertain terms: **elegance implies simplicity**. Furthermore, elegance
-transcends simplicity.
+> Elegant software has congruence with its intended purpose and is expressed in
+> the simplest possible way. It's not possible to remove any constructs without
+> sacrificing correctness.
 
 [[Next ->|Intermission]]
