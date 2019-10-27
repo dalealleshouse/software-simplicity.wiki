@@ -62,31 +62,21 @@ A few examples of **MISAPPLICATION**
       writeAnArrayItemToTheConsole(someArray[currentPostionInTheLoop]);
     }
     ```
-- DRY - failure to acknowledge discern between _knowledge_ duplication and
-    _code_ duplication
+- DRY - failure to discern between _knowledge_ duplication and _code_
+    duplication
     ``` JavaScript
     // Orginal
     class Widget  {
-      constructor(id) {
-        this.id = id;
-      }
+      constructor(id) { this.id = id; }
 
-      getId() {
-        return this.id;
-      }
-
+      getId() { return this.id; }
       ...
     }
 
     class Person  {
-      constructor(id) {
-        this.id = id;
-      }
+      constructor(id) { this.id = id; }
 
-      getId() {
-        return this.id;
-      }
-
+      getId() { return this.id; }
       ...
     }
     ```
@@ -94,26 +84,18 @@ A few examples of **MISAPPLICATION**
     ``` JavaScript
     // Inappropriately refactored to conform to DRY principle
     class IdObject {
-      constructor(id) {
-        this.id = id;
-      }
+      constructor(id) { this.id = id; }
 
-      getId() {
-        return this.id;
-      }
+      getId() { return this.id; }
     }
 
     class Widget  extends IdObject {
-      constructor(id) {
-        super(id);
-      }
+      constructor(id) { super(id); }
       ...
     }
 
     class Person  extends IdObject{
-      constructor(id) {
-        super(id);
-      }
+      constructor(id) { super(id); }
       ...
     }
     ```
