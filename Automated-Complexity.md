@@ -212,7 +212,8 @@ metrics" to guide your complexity mitigation endeavors.
 >   return philosopher;
 > }
 > ```
-
+> **Please Note**: Don't accept this as a canonical of good software design
+> practice. This may or may not be appropriate for your situation.
 > </details>
 
 [[Next ->|Local Complexity]]
