@@ -3,8 +3,8 @@ static code analysis. This is the easiest type of complexity to mitigate; simply
 obtain a static analysis tool and get to analysing your code base.
 
 The most popular automated complexity metric is Cyclomatic Complexity 
-- First introduced in 1976 by Thomas J. McCabe in seminal paper _A Complexity
-    Measure_
+- First introduced in 1976 by Thomas J. McCabe in his seminal paper _A
+    Complexity Measure_
 - Code is modeled as a graph where a Node = computation and an Edge = transfer
     of control
     * Complexity (M)
@@ -36,7 +36,8 @@ There are many more which fall outside the purview of this workshop
 - Decisional complexity (McClure Metric)
 
 Measuring software complexity is an ongoing academic pursuit (some would even
-call it a holy grail). The subject is WAY too arcane to give it justice here.
+call it a holy grail). The subject is WAY too convoluted to give it justice
+here.
 - Although automated complexity metrics are supremely relevant in academic
     circles, they are a recondite concept in practice (outside of cyclomatic
     complexity)
@@ -70,6 +71,22 @@ Automated complexity metrics have a dark side.
 - Can never access cognitive complexity (complexity as perceived by humans)
     - Variable naming, proper decomposition, readability, superfluous features,
         etc..
+    - example
+        ``` JavaScript
+        // cyclomatic complexity = 4
+        function isValid(value) {
+            if (value === null || value === undefined || value === "" || value === 0) {
+                return false;
+            } else {
+                return true;
+            }
+        }
+
+        // cyclomatic complexity = 1
+        function isValid(value) {
+            return !!value;
+        }
+        ```
 - It may be necessarily to increase an automated complexity measure in order to
     decrease local or global complexity
 
