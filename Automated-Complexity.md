@@ -94,13 +94,13 @@ Automated complexity metrics have a dark side.
 **Official Recommendation**: Use automated complexity measures as "canary
 metrics" to guide your complexity mitigation endeavors.
 
-> Key Concept:
+> ### Key Concept:
 >
 > Imposing draconian controls around automated complexity measures will likely
 > induce unintended behavior. However, employing them as "canary metrics" can
 > greatly reduce the complexity of the code base.
 
-> Exercise
+> ### Exercise
 >
 > According to the static analysis tool
 > [`es6-plato`](https://www.npmjs.com/package/es6-plato), the cyclomatic
@@ -152,66 +152,66 @@ metrics" to guide your complexity mitigation endeavors.
 >   }
 > }
 > ```
->    <details>
->        <summary>Answer</summary>
 >
->    There are several correct answers here. The most common approach is to use
->    Object Oriented principals. The code below demonstrates how to convert the
->    code to implement a factory pattern. According to `es6-plato` tool,
->    the `philosopherFactory` has a cyclomatic complexity of 2 and everything
->    else is 1.
->    
->    ``` JavaScript
->   class Descartes {
->     name = 'Descartes';
+> <details>
+>     <summary>Answer</summary>
+
+> There are several correct answers here. The most common approach is to use
+> Object Oriented principals. The code below demonstrates how to convert the
+> code to implement a factory pattern. According to `es6-plato` tool, the
+> `philosopherFactory` has a cyclomatic complexity of 2 and everything else is
+> 1.
 >
->     getCentury() { return 18; }
+> ``` JavaScript
+> class Descartes {
+>  name = 'Descartes';
 >
->     getNationality() { return 'French'; }
->   }
+>  getCentury() { return 18; }
 >
->   class Kant {
->     name = 'Kant';
+>  getNationality() { return 'French'; }
+> }
 >
->     getCentury() { return 18; }
+> class Kant {
+>  name = 'Kant';
 >
->     getNationality() { return 'German'; }
->   }
+>  getCentury() { return 18; }
 >
->   class Hegel {
->     name = 'Hegel';
+>  getNationality() { return 'German'; }
+> }
 >
->     getCentury() { return 19; }
+> class Hegel {
+>  name = 'Hegel';
 >
->     getNationality() { return 'German'; }
->   }
+>  getCentury() { return 19; }
 >
->   class Nietzsche {
->     name = 'Nietzsche';
+>  getNationality() { return 'German'; }
+> }
 >
->     getCentury() { return 19; }
+> class Nietzsche {
+>  name = 'Nietzsche';
 >
->     getNationality() { return 'German'; }
->   }
+>  getCentury() { return 19; }
 >
->   class Husserl {
->     name = 'Husserl';
+>  getNationality() { return 'German'; }
+> }
 >
->     getCentury() { return 20; }
+> class Husserl {
+>  name = 'Husserl';
 >
->     getNationality() { return 'German'; }
->   }
+>  getCentury() { return 20; }
 >
->   function philosopherFactory(name) {
->     const philosopher = eval(`new ${name}()`);
+>  getNationality() { return 'German'; }
+> }
 >
->     if(!philosopher)
->         throw new Error('Philosopher not found');
+> function philosopherFactory(name) {
+>  const philosopher = eval(`new ${name}()`);
 >
->     return philosopher;
->   }
->    ```
+>  if(!philosopher)
+>      throw new Error('Philosopher not found');
 >
->    </details>
+>  return philosopher;
+> }
+> ```
+> </details>
 
 [[Next ->|Local Complexity]]
