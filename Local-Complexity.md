@@ -5,12 +5,12 @@ etc...) of a software system.
 This workshop provides only a cursory treatment of this topic because it is the
 focus of most software books and tutorials. Additionally, local complexity is
 the primary goal of the software craftsmanship movement. The two most prolific
-sources of information are:  
+sources of information are:
 - _Clean Code_ by Robert Martin
 - _Agile Software Development, Principals, Patterns, and Practices_ by Robert
     Martin
 
-The focus of local complexity mitigation is (non-exhaustive):  
+The focus of local complexity mitigation is (non-exhaustive):
 - Readability
     * Meaningful names for variables, methods, classes, etc
     * Self describing code that doesn't require comments
@@ -30,7 +30,7 @@ The focus of local complexity mitigation is (non-exhaustive):
 These are great concepts that everyone should know, understand, and apply.
 There's only one problem: **Most people write significantly worse code after
 ingesting these principles**.
-- Application requires judgement and understanding of context
+- Application of these principles require judgement and understanding of context
     * Recall from the _Subjectivity_ section that this is not completely
         subjective endeavor: "Controlling complexity requires a data aware,
         pragmatic approach with an empathises on ascetics."
