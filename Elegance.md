@@ -69,6 +69,13 @@ conceive them without a sense of awe; they are truly beautiful.
 Two essential attributes of elegant math:
 1. Maintain _perfect symmetry_ (congruence) with the physical world
 1. It's impossible to express any more concisely
+    - "Perfection is achieved, not when there is nothing more to add, but when
+        there is nothing left to take away." _Wind, Sand, and Stars_ by  Antoine
+        de Saint-Exupéry
+
+Elegant math is the simplest possible form of _perfect symmetry_ with the world.
+The same is true true of code: **elegant code boils away superfluous constructs
+and has perfect symmetry with its real world purpose**.
 
 > ### Side Bar
 >
@@ -76,18 +83,12 @@ Two essential attributes of elegant math:
 > measurement. This is a bit of minutia that we'll ignore. For our purposes,
 > assume perfect symmetry implies congruence with reality.
 
-Elegant math is the simplest possible form of _perfect symmetry_ with the world.
-The same is true true of code: **elegant code boils away superfluous constructs
-and has perfect symmetry with its real world purpose**.
-
 Some examples of elegant code:
 http://norvig.com/spell-correct.html
 http://www.norvig.com/sudoku.html
 
 It's highly recommended to read the book _Programming Perls_
 
-Saint-Exupery coined, "Perfection is achieved, not when there is nothing more to
-add, but when there is nothing left to take away."
 
 It's been argued that elegance is a suitable reason for adding complexity.
 However, this is a fundamental misunderstanding of the word's meaning. In no
