@@ -2,10 +2,9 @@ Global complexity is the sum of the local complexity contributed by individual
 system components weighted by the amount of time expended in each component.
 More formally, Global Complexity is defined as:
 - (![C](https://latex.codecogs.com/gif.latex?C)) = Global complexity  
-    (![c_{p}](https://latex.codecogs.com/gif.latex?c_{p})) = Local complexity of
-    each component  
-    (![t_{p}](https://latex.codecogs.com/gif.latex?t_{p})) = Time spent in a
-    specific module  
+    (![c_{p}](https://latex.codecogs.com/gif.latex?c_{p})) = Local complexity  
+    (![t_{p}](https://latex.codecogs.com/gif.latex?t_{p})) = Time spent in
+        component  
     ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
 
 Localized complexity is no doubt unfavorable. However, system complexity is
