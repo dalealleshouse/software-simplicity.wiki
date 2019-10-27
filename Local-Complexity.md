@@ -104,15 +104,81 @@ A few examples of **MISAPPLICATION**:
     "single behavior"
     ``` JavaScript
     // Orginal
+    class Kant {
+      getNationality() {
+        return 'German';
+      }
+
+      getBooks() {
+        return [
+          'Critique of Judgment',
+          'Critique of Practical Reason',
+          'Critique of Pure Reason',
+          'Groundwork of the Metaphysic of Morals',
+          'Metaphysical Foundations of Natural Science',
+          'The Metaphysics of Morals',
+          'Observations on the Feeling of the Beautiful and Sublime',
+          'The Only Possible Argument in Support of a Demonstration of the Existence of God Opus Postumum',
+          'Prolegomena to Any Future Metaphysics',
+          'Religion within the Bounds of Bare Reason',
+          'Thoughts on the True Estimation of Living Forces',
+          'Universal Natural History and Theory of the Heavens',
+        ];
+      }
+    }
     ```
 
     ``` JavaScript
     // Inappropriately refactored to conform to Single Responsibility Principle
+    class NationalityService {
+      getNationality() {
+        return 'German';
+      }
+    }
+
+    class BookService {
+      getBooks() {
+        return [
+          'Critique of Judgment',
+          'Critique of Practical Reason',
+          'Critique of Pure Reason',
+          'Groundwork of the Metaphysic of Morals',
+          'Metaphysical Foundations of Natural Science',
+          'The Metaphysics of Morals',
+          'Observations on the Feeling of the Beautiful and Sublime',
+          'The Only Possible Argument in Support of a Demonstration of the Existence of God Opus Postumum',
+          'Prolegomena to Any Future Metaphysics',
+          'Religion within the Bounds of Bare Reason',
+          'Thoughts on the True Estimation of Living Forces',
+          'Universal Natural History and Theory of the Heavens',
+        ];
+      }
+    }
+
+    class Kant {
+      constructor(bookService, nationalityService) {
+        this.bookService = bookService;
+        this.nationalityService = nationalityService;
+      }
+
+      getNationality() {
+        return this.nationalityService.getNationality();
+      }
+
+      getBooks() {
+        return this.bookService.getBooks();
+      }
+    }
     ```
 > ### Key Concept:
 >
-> Local complexity mitigation techniques are not checklist item to be applied like
-> a recipe. Rather, they are guidelines and principles that requires understanding
-> the context in which they are applied.
+> Local complexity mitigation techniques are not checklist item to be applied
+> like a recipe. Rather, they are guidelines and principles that requires
+> understanding the context in which they are applied.
+
+> ### Exercise:
+>
+> Communicate the concept of Global complexity via the ubiquitous language of
+> beauty and expression known as interruptive dance.
 
 [[Next ->|Global Complexity]]
