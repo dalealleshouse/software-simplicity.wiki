@@ -66,13 +66,13 @@ A few examples of **MISAPPLICATION**
     duplication
     ``` JavaScript
     // Orginal
-    class Widget  {
+    class Epistemology  {
       constructor(id) { this.id = id; }
       getId() { return this.id; }
       ...
     }
 
-    class Person  {
+    class Philosopher  {
       constructor(id) { this.id = id; }
       getId() { return this.id; }
       ...
@@ -86,15 +86,17 @@ A few examples of **MISAPPLICATION**
       getId() { return this.id; }
     }
 
-    class Widget  extends IdObject {
+    class Epistemology  extends IdObject {
       constructor(id) { super(id); }
       ...
     }
 
-    class Person  extends IdObject{
+    class Philosopher  extends IdObject{
       constructor(id) { super(id); }
       ...
     }
     ```
+- Single Responsibility Principle - refers to a "single reason to change" not a
+    "single behavior"
 
 [[Next ->|Global Complexity]]
