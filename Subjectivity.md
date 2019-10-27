@@ -116,7 +116,7 @@ philosophy: the existence of objective truth
 >
 > On a subjectivity continuum with art at one end and science at the other,
 > software complexity sits between the two in the category of craft. Controlling
-> complexity requires a data aware pragmatic approach with an empathises on
+> complexity requires a data aware, pragmatic approach with an empathises on
 > ascetics. Mastering a craft requires skill.
 
 > ### Discussion Question

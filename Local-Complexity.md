@@ -18,9 +18,8 @@ The focus of local complexity mitigation is:
 - Testability
     * Inversion of Control
 - Consistency
-    * Code reuse
     * DRY - Don't Repeat Yourself
-- Code Structure/Form
+- Structure/Form
     * SOLID
         - Single Responsibility Principle
         - Open Close Principle
@@ -33,11 +32,26 @@ There's only one problem: **Most people write significantly worse code after
 ingesting these principles**.
 - Application requires judgement and understanding of context
     * Recall from the _Subjectivity_ section that this is not completely
-        subjective endeavor: "Controlling complexity requires a data aware
+        subjective endeavor: "Controlling complexity requires a data aware,
         pragmatic approach with an empathises on ascetics."
 - Recall the _Dreyfus Model_, proper application of this concept requires
     Competent+ skill level
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
+
+Misuse of meaningful name guideline. A piece of my soul dies every time I see
+code like this.
+``` JavaScript
+let currentPostionInTheLoop = 0;
+let numberOfItemsInArray = someArray.length;
+
+for (
+  currentPostionInTheLoop;
+  currentPostionInTheLoop < numberOfItemsInArray;
+  currentPostionInTheLoop++
+) {
+  performActionOnArrayItem(someArray[currentPostionInTheLoop]);
+}
+```
 
 [[Next ->|Global Complexity]]
