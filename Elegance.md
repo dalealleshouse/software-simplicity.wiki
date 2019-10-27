@@ -46,12 +46,12 @@ This type of artificial symmetry is obviously useful but it would be **difficult
 to categorize it as elegant**. Elegance is a much deeper concept.
 
 There are several popular examples of elegance in mathematics
-- Pi is the ratio of a circle's circumference (C) to it's diameter (d).
+- Pi is the ratio of a circle's circumference (C) to it's diameter (d).  
     ![Pi](https://latex.codecogs.com/gif.latex?\pi=\frac{C}{d})
-- The wave equation describes how waves propagate.
+- The wave equation describes how waves propagate.  
     ![Wave Equation](https://latex.codecogs.com/gif.latex?\frac{\partial^2{u}}{\partial{t^2}}=c^2\nabla^2u)
 - Einstein field equation explains how the universe has changed over time and
-    provides clues to the origin of the universe.
+    provides clues to the origin of the universe.  
     ![Einstein Field Equation](https://latex.codecogs.com/gif.latex?R_{\mu&space;\nu}-{1&space;\over&space;2}Rg_{\mu&space;\nu}={8\pi&space;G\over&space;c^4}T_{\mu&space;\nu})
 - [INSERT YOUR FAVORITE EQUATION HERE]
 - so on, and so on, ad nauseam
