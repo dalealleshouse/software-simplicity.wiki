@@ -68,7 +68,7 @@ conceive them without a sense of awe; they are truly beautiful.
 
 Two essential attributes of elegant math:
 1. Maintain _perfect symmetry_ (congruence) with the physical world
-1. It's impossible to express them any more concisely
+1. It's impossible to express any more concisely
 
 > ### Side Bar
 >

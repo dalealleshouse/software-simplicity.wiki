@@ -2,6 +2,16 @@ For the purposes of beating the topic of accidental complexity to death...
 
 Consider the law of _Conservation of Energy_: Energy can neither be created nor
 destroyed; it can only be transformed of transferred from one form to another.
+- In case there are any persnickety workshop attendees, I'll provide the
+    equation; however, it's not particularly relevant to the analogy
+
+    ![Amount of Energy in a
+    System](them://latex.codecogs.com/gif.latex?U_{T}=U_{i}&plus;W&plus;Q)  
+    ![U sub T](https://latex.codecogs.com/gif.latex?U_{T}) = total internal
+    energy of a system  
+    ![U sub i](https://latex.codecogs.com/gif.latex?U_{i}) = initial internal energy of a system  
+    ![W](https://latex.codecogs.com/gif.latex?W) = work done by or on the system
+    ![Q](https://latex.codecogs.com/gif.latex?Q) = heat added to, or removed from, the system
 
 Consider a gearbox as an analogy for a software system. The box is the system
 boundary and gears represent tools and processes.
