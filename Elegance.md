@@ -3,40 +3,31 @@ it with an appropriate expenditure of resources, to make sure that, if we are
 forced to a complex solution, it's because the problem is complex, not just our
 solution." _Software Creativity 2.0_ by Robert Glass
 
+Elegance is often cited yet seldom fully understood. The term, as it applies to
+software, originates in the mathematics domain.
 
-
-_Elegance_ is a highly sought after property of software systems.
-
-It's been argued that elegance is a suitable reason for adding complexity.
-However, this is a fundamental misunderstanding of the word's meaning. In no
-uncertain terms: **elegance implies simplicity**. Furthermore, elegance
-transcends simplicity.
-
-In order to understand elegance, one must understand _symmetry_
+In order to understand elegance, one must understand _symmetry_. Humans have an
+almost inexplicable obsession with symmetry.
 - Life on this plant evolved with bilateral symmetry, which may account for
-    humans' preoccupation with symmetry
-- The human affinity toward symmetry is credited with the feeling of neurotic
-    trepidation one feels when they encounter stacks of multi-colored post-it
-    notes strewn about in a desultory manner
+    humans' preoccupation
 - Research indicates that the symmetry is highly correlated to perceived beauty
     (Psychology Today)
+- The neurotic feeling of trepidation one feels when they encounter stacks of
+    multi-colored post-it notes strewn about in a desultory manner stems from
+    the perception of a lack of symmetry
+- Although of symmetry wasn't understood at the time, Plato's conception of
+    beauty as applied to "Platonic Solids" correlates with our modern conception
+    of symmetry.
 
+At it's very essence, math is built upon the concept of symmetry.
+- Math is an abstraction that allows us to reason about categories of objects
+    that are assumed to be symmetrical
+- In order to perform basic mathematical function, an artificial symmetry is
+    imposed
 
-
-
-Although the concept of symmetry wasn't understood at the time, Plato's
-conception of beauty as applied to "Platonic Solids" correlates with our modern
-conception of symmetry.
-
-
-At it's very essence, math is built upon the concept of symmetry. Math is an
-abstraction that allows us to reason about categories of objects that are
-assumed to be symmetrical. In order to perform basic mathematical function, an
-artificial symmetry is imposed upon world.
-
-For instance, in order to express the cardinality of the people in this room,
-each person is assumed to be symmetrical meaning that each individual counts as
-one regardless of their unique attributes.
+As a demonstration, in order to express the cardinality of the people in this
+room, each person is assumed to be symmetrical meaning that each individual
+counts as one regardless of their unique attributes.
 
 ![Cardinality](./images/cardinality.png)
 
@@ -94,5 +85,11 @@ It's highly recommended to read the book _Programming Perls_
 
 Saint-Exupery coined, "Perfection is achieved, not when there is nothing more to
 add, but when there is nothing left to take away."
+
+It's been argued that elegance is a suitable reason for adding complexity.
+However, this is a fundamental misunderstanding of the word's meaning. In no
+uncertain terms: **elegance implies simplicity**. Furthermore, elegance
+transcends simplicity.
+
 
 [[Next ->|Intermission]]
