@@ -71,7 +71,8 @@ Automated complexity metrics have a dark side.
 - Can never access cognitive complexity (complexity as perceived by humans)
     - Variable naming, proper decomposition, readability, superfluous features,
         etc..
-    - example
+    - e.g. If you have written a lot of C, the second is much simpler. However,
+        the !! confuses many people.
         ``` JavaScript
         // cyclomatic complexity = 4
         function isValid(value) {
