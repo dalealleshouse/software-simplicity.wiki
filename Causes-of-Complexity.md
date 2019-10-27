@@ -51,6 +51,7 @@ Toxic attitudes that breed complexity
         - This NEVER works, for the love of all that is good in the world, don't
             do this!
         - ![I've done it again](./images/done_it_again.jpg)
+        - Huge upfront design
     * _Second System Effect_ - concept popularized by Fred Brooks
 - Narcissism 
     * Lack of empathy or awareness of developers using your code

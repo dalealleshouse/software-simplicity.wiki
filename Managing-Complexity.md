@@ -61,6 +61,8 @@ Two Approaches
 1. Encapsulate it so that programmers can work on a system without being exposed
    to all the complexity at once
 
+Complexity is not a monotonic function
+
 -----
 
     * Fear of refactoring

@@ -51,4 +51,3 @@ acknowledge you in the book.
 Without further ado, let's get right into it!
 
 [[Next ->|Importance of Simplicity]]
-

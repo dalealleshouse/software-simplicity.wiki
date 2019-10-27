@@ -6,6 +6,11 @@ More formally, Global Complexity is defined as:
     (![t_{p}](https://latex.codecogs.com/gif.latex?t_{p})) = Time per part  
     ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
 
+Locate problematic code and sequester it from the rest of the system
+
+Local complexity requires an awareness of context. Global complexity requires a
+level context mastery tempered with wisdom.
+
 Most significant factor to evolveablity
 
 Localized complexity is no doubt unfavorable. However, system complexity is
@@ -16,5 +21,35 @@ cohesion, SQL complexity, use of frameworks, and algorithmic complexity.
 
 It is often possible to lower system complexity by raising localized complexity.
 (more on this later)
+
+At it's core, Global complexity is about managing dependencies, drawing smart
+bounded contexts and shrewd interface design
+- Reduce dependencies to a bare minimum and make the remaining ones obvious
+
+_A Philosophy of Software Design_ by John Ousterhout
+"Deep Interfaces"
+
+Strategic vs tactical programming
+
+Modules have much simpler interfaces than their implementations
+Cost benefit ratio
+Benefit = functionality
+cost = interface
+
+Any element must reduce complexity by more than would be present without it
+
+Know when to apply design patters and when not too...
+
+
+
+Classitis
+
+``` Java
+FileInputStream fileStream = new FileInputStream(fileName);
+BufferedInputStream bufferedInput = new BufferedInputStream(fileStream);
+ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
+```
+
+
 
 [[Next ->|Wrap it All Up]]

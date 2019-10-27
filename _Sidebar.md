@@ -28,7 +28,7 @@
 
 
 
-- [[Recognizing Complexity]]
+- [[Recognizing Heuristics]]
 - [[Causes of Complexity]]
 - [[Managing Complexity]]
 - [[Wrap it Up]]
