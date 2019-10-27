@@ -56,6 +56,13 @@ There are several popular examples of elegance in mathematics
 - [INSERT YOUR FAVORITE EQUATION HERE]
 - so on, and so on, ad nauseam
 
+> ### Discussion Question
+>
+> 1. Before reading ahead, what makes the formulas above elegant?
+>
+> 1. What is the difference between the elegant formulas and forced symmetries
+>    demonstrated above?
+
 
 
 What makes the math above truly _elegant_ is that they represent the simplest
