@@ -6,8 +6,8 @@ solution." _Software Creativity 2.0_ by Robert Glass
 Elegance is often cited yet seldom fully understood. The term, as it applies to
 software, originates in the mathematics domain.
 
-In order to understand elegance, one must understand _symmetry_. Humans have an
-almost inexplicable obsession with symmetry.
+In order to understand elegance, one must first understand _symmetry_. Humans
+have an almost inexplicable obsession with symmetry.
 - Life on this plant evolved with bilateral symmetry, which may account for
     humans' preoccupation
 - Research indicates that the symmetry is highly correlated to perceived beauty
