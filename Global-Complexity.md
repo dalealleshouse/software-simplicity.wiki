@@ -40,6 +40,8 @@ Any element must reduce complexity by more than would be present without it
 
 Know when to apply design patters and when not too...
 
+Heuristics
+
 
 
 Classitis
