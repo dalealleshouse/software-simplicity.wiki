@@ -71,8 +71,8 @@ Automated complexity metrics have a dark side.
 - Can never access cognitive complexity (complexity as perceived by humans)
     - Variable naming, proper decomposition, readability, superfluous features,
         etc..
-    - e.g. If you have written a lot of C, the second is much simpler. However,
-        the !! confuses many people.
+    - e.g. If you have written a lot of C, the second function is much simpler.
+        However, the !! confuses many people.
         ``` JavaScript
         // cyclomatic complexity = 4
         function isValid(value) {
@@ -155,7 +155,7 @@ metrics" to guide your complexity mitigation endeavors.
 >
 > <details>
 >     <summary>Answer</summary>
-
+>
 > There are several correct answers here. The most common approach is to use
 > Object Oriented principals. The code below demonstrates how to convert the
 > code to implement a factory pattern. According to `es6-plato` tool, the
