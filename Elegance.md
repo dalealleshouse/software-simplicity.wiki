@@ -85,5 +85,4 @@ However, this is a fundamental misunderstanding of the word's meaning. In no
 uncertain terms: **elegance implies simplicity**. Furthermore, elegance
 transcends simplicity.
 
-
 [[Next ->|Intermission]]
