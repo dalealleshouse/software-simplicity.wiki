@@ -1,9 +1,11 @@
-_Elegance_ is a highly sought after property of software systems.
-
 "The trick is first to strive for that elegance, and then, if we can't achieve
 it with an appropriate expenditure of resources, to make sure that, if we are
 forced to a complex solution, it's because the problem is complex, not just our
 solution." _Software Creativity 2.0_ by Robert Glass
+
+
+
+_Elegance_ is a highly sought after property of software systems.
 
 It's been argued that elegance is a suitable reason for adding complexity.
 However, this is a fundamental misunderstanding of the word's meaning. In no

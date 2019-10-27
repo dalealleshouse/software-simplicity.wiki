@@ -127,11 +127,9 @@ philosophy: the existence of objective truth
 
 > ### Discussion Question
 >
-> 1. Did you have a different opinion of where software complexity falls on the
->    subjectivity continuum than you did before this workshop?
+> 1. How do you define elegance as it applies to software?
 >
-> 1. What about the much touted concept of elegance in software design? Does
->    elegant code necessitate complexity?
+> 1. Does elegance necessitate complexity?
 >
 > 1. Can you think of any examples of elegant code?
 
