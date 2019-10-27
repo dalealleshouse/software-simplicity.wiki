@@ -11,7 +11,7 @@ destroyed; it can only be transformed of transferred from one form to another.
         energy of a system  
     ![W](https://latex.codecogs.com/gif.latex?W) = work done by or on the system
     ![Q](https://latex.codecogs.com/gif.latex?Q) = heat added to, or removed
-        from, the system
+        from, the system  
     ![Amount of Energy in a System](https://latex.codecogs.com/gif.latex?U_{T}=U_{i}&plus;W&plus;Q)  
 
 Consider a gearbox as an analogy for a software system. The box is the system
