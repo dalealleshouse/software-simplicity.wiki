@@ -36,6 +36,10 @@ memorization.
 Unlike most of my workshops, there isn't much actual code. This workshop is
 meant to convey a _philosophical concept_ rather than a concrete pattern.
 
+Don't worry if fail to grasp any particular section. The hope is that it is
+approached from enough different angles that at least _something_ with resonate
+with everyone.
+
 ## Feedback
 I want all your feedback, good and bad. Please take my card and contact me with
 your thoughts.

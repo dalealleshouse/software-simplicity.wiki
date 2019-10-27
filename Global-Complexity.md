@@ -6,6 +6,8 @@ More formally, Global Complexity is defined as:
     (![t_{p}](https://latex.codecogs.com/gif.latex?t_{p})) = Time per part  
     ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
 
+Most significant factor to evolveablity
+
 Localized complexity is no doubt unfavorable. However, system complexity is
 cataclysmic.
 
