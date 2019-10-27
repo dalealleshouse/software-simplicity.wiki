@@ -62,7 +62,7 @@ A few examples of **MISAPPLICATION**:
       currentPostionInTheLoop < numberOfItemsInArray;
       currentPostionInTheLoop++
     ) {
-      writeAnArrayItemToTheConsole(someArray[currentPostionInTheLoop]);
+      writeAnArrayItemToTheConsole(someArray, currentPostionInTheLoop);
     }
     ```
 - DRY - failure to discern between _knowledge_ duplication and _code_
