@@ -16,7 +16,7 @@ The focus of local complexity mitigation is:
     * Self describing code that doesn't require comments
     * Small focused functions with limited arguments
 - Testability
-    * Dependency inversion
+    * Inversion of Control
 - Consistency
     * Code reuse
     * DRY - Don't Repeat Yourself
