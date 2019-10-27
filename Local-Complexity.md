@@ -35,7 +35,7 @@ ingesting these principles**.
         subjective endeavor: "Controlling complexity requires a data aware,
         pragmatic approach with an empathises on ascetics."
 - Recall the _Dreyfus Model_, proper application of this concept requires
-    Competent+ skill level
+    a `Competent+` skill level
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
 
