@@ -28,6 +28,14 @@ For the purposes of this workshop:
 There will be a 15 minute break around the 1/2 way point. Plan your coffee
 intake accordingly.
 
+## Level Setting
+There are several sections where exercises and discussion questions precede the
+presentation of the associated content. This is by design as it aids in
+memorization.
+
+Unlike most of my workshops, there isn't much actual code. This workshop is
+meant to convey a _philosophical concept_ rather than a concrete pattern.
+
 ## Feedback
 I want all your feedback, good and bad. Please take my card and contact me with
 your thoughts.
