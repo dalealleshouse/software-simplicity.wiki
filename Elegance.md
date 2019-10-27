@@ -36,10 +36,9 @@ concepts.
 
 ![Operations](./images/operations.png)
 
-In this same vain, assume you want to weight the 3 cakes shown above. A
-different type of symmetry is must be imposed. The weight is actually an
-_approximation_ because it would be impossible to calculate the weight to
-infinite precision.
+In this same vain, assume you want to weigh the 3 cakes shown above. A different
+type of symmetry must be imposed. The weight is only an _approximation_ because
+it would be impossible to calculate the weight to infinite precision.
 
 ![Weight](./images/weight.png)
 
