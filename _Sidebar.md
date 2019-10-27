@@ -6,6 +6,7 @@
 - [[Conservation of Energy]]
 - [[Complexity is Evil Incarnate]]
 - [[Subjectivity]]
+- [[Elegance]]
 - [[Dreyfus Model]]
 - [[Intermission]]
 - [[Complexity Taxonomy]]
@@ -21,7 +22,6 @@
 ## In Progress
 
 
-- [[Elegance]]
 
 
 

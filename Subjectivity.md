@@ -135,4 +135,4 @@ philosophy: the existence of objective truth
 >
 > 1. Can you think of any examples of elegant code?
 
-[[Next ->|Dreyfus Model]]
+[[Next ->|Elegance]]
