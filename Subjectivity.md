@@ -119,12 +119,6 @@ philosophy: the existence of objective truth
 > complexity requires a data aware pragmatic approach with an empathises on
 > ascetics. Mastering a craft requires skill.
 
-> ### Crafts
->
-> Using construction paper, crayons, barbed wire, concrete, natural herbs,
-> iowaska, latex, aardvarks, breakfast cereal, and glue craft a software
-> complexity diorama that captures the very essence of the concept.
-
 > ### Discussion Question
 >
 > 1. How do you define elegance as it applies to software?
@@ -132,5 +126,11 @@ philosophy: the existence of objective truth
 > 1. Does elegance necessitate complexity?
 >
 > 1. Can you think of any examples of elegant code?
+
+> ### Crafts
+>
+> Using construction paper, crayons, barbed wire, concrete, natural herbs,
+> iowaska, latex, aardvarks, breakfast cereal, and glue craft a software
+> complexity diorama that captures the very essence of the concept.
 
 [[Next ->|Elegance]]
