@@ -39,7 +39,7 @@ ingesting these principles**.
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
 
-A few examples of misapplication
+A few examples of **MISAPPLICATION**
 - Meaningful Names
     ``` JavaScript
     // Orginal
@@ -61,6 +61,7 @@ A few examples of misapplication
     ) {
       writeAnArrayItemToTheConsole(someArray[currentPostionInTheLoop]);
     }
+    ```
 
 
 [[Next ->|Global Complexity]]
