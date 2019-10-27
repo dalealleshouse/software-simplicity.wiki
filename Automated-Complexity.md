@@ -100,4 +100,58 @@ metrics" to guide your complexity mitigation endeavors.
 > induce unintended behavior. However, employing them as "canary metrics" can
 > greatly reduce the complexity of the code base.
 
+> Exercise
+>
+> According to the static analysis tool
+> [`es6-plato`](https://www.npmjs.com/package/es6-plato), the cyclomatic
+> complexity of each function in the class below is:
+>
+> - constructor = 9
+> - getCentury = 6
+> - getNationality = 6
+>
+> What approaches would you use to reduce the cyclomatic complexity of the
+> following JavaScript class.
+> ``` JavaScript
+> class Philosopher {
+>   constructor(name) {
+>     if (
+>       name !== 'Descartes' &&
+>       name !== 'Kant' &&
+>       name !== 'Hegel' &&
+>       name !== 'Nietzsche' &&
+>       name !== 'Husserl'
+>     )
+>       throw new Error('Philosopher not found');
+
+>     this.name = name;
+>   }
+
+>   getCentury() {
+>     if (name === 'Descartes' || name === 'Kant') return 18;
+
+>     if (name === 'Hegel' || name === 'Nietzsche') return 19;
+
+>     if (name === 'Husserl') return 20;
+
+>     return null;
+>   }
+
+>   getNationality() {
+>     if (name === 'Descartes') return 'French';
+
+>     if (
+>       name === 'Kant' ||
+>       name === 'Hegel' ||
+>       name === 'Nietzsche' ||
+>       name === 'Husserl'
+>     )
+>       return 'German';
+
+>     return null;
+>   }
+> }
+> ```
+> 
+
 [[Next ->|Local Complexity]]
