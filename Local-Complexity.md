@@ -39,6 +39,7 @@ ingesting these principles**.
 - **The principles are not _checklists_**, they are guidelines and mitigation
     techniques
 
+### A Few Examples
 Misuse of meaningful name guideline. A piece of my soul dies every time I see
 code like this.
 ``` JavaScript
