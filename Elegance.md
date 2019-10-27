@@ -87,7 +87,7 @@ Elegance is something you have to develop and intuition for which is best
 achieved via careful examination of existing elegant code.
 
 Is the study of algorithms a waste of time?
-- On the one hand, many would say yes because modern day tools shield developers
+- On the one hand, many would say yes because modern tools shield developers
     from them
 - The value isn't in regurgitating code, the value lies in the opportunity to
     assiduously scrutinize the "greatest hits" of elegance in software
