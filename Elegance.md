@@ -1,9 +1,9 @@
 _Elegance_ is a highly sought after property of software systems.
 
-The trick is first to strive for that elegance, and then, if we can't achieve it
-with an appropriate expenditure of resources, to make sure that, if we are
+"The trick is first to strive for that elegance, and then, if we can't achieve
+it with an appropriate expenditure of resources, to make sure that, if we are
 forced to a complex solution, it's because the problem is complex, not just our
-solution. - Software Creativity 2.0
+solution." _Software Creativity 2.0_ by Robert Glass
 
 It's been argued that elegance is a suitable reason for adding complexity.
 However, this is a fundamental misunderstanding of the word's meaning. In no
@@ -94,4 +94,3 @@ Saint-Exupery coined, "Perfection is achieved, not when there is nothing more to
 add, but when there is nothing left to take away."
 
 [[Next ->|Intermission]]
-
