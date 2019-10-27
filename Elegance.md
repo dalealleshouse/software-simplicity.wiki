@@ -66,7 +66,7 @@ conceive them without a sense of awe; they are truly beautiful.
 > 1. What is the difference between the elegant formulas and forced symmetries
 >    demonstrated above?
 
-There are two essential attributes of elegant math
+Two essential attributes of elegant math:
 1. Maintain _perfect symmetry_ with the physical world
 1. It's impossible to express them any more concisely
 
