@@ -81,22 +81,34 @@ A few examples of **MISAPPLICATION**
 
     ``` JavaScript
     // Inappropriately refactored to conform to DRY principle
-    class IdObject {
+    class PossessorOfId {
       constructor(id) { this.id = id; }
       getId() { return this.id; }
     }
 
-    class Epistemology  extends IdObject {
+    class Epistemology  extends PossessorOfId {
       constructor(id) { super(id); }
       ...
     }
 
-    class Philosopher  extends IdObject{
+    class Philosopher  extends PossessorOfId{
       constructor(id) { super(id); }
       ...
     }
     ```
 - Single Responsibility Principle - refers to a "single reason to change" not a
     "single behavior"
+    ``` JavaScript
+    // Orginal
+    ```
+
+    ``` JavaScript
+    // Inappropriately refactored to conform to Single Responsibility Principle
+    ```
+> ### Key Concept:
+>
+> Local complexity mitigation techniques are not checklist item to be applied like
+> a recipe. Rather, they are guidelines and principles that requires understanding
+> the context in which they are applied.
 
 [[Next ->|Global Complexity]]
