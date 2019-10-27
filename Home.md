@@ -27,4 +27,10 @@ mother [expletive] software.
 
 See agenda in the side bar:
 
+> ### Important Note:
+>
+> This workshop focuses on simplicity as it applies to code design and
+> implementation. Simplicity in UI and feature design is an entirely different
+> concept (although there is much carry over).
+
 [[Next ->|Introduction]]
