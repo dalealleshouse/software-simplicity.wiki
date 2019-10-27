@@ -1,7 +1,7 @@
 Global complexity is the sum of the local complexity contributed by individual
 system components weighted by the amount of time expended in each component.
-
 More formally, Global Complexity is defined as:
+
 > The global complexity (![C](https://latex.codecogs.com/gif.latex?C)) is
 > determined by the complexity of each part
 > (![c_{p}](https://latex.codecogs.com/gif.latex?c_{p})) weighted by the
