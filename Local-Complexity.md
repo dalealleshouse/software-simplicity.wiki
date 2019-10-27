@@ -68,14 +68,12 @@ A few examples of **MISAPPLICATION**
     // Orginal
     class Widget  {
       constructor(id) { this.id = id; }
-
       getId() { return this.id; }
       ...
     }
 
     class Person  {
       constructor(id) { this.id = id; }
-
       getId() { return this.id; }
       ...
     }
@@ -85,7 +83,6 @@ A few examples of **MISAPPLICATION**
     // Inappropriately refactored to conform to DRY principle
     class IdObject {
       constructor(id) { this.id = id; }
-
       getId() { return this.id; }
     }
 
