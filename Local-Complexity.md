@@ -28,20 +28,16 @@ The focus of local complexity mitigation is:
         - Interface Segregation Principle
         - Dependency Inversion Principle
 
-These are great concepts! Everyone should know, understand, and apply them.
+These are great concepts that everyone should know, understand, and apply.
 There's only one problem: **Most people write significantly worse code after
 ingesting these principles**.
-- These are not _checklists_, they are guidelines and mitigation techniques
 - Application requires judgement and understanding of context
     * Recall from the _Subjectivity_ section that this is not completely
         subjective endeavor: "Controlling complexity requires a data aware
         pragmatic approach with an empathises on ascetics."
 - Recall the _Dreyfus Model_, proper application of this concept requires
     Competent+ skill level
-
-
-SOLID principals
-
-DRY
+- **The principles are not _checklists_**, they are guidelines and mitigation
+    techniques
 
 [[Next ->|Global Complexity]]
