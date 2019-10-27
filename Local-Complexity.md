@@ -40,7 +40,7 @@ ingesting these principles**.
     techniques
 
 A few examples of **MISAPPLICATION**
-- Meaningful Names
+- Meaningful Names - taking the principle to a ridiculous extreme
     ``` JavaScript
     // Orginal
     for(var i = 0; i < someArray.length; i++) {
@@ -50,7 +50,7 @@ A few examples of **MISAPPLICATION**
     ```
 
     ``` JavaScript
-    // Refactored to conform to meaningful name principle
+    // Inappropriately refactored to conform to meaningful name principle
     let currentPostionInTheLoop = 0;
     let numberOfItemsInArray = someArray.length;
 
@@ -62,6 +62,60 @@ A few examples of **MISAPPLICATION**
       writeAnArrayItemToTheConsole(someArray[currentPostionInTheLoop]);
     }
     ```
+- DRY - failure to acknowledge discern between _knowledge_ duplication and
+    _code_ duplication
+    ``` JavaScript
+    // Orginal
+    class Widget  {
+      constructor(id) {
+        this.id = id;
+      }
 
+      getId() {
+        return this.id;
+      }
+
+      ...
+    }
+
+    class Person  {
+      constructor(id) {
+        this.id = id;
+      }
+
+      getId() {
+        return this.id;
+      }
+
+      ...
+    }
+    ```
+
+    ``` JavaScript
+    // Inappropriately refactored to conform to DRY principle
+    class IdObject {
+      constructor(id) {
+        this.id = id;
+      }
+
+      getId() {
+        return this.id;
+      }
+    }
+
+    class Widget  extends IdObject {
+      constructor(id) {
+        super(id);
+      }
+      ...
+    }
+
+    class Person  extends IdObject{
+      constructor(id) {
+        super(id);
+      }
+      ...
+    }
+    ```
 
 [[Next ->|Global Complexity]]
