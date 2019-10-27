@@ -4,6 +4,7 @@ Consider the law of _Conservation of Energy_: Energy can neither be created nor
 destroyed; it can only be transformed of transferred from one form to another.
 - In case there are any persnickety workshop attendees, I'll provide the
     equation; however, it's not particularly relevant to the analogy
+    test
 
     ![U sub T](https://latex.codecogs.com/gif.latex?U_{T}) = total internal
         energy of a system  
