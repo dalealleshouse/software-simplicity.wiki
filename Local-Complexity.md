@@ -48,7 +48,6 @@ A few examples of **MISAPPLICATION**:
     ``` JavaScript
     // Orginal
     for(var i = 0; i < someArray.length; i++) {
-      writeln(someArray[i]);
       conole.write(someArray[i]);
     }
     ```
