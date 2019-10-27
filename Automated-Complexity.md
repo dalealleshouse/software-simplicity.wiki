@@ -158,7 +158,7 @@ metrics" to guide your complexity mitigation endeavors.
 >
 > There are several correct answers. The most common approach is to use Object
 > Oriented principals. The code below demonstrates how to implement a factory
-> pattern. According to `es6-plato` tool, the `philosopherFactory` has a
+> pattern. According to the `es6-plato` tool, the `philosopherFactory` has a
 > cyclomatic complexity of 2 and everything else is 1.
 >
 > ``` JavaScript
