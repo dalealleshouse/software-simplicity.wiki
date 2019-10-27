@@ -156,11 +156,10 @@ metrics" to guide your complexity mitigation endeavors.
 > <details>
 >     <summary>Answer</summary>
 >
-> There are several correct answers here. The most common approach is to use
-> Object Oriented principals. The code below demonstrates how to convert the
-> code to implement a factory pattern. According to `es6-plato` tool, the
-> `philosopherFactory` has a cyclomatic complexity of 2 and everything else is
-> 1.
+> There are several correct answers. The most common approach is to use Object
+> Oriented principals. The code below demonstrates how to implement a factory
+> pattern. According to `es6-plato` tool, the `philosopherFactory` has a
+> cyclomatic complexity of 2 and everything else is 1.
 >
 > ``` JavaScript
 > class Descartes {
