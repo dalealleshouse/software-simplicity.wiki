@@ -45,7 +45,8 @@ it would be impossible to calculate the weight to infinite precision.
 This type of artificial symmetry is obviously useful but it would be **difficult
 to categorize it as elegant**. Elegance is a much deeper concept.
 
-There are several popular examples of elegance in mathematics
+There are several popular examples of elegance in mathematics. It's difficult to
+conceive them without a sense of awe; they are truly beautiful.
 - Pi is the ratio of a circle's circumference (C) to it's diameter (d).  
     ![Pi](https://latex.codecogs.com/gif.latex?\pi=\frac{C}{d})
 - The wave equation describes how waves propagate.  
@@ -58,11 +59,14 @@ There are several popular examples of elegance in mathematics
 
 > ### Discussion Question
 >
-> 1. Before reading ahead, what makes the formulas above elegant?
+> Before reading ahead, answer the following questions.
+>
+> 1. What makes the formulas above elegant?
 >
 > 1. What is the difference between the elegant formulas and forced symmetries
 >    demonstrated above?
 
+There are two esseintial p
 
 
 What makes the math above truly _elegant_ is that they represent the simplest
