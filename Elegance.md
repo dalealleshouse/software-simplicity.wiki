@@ -67,8 +67,14 @@ conceive them without a sense of awe; they are truly beautiful.
 >    demonstrated above?
 
 Two essential attributes of elegant math:
-1. Maintain _perfect symmetry_ with the physical world
+1. Maintain _perfect symmetry_ (congruence) with the physical world
 1. It's impossible to express them any more concisely
+
+> ### Side Bar
+>
+> In mathematics, perfect symmetry implies continuous rather than discrete
+> measurement. This is a bit of minutia that we'll ignore. For our purposes,
+> assume perfect symmetry implies congruence with reality.
 
 Elegant math is the simplest possible form of _perfect symmetry_ with the world.
 The same is true true of code: **elegant code boils away superfluous constructs
