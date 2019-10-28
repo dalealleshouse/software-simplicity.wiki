@@ -4,7 +4,7 @@ as well as the malleability of the architecture.
     * There is no doubt an exception to every concept presented here; don't let
         that distract from the general truth
 - Local complexity requires an awareness of context; global complexity requires
-    context mastery tempered with wisdom.
+    context mastery tempered with _wisdom_
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
 
 ## Global/Local Opposition
