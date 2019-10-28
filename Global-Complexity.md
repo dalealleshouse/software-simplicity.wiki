@@ -9,8 +9,8 @@ as the malleability of the architecture.
         and _when you should_ implement a design pattern
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
 - Most significant factor in the "evolveablity" of a system
-- Local complexity is no doubt unfavorable. However, system complexity is
-    cataclysmic.
+- Local complexity is no doubt unfavorable; however, system complexity is
+    cataclysmic
 
 The local/global dichotomy is a shift in thinking
 - Mitigating _local_ complexity requires _tactical_ thinking
