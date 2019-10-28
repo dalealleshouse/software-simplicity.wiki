@@ -107,7 +107,8 @@ consumer is forced to understand implementation details
 **NOTE**: This section is spare due to time constraints, there is much more that
 could be said
 
-Concisely stated, from a global complexity perspective, fewer dependencies is
+A critical component of global complexity is the number of dependencies;
+concisely stated, from a global complexity perspective, fewer dependencies is
 always better.
 - Every dependency has the potential of unpredictable side effects
     - Chaos theory applies to software systems and every dependency has
@@ -116,8 +117,7 @@ always better.
     and make the necessary ones as obvious as possible" _A Philosophy of
     Software Design_ by John Ousterhout
 
-A critical component of global complexity is the number of dependencies. There
-are two types of dependencies:
+There are two types of dependencies:
 1. Dependencies between modules in the system
 1. External dependencies on frameworks and libraries
 
