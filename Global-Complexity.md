@@ -1,17 +1,20 @@
 Global complexity is holistic measure of the complexity of the system as whole
 as well as the malleability of the architecture.
-- Most difficult complexity categorization to understand
+- Most difficult complexity categorization to understand as it requires _wisdom_
+    * There is no doubt an exception to every concept presented here; don't let
+        that distract from the general truth
 - Local complexity requires an awareness of context; global complexity requires
     context mastery tempered with wisdom.
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
 
 Before going any further, understand one thing: **this is NOT an indictment on
-local complexity mitigation**.
+local complexity mitigation** (this is your first opportunity to apply wisdom)
 - The intent it to illustrate the relationship between local and global
     complexity
-- Complexity mitigation techniques aren't checklist items
-- Temper techniques with wisdom
+- **Complexity mitigation techniques aren't checklist items**
+- Temper techniques with _wisdom_ (there's that word again)
 
+## Deep Interfaces
 On some aspects, local and global simplicity are opposed
 
 ![Complexity Balance](./images/complexity_balance.png)
@@ -20,7 +23,7 @@ The antagonistic relationship between local and global complexity can be summed
 up in one concept: **Deep Interfaces**.
 - The term Deep Interfaces originates from the book _A Philosophy of Software
     Design_ by John Ousterhout
-- Typically result in fewer large files as opposed to many small files
+- Typically results in fewer large files as opposed to many small files
 - Deep interfaces hide _smart implementations_ behind _stupid interfaces_
 - The consumer of a deep interface requires little to no understanding of
     implementation details
@@ -29,6 +32,14 @@ up in one concept: **Deep Interfaces**.
 >
 > Can you come up with popular examples of a deep and shallow interfaces
 
+A popular example
+``` Java
+// Marshalling an object stored in a file
+FileInputStream fileStream = new FileInputStream(fileName);
+BufferedInputStream bufferedInput = new BufferedInputStream(fileStream);
+ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
+```
+- The three classes are shallow interface
 
 
 
@@ -91,11 +102,6 @@ Heuristics
 
 Classitis
 
-``` Java
-FileInputStream fileStream = new FileInputStream(fileName);
-BufferedInputStream bufferedInput = new BufferedInputStream(fileStream);
-ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
-```
 
 
 
