@@ -72,7 +72,9 @@ The concept is best illustrated via a simple formula
 Information hiding is the ability of an interface to shield consumers from
 implementation details
 - There is always going to be a few particularly ugly implementation details,
-    the only option is to hide the ugliness behind a attractive interface
+    the only option is to hide the ugliness behind an attractive interface
+    * Oh beautify deep interface, shall I compare thee to a summers day? Thou
+        art more lovey and more temperate
 - Hiding ugly code behind an interface that seldom requires attention will
     reduce global complexity
 
