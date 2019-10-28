@@ -69,3 +69,8 @@
     (https://www.amazon.com/dp/B007CNRCAO/ref=cm_sw_em_r_mt_dp_U_G8BTDb71V9H7P)
 - How to Write a Spell Checker, Peter Norvig
     (http://norvig.com/spell-correct.html)
+- Domain-Driven Design: Tackling Complexity in the Heart of Software, Eric Evans
+    (https://www.amazon.com/dp/B00794TAUG/ref=cm_sw_em_r_mt_dp_U_4FWTDbE3H70D2)
+- Building Evolutionary Architectures: Support Constant Change, Neal Ford,
+    Rebecca Parsons, and Patrick Kua
+    (https://www.amazon.com/dp/B075RR1XVG/ref=cm_sw_em_r_mt_dp_U_AHWTDb55N0F0Y)

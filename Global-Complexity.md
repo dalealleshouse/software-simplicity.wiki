@@ -87,7 +87,14 @@ consumer is forced to understand implementation details
 	  }
 	}
     ```
-
+- The largest contributing factor to abstraction leakage is poor _Bounded
+    Contexts_. A full treatment of bounded contexts are outside of the scope of
+    this workshop. However, it's an **immensely important** concept. See the
+    sources below for a full treatment of the concept.
+    * _Building Evolutionary Architectures: Support Constant Change_ by Neal
+        Ford, Rebecca Parsons, and Patrick Kua
+    * Domain-Driven Design: Tackling Complexity in the Heart of Software, Eric
+        Evans
 
 
 ----
