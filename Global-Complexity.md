@@ -54,8 +54,8 @@ The concept is best illustrated via a simple formula
 
 > ### Key Concept
 >
-> The interface of a class should be much less complex than the functionality
-> it's hiding.
+> The interface of a component should be much less complex than the
+> functionality it's hiding.
 
 ## Information Hiding
 
