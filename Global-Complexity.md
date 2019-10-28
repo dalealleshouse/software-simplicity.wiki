@@ -1,8 +1,9 @@
-Global complexity is the measure of understandability of the system as as whole
+Global complexity is holistic measure of the complexity of the system as whole
 as well as the malleability of the architecture.
 - Most difficult complexity categorization to understand
 - Local complexity requires an awareness of context; global complexity requires
     context mastery tempered with wisdom.
+- Includes coupling, cohesion, data design, frameworks, interface design, etc...
 
 Before going any further, understand one thing: **this is NOT an indictment on
 local complexity mitigation**.
@@ -11,10 +12,38 @@ local complexity mitigation**.
 - Complexity mitigation techniques aren't checklist items
 - Temper techniques with wisdom
 
-On some aspects, local and global simplicity is opposed
+On some aspects, local and global simplicity are opposed
 
 ![Complexity Balance](./images/complexity_balance.png)
 
+The antagonistic relationship between local and global complexity can be summed
+up in one concept: **Deep Interfaces**.
+- The term Deep Interfaces originates from the book _A Philosophy of Software
+    Design_ by John Ousterhout
+- Typically result in fewer large files as opposed to many small files
+- Deep interfaces hide _smart implementations_ behind _stupid interfaces_
+- The consumer of a deep interface requires little to no understanding of
+    implementation details
+
+> ### Discussion Question
+>
+> Can you come up with popular examples of a deep and shallow interfaces
+
+
+
+
+
+
+
+
+----
+There are three major components:
+1. Managing Dependencies
+1. Smart Bounded Contexts
+1. Shrewd Interface Design
+
+Cost of each component in the system
+complexity of component interface / complexity present if item isn't present
 
 Global complexity is the sum of the local complexity contributed by individual
 system components weighted by the amount of time expended in each component.
