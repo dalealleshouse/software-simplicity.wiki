@@ -1,3 +1,19 @@
+Heuristics for identifying complexity
+- Any code that elicits a visceral reaction is complex
+    * Fear of changing
+    * Angst associated with working on it
+- Change amplification
+    * A simple change requires many code modifications
+- Cognitive load
+   * APIs with many methods, global variables, inconsistencies, dependencies
+       between modules
+   * Sometimes an approach that requires more lines of code is simpler because
+       it reduces cognitive load
+- Opacity
+    * It is not obvious which pieces of code must be modified to complete a
+        task, or what information a developer must have to carry out a task
+    * These are by far the worst
+
 In spite of all the unfavorable outcomes, developers rarely recognize complexity
 they have created. I've rarely spoken to a developer whom, despite the state of
 their code, believed that they lacked profundity with complexity and how to
@@ -36,22 +52,6 @@ of years.
     know"
 
 </details>
-
-A few heuristics for identifying complexity
-- Any code that elicits a visceral reaction is complex
-    * Fear of changing
-    * Angst associated with working on it
-- Change amplification
-    * A simple change requires many code modifications
-- Cognitive load
-   * APIs with many methods, global variables, inconsistencies, dependencies
-       between modules
-   * Sometimes an approach that requires more lines of code is simpler because
-       it reduces cognitive load
-- Opacity
-    * It is not obvious which pieces of code must be modified to complete a
-        task, or what information a developer must have to carry out a task
-    * These are by far the worst
 
 > ### Key Concept:
 >
