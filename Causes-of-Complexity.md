@@ -7,16 +7,12 @@ Anna Karenina
 
 Specific causes of complexity
 - Poor Dependency Management
-    * One of the goals of software design is to reduce the number of
-        dependencies and make the necessary ones as obvious as possible.
-    * Poor module decomposition
-        - For more info, read _On the Criteria to be Used in Decomposing Systems
-            into Modules_ by David Parnas
+- Poor module decomposition
+    * For more info, read _On the Criteria to be Used in Decomposing Systems
+        into Modules_ by David Parnas
 - Obscurity
     * Important information is not obvious
     * Inconsistency often contributes to obscurity
-    * The need for extensive documentation is a sign that your design is too
-        obscure
 - Lack of Architectural Congruence
     * Competing factions
     * Switching pairs too frequently

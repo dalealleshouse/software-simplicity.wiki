@@ -9,7 +9,8 @@ Heuristics for identifying complexity
        between modules
    * Sometimes an approach that requires more lines of code is simpler because
        it reduces cognitive load
-   * If your software requires excessive documentation, it's too complex
+    * The need for extensive documentation is a sign that your design is too
+        obscure
 - Opacity
     * It is not obvious which pieces of code must be modified to complete a
         task, or what information a developer must have to carry out a task
