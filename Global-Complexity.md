@@ -1,5 +1,5 @@
-Global complexity is a holistic measure of the complexity of the system as well
-as the malleability of the architecture.
+Global complexity is a holistic measure of the complexity of a system as well as
+the malleability of the architecture.
 - Most difficult complexity categorization to understand as it requires _wisdom_
     * There is no doubt an exception to every concept presented here; don't let
         that distract from the general truth
