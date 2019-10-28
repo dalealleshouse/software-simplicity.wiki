@@ -31,10 +31,6 @@ up in one concept: _Deep Interfaces_.
 - The consumer of a deep interface requires little to no understanding of
     implementation details
 
-> ### Discussion Question
->
-> Can you come up with popular examples of a deep and shallow interfaces
-
 A popular example of shallow interfaces
 ``` Java
 // Marshalling an object stored in a file
@@ -42,6 +38,11 @@ FileInputStream fileStream = new FileInputStream(fileName);
 BufferedInputStream bufferedInput = new BufferedInputStream(fileStream);
 ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
 ```
+
+> ### Discussion Question
+>
+> Can you come up with other popular examples of deep and shallow interfaces
+
 
 The value of each class present in a system is calculated as:
 - ![V](https://latex.codecogs.com/gif.latex?V) = Component
