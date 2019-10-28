@@ -130,22 +130,6 @@ _A Philosophy of Software Design_ by John Ousterhout
 
 Strategic vs tactical programming
 
-Modules have much simpler interfaces than their implementations
-Cost benefit ratio
-Benefit = functionality
-cost = interface
-
-Any element must reduce complexity by more than would be present without it
-
 Know when to apply design patters and when not too...
-
-Heuristics
-
-
-
-Classitis
-
-
-
 
 [[Next ->|Wrap it All Up]]
