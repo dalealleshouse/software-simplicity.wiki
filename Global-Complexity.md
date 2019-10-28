@@ -6,7 +6,7 @@ as the malleability of the architecture.
 - Local complexity requires an awareness of context; global complexity requires
     context mastery tempered with _wisdom_
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
-- Most significant factor to the "evolveablity" of a system
+- Most significant factor in the "evolveablity" of a system
 
 ## Global/Local Opposition
 Before going any further, understand one thing: **this is NOT an indictment on
@@ -23,8 +23,8 @@ On some aspects, local and global simplicity are opposed
 ## Deep Interfaces
 
 The antagonistic relationship between local and global complexity can be summed
-up in one concept: **Deep Interfaces**.
-- The term Deep Interfaces originates from the book _A Philosophy of Software
+up in one concept: _Deep Interfaces_.
+- The term _Deep Interface_ originates from the book _A Philosophy of Software
     Design_ by John Ousterhout
 - Typically results in fewer large files as opposed to many small files
 - Deep interfaces hide _smart implementations_ behind _stupid interfaces_
