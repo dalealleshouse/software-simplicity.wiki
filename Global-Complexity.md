@@ -13,7 +13,7 @@ local complexity mitigation**.
 
 On some aspects, local and global simplicity is opposed
 
-![Global vs Local](./images/global_local.ng)
+![Complexity Balance](./images/complexity_balance.png)
 
 
 Global complexity is the sum of the local complexity contributed by individual
