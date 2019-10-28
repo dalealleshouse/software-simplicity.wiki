@@ -74,7 +74,7 @@ Again, a simple formula illustrates the concept concisely
 
 The opposite of Information Hiding is _Abstraction Leakage_ which occurs when a
 consumer is forced to understand implementation details
-- A popular example is a `ref` is `React`; the consumer is forced to understand
+- A popular example is a `React` `ref`; the consumer is forced to understand
     the DOM which is is what `React` is meant to hide
     ``` JavaScript
 	class MyComponent extends React.Component {
