@@ -56,8 +56,8 @@ of years.
 
 > ### Key Concept:
 >
-> Complexity can be difficult to recognize due to psychological phenomenon.
-> However, there are some simple heuristics can help identify complexity.
+> Complexity can be difficult to recognize due to psychological phenomenon;
+> however, there are some simple heuristics can help identify complexity.
 
 > ### Discussion Question:
 >
