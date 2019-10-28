@@ -23,7 +23,7 @@ prevent it.
 Why is complexity difficult to recognize?
 - Avoiding complexity seems simple, so it is often approached with hubris
 - Identifying complexity requires a certain amount of experience and there is no
-    shortcut to experience. (more on this in part 2)
+    shortcut to experience. (recall the Dreyfus model)
 - Familiarity is often conflated with simplicity
     * See _Simple Made Easy_ by Rick Hickey for full treatment
     * See the "sunk-cost" fallacy. People tend to pugnaciously defend
