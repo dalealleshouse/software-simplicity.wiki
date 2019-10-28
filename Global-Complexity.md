@@ -34,6 +34,8 @@ The antagonistic relationship between local and global complexity can be summed
 up in one concept: _Deep Interfaces_.
 
 ## Deep Interfaces
+![Deep Interface](./deep_interface.png)
+
 The term _Deep Interface_ originates from the book _A Philosophy of Software
 Design_ by John Ousterhout
 - Typically results in fewer large files as opposed to many small files
