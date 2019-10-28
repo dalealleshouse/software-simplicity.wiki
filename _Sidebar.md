@@ -13,6 +13,7 @@
     * [[Automated Complexity]]
     * [[Local Complexity]]
     * [[Global Complexity]]
+- [[Complexity Heuristics]]
 
 
 
@@ -28,7 +29,6 @@
 
 
 
-- [[Complexity Heuristics]]
 - [[Causes of Complexity]]
 - [[Managing Complexity]]
 - [[Wrap it Up]]
