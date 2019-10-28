@@ -68,10 +68,10 @@ implementation details
     reduce global complexity
 
 Again, a simple formula illustrates the concept concisely
-- ![C](https://latex.codecogs.com/gif.latex?C) = Global complexity  
+- ![G](https://latex.codecogs.com/gif.latex?G) = Global complexity  
     ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of part  
     ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
-    ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
+    ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{p}&space;c_{p}t_{p})
 
 
 
