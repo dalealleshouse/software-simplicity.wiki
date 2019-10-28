@@ -43,13 +43,13 @@ ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
 ```
 
 The value of each class present in a system is calculated as:
-- [V](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}}) = Component
+- ![V](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}}) = Component
     value  
-    [C sub i](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}}) =
+    ![C sub i](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}}) =
     Interface complexity  
-    [C sub f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}}) =
+    ![C sub f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}}) =
     Complexity of added functionality  
-    [V = C sub i / C sub
+    ![V = C sub i / C sub
     f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C{f}})
 
 
