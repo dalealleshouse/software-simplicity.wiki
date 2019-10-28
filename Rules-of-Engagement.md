@@ -40,9 +40,9 @@ Don't worry if fail to grasp any particular section. The hope is that it is
 approached from enough different angles that at least _something_ with resonate
 with everyone.
 
-I have a rater unique sense of humor that manifests itself in my workshops. Many
-people don't get it, I'm sure there is someone, somewhere that enjoys it. Who
-knows, that someone could be you...
+I have a rather unique sense of humor that manifests itself in my workshops.
+Many people don't get it, I'm sure there is someone that enjoys it. Who knows,
+that someone could be you...
 
 ## Feedback
 I want all your feedback, good and bad. Please take my card and contact me with

@@ -1,15 +1,31 @@
+Global complexity is the measure of understandability of the system as as whole
+as well as the malleability of the architecture.
+- Most difficult complexity categorization to understand
+- Local complexity requires an awareness of context; global complexity requires
+    context mastery tempered with wisdom.
+
+Before going any further, understand one thing: **this is NOT an indictment on
+local complexity mitigation**.
+- The intent it to illustrate the relationship between local and global
+    complexity
+- Complexity mitigation techniques aren't checklist items
+- Temper techniques with wisdom
+
+On some aspects, local and global simplicity is opposed
+
+![Global vs Local](./images/global_local.png)
+
+
 Global complexity is the sum of the local complexity contributed by individual
 system components weighted by the amount of time expended in each component.
 More formally, Global Complexity is defined as:
-- (![C](https://latex.codecogs.com/gif.latex?C)) = Global complexity  
-    (![c_{p}](https://latex.codecogs.com/gif.latex?c_{p})) = Complexity of part  
-    (![t_{p}](https://latex.codecogs.com/gif.latex?t_{p})) = Time per part  
+- ![C](https://latex.codecogs.com/gif.latex?C) = Global complexity  
+    ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of part  
+    ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
     ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
 
 Locate problematic code and sequester it from the rest of the system
 
-Local complexity requires an awareness of context. Global complexity requires a
-level context mastery tempered with wisdom.
 
 Most significant factor to evolveablity
 
