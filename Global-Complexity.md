@@ -74,7 +74,7 @@ implementation details
 - Deep interfaces hide a lot of information
 - There is always going to be a few particularly ugly implementation details,
     the only option is to hide the ugliness behind an attractive interface
-    * Oh beautify deep interface, shall I compare thee to a summers day? Thou
+    * Oh beautiful deep interface, shall I compare thee to a summers day? Thou
         art more lovey and more temperate
 - Hiding ugly code behind an interface that seldom requires attention will
     reduce global complexity
