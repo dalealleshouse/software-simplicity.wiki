@@ -103,6 +103,11 @@ consumer is forced to understand implementation details
     * _Domain-Driven Design: Tackling Complexity in the Heart of Software_ by
         Eric Evans
 
+> ### Key Concept:
+>
+> A properly designed interface should hide all implementation details from the
+> consumer. Abstraction leakage is likely due to poorly planned bounded contexts.
+
 ## Managing Dependencies
 **NOTE**: This section is spare due to time constraints, there is much more that
 could be said
@@ -116,25 +121,15 @@ always better.
 - "One of the goals of software design is to reduce the number of dependencies
     and make the necessary ones as obvious as possible" _A Philosophy of
     Software Design_ by John Ousterhout
+- **Dependencies should should never be added unless the net effect is reduced
+    global complexity**
 
 There are two types of dependencies:
 1. Dependencies between modules in the system
 1. External dependencies on frameworks and libraries
 
-A few thoughts on adding dependencies
-- Bad Reasons
-    * Lack of understanding how to accomplish a task without it
-    * "Industry Standard"
-    * We'll need it eventually
-- Good Reasons
-    * Reduction of global complexity
-
-### Key Concept
-
-
-
-_A Philosophy of Software Design_ by John Ousterhout
-
-Know when to apply design patters and when not too...
+> ### Key Concept
+>
+> Avoid dependencies whenever possible
 
 [[Next ->|Wrap it All Up]]
