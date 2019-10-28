@@ -66,6 +66,8 @@ implementation details
 - _Abstraction Leakage_ occurs when consumers require implementation knowledge
 - Hiding ugly code behind an interface that seldom requires attention will
     reduce global complexity
+
+Again, a simple formula illustrates the concept concisely
 - ![C](https://latex.codecogs.com/gif.latex?C) = Global complexity  
     ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of part  
     ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
