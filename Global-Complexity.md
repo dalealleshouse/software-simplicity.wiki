@@ -43,16 +43,14 @@ ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
 >
 > Can you come up with other popular examples of deep and shallow interfaces
 
-
-The value of each class present in a system is calculated as:
-- ![V](https://latex.codecogs.com/gif.latex?V) = Component
-    value  
-    ![C sub i](https://latex.codecogs.com/gif.latex?C_{i}) =
-    Interface complexity  
-    ![C sub f](https://latex.codecogs.com/gif.latex?C_{f}) =
-    Complexity of added functionality  
+The concept is best illustrated via a simple formula
+- ![V](https://latex.codecogs.com/gif.latex?V) = Component value  
+    ![C sub i](https://latex.codecogs.com/gif.latex?C_{i}) = Interface
+        complexity  
+    ![C sub f](https://latex.codecogs.com/gif.latex?C_{f}) = Complexity of added
+        functionality  
     ![V = C sub i / C sub
-    f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C_{f}})
+        f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C_{f}})
 
 > ### Key Concept
 >
