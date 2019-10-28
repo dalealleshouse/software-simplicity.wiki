@@ -26,8 +26,8 @@ Why is complexity difficult to recognize?
     shortcut to experience. (recall the Dreyfus model)
 - Familiarity is often conflated with simplicity
     * See _Simple Made Easy_ by Rick Hickey for full treatment
-    * See the "sunk-cost" fallacy. People tend to pugnaciously defend
-        technologies for which they are familiar.
+    * "Mere-Exposure Effect" People tend to pugnaciously defend technologies for
+        which they are familiar.
 - Cognitive Dissonance - mental discomfort experienced by a person who holds two
     or more contradictory ideas which is triggered when a belief clashes with
     evidence
@@ -56,9 +56,8 @@ of years.
 
 > ### Key Concept:
 >
-> Complexity can be difficult to recognize due to psychological phenomenon and
-> subjectivity. However, there are some simple heuristics can help identify
-> complexity.
+> Complexity can be difficult to recognize due to psychological phenomenon.
+> However, there are some simple heuristics can help identify complexity.
 
 > ### Discussion Question:
 >
