@@ -63,7 +63,6 @@ Information hiding is the ability of an interface to shield consumers from
 implementation details
 - There is always going to be a few particularly ugly implementation details,
     the only option is to hide the ugliness behind a attractive interface
-- _Abstraction Leakage_ occurs when consumers require implementation knowledge
 - Hiding ugly code behind an interface that seldom requires attention will
     reduce global complexity
 
@@ -73,6 +72,21 @@ Again, a simple formula illustrates the concept concisely
     ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
     ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{p}&space;c_{p}t_{p})
 
+The opposite of Information Hiding is _Abstraction Leakage_ which occurs when a
+consumer is forced to understand implementation details
+- A popular example is a `ref` is `React`; the consumer is forced to understand
+    the DOM which is is what `React` is meant to hide
+    ``` JavaScript
+	class MyComponent extends React.Component {
+	  constructor(props) {
+		super(props);
+		this.myRef = React.createRef();
+	  }
+	  render() {
+		return <div ref={this.myRef} />;
+	  }
+	}
+    ```
 
 
 
