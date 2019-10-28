@@ -5,8 +5,8 @@ as the malleability of the architecture.
         that distract from the general truth
 - Local complexity requires an awareness of context; global complexity requires
     context mastery tempered with _wisdom_
-    * It's the difference between knowing _how_ to implement a design patter and
-        _when you should_ implement a design pattern
+    * It's the difference between knowing _how_ to implement a design pattern
+        and _when you should_ implement a design pattern
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
 - Most significant factor in the "evolveablity" of a system
 - Local complexity is no doubt unfavorable. However, system complexity is
