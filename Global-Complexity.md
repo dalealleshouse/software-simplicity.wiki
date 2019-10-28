@@ -71,6 +71,7 @@ The concept is best illustrated via a simple formula
 ## Information Hiding
 Information hiding is the ability of an interface to shield consumers from
 implementation details
+- Deep interfaces hide a lot of information
 - There is always going to be a few particularly ugly implementation details,
     the only option is to hide the ugliness behind an attractive interface
     * Oh beautify deep interface, shall I compare thee to a summers day? Thou
