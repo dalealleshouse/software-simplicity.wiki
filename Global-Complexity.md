@@ -110,8 +110,8 @@ consumer is forced to understand implementation details
 > consumer. Abstraction leakage is likely due to poorly planned bounded contexts.
 
 ## Managing Dependencies
-**NOTE**: This section is spare due to time constraints, there is much more that
-could be said
+**NOTE**: This section is sparse due to time constraints, there is much more
+that could be said
 
 A critical component of global complexity is the number of dependencies;
 concisely stated, fewer dependencies is always better.
