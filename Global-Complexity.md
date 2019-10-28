@@ -5,6 +5,8 @@ as the malleability of the architecture.
         that distract from the general truth
 - Local complexity requires an awareness of context; global complexity requires
     context mastery tempered with _wisdom_
+    * It's the difference between knowing how to implement a design patter and
+        when you should implement a design pattern
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
 - Most significant factor in the "evolveablity" of a system
 - Local complexity is no doubt unfavorable. However, system complexity is
@@ -102,24 +104,24 @@ consumer is forced to understand implementation details
         Eric Evans
 
 ## Managing Dependencies
+**NOTE**: This section is spare due to time constraints, there is much more that
+could be said
+
 A critical component of global complexity is the number of dependencies. There
 are two types of dependencies:
 1. Dependencies between modules in the system
 1. External dependencies on frameworks and libraries
 
+Concisely stated, from a global complexity perspective, fewer dependencies is
+always better.
+- Every dependency has the potential of unpredictable side effects
+- "One of the goals of software design is to reduce the number of dependencies
+    and make the necessary ones as obvious as possible" by _A Philosophy of
+    Software Design_ by John Ousterhout
 
-----
-1. Managing Dependencies
 
-
-At it's core, Global complexity is about managing dependencies, drawing smart
-bounded contexts and shrewd interface design
-- Reduce dependencies to a bare minimum and make the remaining ones obvious
 
 _A Philosophy of Software Design_ by John Ousterhout
-"Deep Interfaces"
-
-Strategic vs tactical programming
 
 Know when to apply design patters and when not too...
 
