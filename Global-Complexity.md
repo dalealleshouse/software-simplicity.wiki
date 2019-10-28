@@ -52,8 +52,24 @@ The value of each class present in a system is calculated as:
     ![V = C sub i / C sub
     f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C_{f}})
 
+> ### Key Concept
+>
+> The interface of a class should be much less complex than the functionality
+> it's hiding.
 
+## Information Hiding
 
+Information hiding is the ability of an interface to shield consumers from
+implementation details
+- There is always going to be a few particularly ugly implementation details,
+    the only option is to hide the ugliness behind a attractive interface
+- _Abstraction Leakage_ occurs when consumers require implementation knowledge
+- Hiding ugly code behind an interface that seldom requires attention will
+    reduce global complexity
+- ![C](https://latex.codecogs.com/gif.latex?C) = Global complexity  
+    ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of part  
+    ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
+    ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
 
 
 
@@ -67,13 +83,6 @@ There are three major components:
 Cost of each component in the system
 complexity of component interface / complexity present if item isn't present
 
-Global complexity is the sum of the local complexity contributed by individual
-system components weighted by the amount of time expended in each component.
-More formally, Global Complexity is defined as:
-- ![C](https://latex.codecogs.com/gif.latex?C) = Global complexity  
-    ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of part  
-    ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
-    ![Complexity](https://latex.codecogs.com/gif.latex?C=&space;\sum_{p}&space;c_{p}t_{p})
 
 Locate problematic code and sequester it from the rest of the system
 
