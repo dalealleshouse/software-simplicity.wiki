@@ -34,14 +34,13 @@ up in one concept: **Deep Interfaces**.
 >
 > Can you come up with popular examples of a deep and shallow interfaces
 
-A popular example
+A popular example of shallow interfaces
 ``` Java
 // Marshalling an object stored in a file
 FileInputStream fileStream = new FileInputStream(fileName);
 BufferedInputStream bufferedInput = new BufferedInputStream(fileStream);
 ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
 ```
-- The three classes are shallow interface
 
 
 
