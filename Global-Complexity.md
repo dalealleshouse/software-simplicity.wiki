@@ -114,8 +114,7 @@ consumer is forced to understand implementation details
 could be said
 
 A critical component of global complexity is the number of dependencies;
-concisely stated, from a global complexity perspective, fewer dependencies is
-always better.
+concisely stated, fewer dependencies is always better.
 - Every dependency has the potential of unpredictable side effects
     - Chaos theory applies to software systems and every dependency has
         _butterfly effects_
