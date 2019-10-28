@@ -30,11 +30,12 @@ On some aspects, local and global simplicity are opposed
 
 ![Complexity Balance](./images/complexity_balance.png)
 
-## Deep Interfaces
 The antagonistic relationship between local and global complexity can be summed
 up in one concept: _Deep Interfaces_.
-- The term _Deep Interface_ originates from the book _A Philosophy of Software
-    Design_ by John Ousterhout
+
+## Deep Interfaces
+The term _Deep Interface_ originates from the book _A Philosophy of Software
+Design_ by John Ousterhout
 - Typically results in fewer large files as opposed to many small files
 - Deep interfaces hide _smart implementations_ behind _stupid interfaces_
 - The consumer of a deep interface requires little to no understanding of
