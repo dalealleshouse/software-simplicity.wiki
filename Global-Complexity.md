@@ -132,4 +132,15 @@ There are two types of dependencies:
 >
 > Avoid dependencies whenever possible
 
-[[Next ->|Wrap it All Up]]
+**Recommend Reading**
+- _A Philosophy of Software Design_ by John Ousterhout
+- _Building Evolutionary Architectures: Support Constant Change_ by Neal Ford,
+    Rebecca Parsons, and Patrick Kua
+- _Domain-Driven Design: Tackling Complexity in the Heart of Software_ by Eric
+    Evans
+
+> ### Discussion Question:
+>
+> How do you recognize complexity in a system?
+
+[[Next ->|Complexity Heuristics]]
