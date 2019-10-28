@@ -7,6 +7,7 @@ as well as the malleability of the architecture.
     context mastery tempered with wisdom.
 - Includes coupling, cohesion, data design, frameworks, interface design, etc...
 
+## Global/Local Opposition
 Before going any further, understand one thing: **this is NOT an indictment on
 local complexity mitigation** (this is your first opportunity to apply wisdom)
 - The intent it to illustrate the relationship between local and global
@@ -14,10 +15,11 @@ local complexity mitigation** (this is your first opportunity to apply wisdom)
 - **Complexity mitigation techniques aren't checklist items**
 - Temper techniques with _wisdom_ (there's that word again)
 
-## Deep Interfaces
 On some aspects, local and global simplicity are opposed
 
 ![Complexity Balance](./images/complexity_balance.png)
+
+## Deep Interfaces
 
 The antagonistic relationship between local and global complexity can be summed
 up in one concept: **Deep Interfaces**.
