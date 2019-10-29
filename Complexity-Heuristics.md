@@ -63,9 +63,11 @@ of years.
 > Complexity can be difficult to recognize due to psychological phenomenon;
 > however, there are some simple heuristics can help identify complexity.
 
-> ### Discussion Question:
+> ### Discussion Questions:
 >
-> Can you think of any examples of code in your current projects that can be
-> identified as complex using the heuristics above.
+> 1. Can you think of any examples of code in your current projects that can be
+>    identified as complex using the heuristics above.
+>
+> 1. What do you see at the root causes of complexity?
 
 [[Next ->|Causes of Complexity]]
