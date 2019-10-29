@@ -7,8 +7,8 @@ Hygienic (!toxic) attitudes the breed simplicity
         is
 - Inquisitiveness
     * Understanding a domain from various angles spawns simple solutions
-        - e.g. Familiarity with both functional and Object Oriented program will
-            often produce superior solutions
+    - Familiarity with several coding paradigms will often produce superior
+        solutions
 - Humility
     * It's impossible to improve when you already have the answer
     * Understand that _your stack_ may be not be the _only stack_ or even the
