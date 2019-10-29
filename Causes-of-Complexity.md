@@ -51,10 +51,10 @@ fault of the tools, it's the fault of the team
     world, don't do this!  
     ![I've done it again](./images/done_it_again.jpg)
 - It's typically best to address the complexity iteratively whenever possible
-- In extreme cases, some lengthy chores are required to address complexity (Suck
+- In extreme cases, some lengthy chores are required to address complexity (suck
     it up PMs...)
-    * Obviously, keep each chore as short as possible to mitigate risk.
-        Sometimes short just isn't an option.
+    * Obviously, keep each chore as short as possible to mitigate risk;
+        sometimes short just isn't an option.
 
 ## Attitudes
 Toxic attitudes that breed complexity
