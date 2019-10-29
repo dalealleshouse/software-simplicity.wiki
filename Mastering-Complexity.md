@@ -1,4 +1,5 @@
-
+The attitude that breeds simplicity
+Pragmatism
 
 
 
@@ -28,23 +29,8 @@ The key to identifying and reducing accidental complexity is pragmatism
 - Eliminate all sources of complexity that do not directly contribute to the end
     purpose of the system
 
-## How to avoid Complexity
-
 - Avoid any code that solves a problem you don't have
 - Do NOT try to engineer for the future (XP Concept)
-
-## Why is Avoiding Complexity Difficult?
-
-"complexity is the most serious inherent difficult, but not all complexity is
-inevitable" - Fred Brooks
-
-
-> Key Concept:
->
-> What is simple to one may be complex to another. The subjective nature of the
-> topic often leads to attitudes resembling gnosticism. 
-
-## How to Master Complexity
 
 - Read other people's code - contribute to an open source project
 - Talk to people who consume your code
@@ -60,15 +46,7 @@ inevitable" - Fred Brooks
     * Your responsibility is writing clear code with the expectation that the
         future programmer reading your code understand the basics of programming
 
-our intellectual powers are rather geared to master static relations and that
-our powers to visualize processes evolving in time are relatively poorly
-developed. For that reason we should do (as wise programmers aware of our
-limitations) our utmost to shorten the conceptual gap between the static program
-and the dynamic process, to make the correspondence between the program (spread
-out in text space) and the process (spread out in time) as trivial as possible.
-
 Keep data together is easy to understand
-## Managing Software Complexity
 
 Two Approaches
 1. Make code simpler and more obvious
@@ -76,20 +54,6 @@ Two Approaches
    to all the complexity at once
 
 Complexity is not a monotonic function
-
------
-
-    * Fear of refactoring
-
-
-
-
-
-
-
-
-Plan for the future but never try to predict it - This is a load of garbage.
-Nothing more than talking about of both sides of the mouth.
 
 In order to master complexity - you have to WANT to
 
@@ -105,14 +69,6 @@ and these "solutions" are a significant source of complexity in the codebase.
     cause of the problem
 
 Common sense 
-
-- Code as art
-    * Geek Sublime - The difference between poetry and art is that art has
-        intrinsic value.
-
-The attitude that breeds simplicity
-Pragmatism
-
 
 As Satre says, "existence precedes essence"
 The essence of the code should exist before writing it

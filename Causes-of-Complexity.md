@@ -91,4 +91,11 @@ role
 > breed complexity. Ensure you accept all major insurance providers and provide
 > cost effective alternatives for the uninsured.
 
+> ### Discussion Question:
+>
+> 1. What are your favorite techniques for mitigating complexity?
+> 
+> 1. Once a code base is corrupted with a foul infestation of complexity, is
+>     amelioration possible?
+
 [[Next ->|Mastering Complexity]]
