@@ -32,6 +32,8 @@ Hygienic (!toxic) attitudes the breed simplicity
         Development: A Stage Theory_ by Linda Paul and Richard Elder
         - Continually revising thinking based on observations
         - Ability to comfortably operate in the "grey areas"
+    * Understanding that there are no good or bad solutions; just trade-offs
+        that make certain approaches superior in specific contexts
 
 ## Experience
 
