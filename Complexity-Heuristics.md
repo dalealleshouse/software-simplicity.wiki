@@ -42,7 +42,7 @@ Why is complexity difficult to recognize?
         David Dunning
 
 <details>
-    <summary>Supplementary</summary>
+    <summary>Random Observation</summary>
 
 Dunning-Kruger really isn't a new revelation. It's been well known for thousands
 of years.
