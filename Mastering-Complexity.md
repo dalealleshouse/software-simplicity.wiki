@@ -6,7 +6,7 @@ Hygienic (!toxic) attitudes the breed simplicity
     * Relentless pursuit of better ways
     * Constantly questioning the underlying reasons why the code is the way it
         is
-- Inquisitiveness
+- Polymath
     * Understanding a domain from various angles spawns simple solutions
     - Familiarity with several coding paradigms will often produce superior
         solutions
