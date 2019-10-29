@@ -73,6 +73,8 @@ Complexity is not a monotonic function
     ![monotonic function](./images/monotonic.png)
 
 It's difficult to 
+- A healthy complexity progression looks more like
+    ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
     ![COS](./images/cos.png)
 
 
