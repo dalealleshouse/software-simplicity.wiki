@@ -7,6 +7,7 @@
 
 
 
+# Notes
 
 Complexity isn't a linear progression
 
