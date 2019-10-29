@@ -46,9 +46,9 @@ Regardless of the specific cause, humans are always the root cause of complexity
 
 **Dale's law of software entropy**: if you have a ball of mud, it's not the
 fault of the tools, it's the fault of the team
-- When complexity gets out of hand, it's tempting to try attempt a re-write
-    using different tools. This NEVER works, for the love of all that is good in
-    the world, don't do this!  
+- When complexity gets out of hand, it's tempting to attempt a re-write using
+    different tools. This NEVER works, for the love of all that is good in the
+    world, don't do this!  
     ![I've done it again](./images/done_it_again.jpg)
 - It's typically best to address the complexity iteratively whenever possible
 - In extreme cases, some protracted chores to address it. Suck it up PMs...
