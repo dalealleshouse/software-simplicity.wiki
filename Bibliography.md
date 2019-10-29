@@ -74,3 +74,5 @@
 - Building Evolutionary Architectures: Support Constant Change, Neal Ford,
     Rebecca Parsons, and Patrick Kua
     (https://www.amazon.com/dp/B075RR1XVG/ref=cm_sw_em_r_mt_dp_U_AHWTDb55N0F0Y)
+- Critical Thinking Development: A Stage Theory, by Linda Paul and Richard Elder
+    (https://www.criticalthinking.org/pages/critical-thinking-development-a-stage-theory/483)

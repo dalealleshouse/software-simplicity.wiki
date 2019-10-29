@@ -7,12 +7,13 @@ Hygienic (!toxic) attitudes the breed simplicity
     * Constantly questioning the underlying reasons why the code is the way it
         is
     * Understanding a domain from various angles spawns simple solutions
-        - Familiarity with both functional and Object Oriented program will
-            often produce superior solutions e.g. LINQ
+        - e.g. Familiarity with both functional and Object Oriented program will
+            often produce superior solutions
 - Humility
     * It's impossible to improve when you already have the answer
-    * Understand that _your stack_ may be not be the _only stack_
-- Low Level Expertise
+    * Understand that _your stack_ may be not be the _only stack_ or even the
+        _most appropriate stack_
+- Low Level Expertise (is that an attitude? Who wrote this content?)
     * As a rule of thumb, it's desirable to have comprehension below the layer
         of abstraction in which you work
         - React programmers should understand JavaScript
@@ -23,15 +24,20 @@ Hygienic (!toxic) attitudes the breed simplicity
         - Electricians should understand electron theory
     * "People who have a deep understanding of technology write simple code"
         _Understanding Software_ by Max Kanat-Alexander
-    * If you have to think to much, you need to study more
-    * If you find yourself trying random options to see what works, you don't
-        understand the tech
-- Experience
-    * Derived from deliberate practice
-- Pragmatism
+- **Pragmatism** (bold font denotes importance)
     * Understand that code has no value other then the utility it provides to a
         user
     * Unyielding commitment to providing value
+    * Stage Six Critical Thinking as described in _Critical Thinking
+        Development: A Stage Theory_ by Linda Paul and Richard Elder
+        - Continually revising thinking based on observations
+        - Ability to comfortably operate in the "grey areas"
+
+
+
+
+- Experience
+    * Derived from deliberate practice
 
 
 
