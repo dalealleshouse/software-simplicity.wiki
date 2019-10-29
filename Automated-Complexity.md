@@ -100,7 +100,7 @@ metrics" to guide your complexity mitigation endeavors.
 > induce unintended behavior. However, employing them as "canary metrics" can
 > greatly reduce the complexity of the code base.
 
-> ### Exercise
+> ### Exercise:
 >
 > According to the static analysis tool
 > [`es6-plato`](https://www.npmjs.com/package/es6-plato), the cyclomatic

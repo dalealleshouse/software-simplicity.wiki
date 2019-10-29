@@ -65,7 +65,7 @@ In other domains, it's considered common sense to avoid it.
 >
 > From here forward, assume *complexity* refers to *accidental complexity*
 
-> ### Quiz
+> ### Quiz:
 > Classify each source of complexity as either essential or accidental:
 > 1. Design patterns
 > 1. Regulatory Laws

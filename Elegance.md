@@ -57,7 +57,7 @@ conceive them without a sense of awe; they are truly beautiful.
 - [INSERT YOUR FAVORITE EQUATION HERE]
 - so on, and so on, ad nauseam
 
-> ### Discussion Question
+> ### Discussion Question:
 >
 > Before reading ahead, answer the following questions.
 >
@@ -77,7 +77,7 @@ Elegant math is the simplest possible form of _perfect symmetry_ with the world.
 The same is true of software: **elegant code boils away superfluous constructs
 and has perfect symmetry with its real world purpose**.
 
-> ### Side Bar
+> ### Side Bar:
 >
 > In mathematics, perfect symmetry implies continuous rather than discrete
 > measurement. This is a bit of minutia that we'll ignore. For our purposes,
@@ -100,7 +100,7 @@ here are some amazing sources:
 - _Programming Pearls_ by Jon Bentley
 - _Introduction to Algorithms_ by Thomas Cormen, et al
 
-> ### Key Concept
+> ### Key Concept:
 
 > Elegant software has congruence with its intended purpose and is expressed in
 > the simplest possible way. It's not possible to remove any constructs without

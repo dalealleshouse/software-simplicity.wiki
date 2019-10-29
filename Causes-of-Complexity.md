@@ -69,8 +69,10 @@ Toxic attitudes that breed complexity
     - Obfuscation is a much bigger problem than verbose code
 - Fashionista
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
+    * AKA Resume driven development
     * It's the _industry standard_
-    * Quite possibly the most pernicious problem is software development today
+    * **Quite possibly the most pernicious problem is software development
+        today**
 
 It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
@@ -82,4 +84,6 @@ role
 > Regardless of the specific cause of complexity, humans are always the root
 > cause. The price of simplicity is the right mindset and eternal vigilance.
 
-[[Next ->|Managing Complexity]]
+### Exercise
+
+[[Next ->|Mastering Complexity]]

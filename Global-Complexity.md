@@ -50,7 +50,7 @@ Design_ by John Ousterhout
     ObjectInputStream objectStream = new ObjectInputStream(bufferedStream);
     ```
 
-> ### Discussion Question
+> ### Discussion Question:
 >
 > Can you come up with other popular examples of deep and shallow interfaces
 
@@ -63,7 +63,7 @@ The concept is best illustrated via a simple formula
     ![V = C sub i / C sub
         f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C_{f}})
 
-> ### Key Concept
+> ### Key Concept:
 >
 > The interface of a component should be much less complex than the
 > functionality it's hiding.
@@ -133,7 +133,7 @@ concisely stated, fewer dependencies is always better.
 - **Dependencies should should never be added unless the net effect is reduced
     global complexity**
 
-> ### Key Concept
+> ### Key Concept:
 >
 > Avoid dependencies whenever possible
 

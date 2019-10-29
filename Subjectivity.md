@@ -127,7 +127,7 @@ philosophy: the existence of objective truth
 >
 > 1. Can you think of any examples of elegant code?
 
-> ### Crafts
+> ### Crafts:
 >
 > Using construction paper, crayons, barbed wire, concrete, natural herbs,
 > iowaska, latex, aardvarks, breakfast cereal, and glue craft a software

@@ -1,7 +1,7 @@
 ### Alleshouse Software Complexity Taxonomy
 ![Alleshouse Software Complexity Taxonomy](./images/taxonomy.png)
 
-> ### Exercises
+> ### Exercises:
 >
 > 1. Spontaneous break into uproarious applause and fits of elation to celebrate
 >    the beautiful elegance of this seminal taxonomy that will surely solve all
@@ -49,7 +49,7 @@ commitment for mastery
 > to your skill level. It is sometimes necessary to increase the complexity in
 > one classification to reduce it in another.
 
-> ### Quiz
+> ### Quiz:
 >
 > Specify where each source of complexity falls in the Alleshouse Complexity
 > Taxonomy
