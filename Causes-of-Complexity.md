@@ -5,7 +5,7 @@ vigilance.
 All [simple software] is alike; each [ball of mud] is [complex] is its own way -
 Anna Karenina
 
-Specific causes of complexity
+## Specific Causes of Complexity
 - Poor Dependency Management
     * Dependencies that add more complexity than they mitigate
     * Unneeded dependencies
@@ -41,10 +41,12 @@ Specific causes of complexity
         - Information is power and the power should reside with those who have
             the information
 
+## Humans are ALWAYS the root cause of complexity
 Regardless of the specific cause, humans are always the root cause of complexity
 - Dale's law of software entropy - if you have a ball of mud, it's not the fault
     of the tools, it's the fault of the team
 
+## Attitudes
 Toxic attitudes that breed complexity
 - Hubris
     * I can write an all-encompassing, future proof system that will meet every

@@ -1,3 +1,4 @@
+## Attitudes
 Hygienic (!toxic) attitudes the breed simplicity
 - Desire
     * People who care write simple code
@@ -72,13 +73,17 @@ Complexity is not a monotonic function
     is monotonic  
     ![monotonic function](./images/monotonic.png)
 
-It's difficult to access the amount of complexity being added to a system.
-Developers should be vigilant when they see complexity to address with
-intelligent refactoring.
+It's difficult to access the amount of complexity being added to a system on a
+story by story basis. Development teams should be vigilant when they see
+complexity to address with intelligent refactoring.
 - A healthy complexity progression looks more like
     ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
     ![COS](./images/cos.png)
-
+- It's common for levels of complexity to be somewhat erratic, the key is to
+    remain ever watchful
+    
+When complexity goes unbounded for a long period of time, it becomes more and
+more difficult to mitigate.
 
 
 
@@ -86,8 +91,6 @@ intelligent refactoring.
 
 
 # Notes
-
-Complexity isn't a linear progression
 
 - The fewer the parts, the simpler the program
 - Separating from general to specific is simplifying
@@ -100,14 +103,11 @@ Move from specific to general
 The goal is to remove accidental complexity via smart architecture and choice of
 tools
 
-The key to identifying and reducing accidental complexity is pragmatism
 - Eliminate all sources of complexity that do not directly contribute to the end
     purpose of the system
 
 - Avoid any code that solves a problem you don't have
 - Do NOT try to engineer for the future (XP Concept)
-
-
 
 - Don't go to far, the reader has some responsibility for understanding
     * Your responsibility is writing clear code with the expectation that the
@@ -120,15 +120,8 @@ Two Approaches
 1. Encapsulate it so that programmers can work on a system without being exposed
    to all the complexity at once
 
-Complexity is not a monotonic function
-
-In order to master complexity - you have to WANT to
-
-Deep understanding mitigates complexity better than any other thing
-
 Making code too generic - if you are tempted to cut and paste code, made
 something on as generic as required for that single case
-
 
 Many code bases are full of "solutions" to "bugs" that are actually just guesses
 and these "solutions" are a significant source of complexity in the codebase.
