@@ -27,6 +27,8 @@ Specific causes of complexity
     * Using a design pattern when one is NOT warranted
     * Solving problems you don't have (trying to predict the future)
     * ![XKCD](./images/xkcd-simplicity.png)
+        - What you actually will ALWAYS be something different than you first
+            envision
     * Oddly enough, trying to manage complexity often leads to rampant
         over-engineering
         - "He who fights too long against dragons becomes a dragon himself; and
@@ -69,7 +71,6 @@ Toxic attitudes that breed complexity
     - Obfuscation is a much bigger problem than verbose code
 - Fashionista
     * Software giant [INSERT YOUR FAVORITE] does it, we should do it
-    * AKA Resume driven development
     * It's the _industry standard_
     * **Quite possibly the most pernicious problem is software development
         today**

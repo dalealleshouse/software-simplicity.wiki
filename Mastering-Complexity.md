@@ -1,4 +1,17 @@
 
+
+
+
+
+
+
+
+
+
+Complexity isn't a linear progression
+
+Reading list - Charlie Munger quote about reading
+
 - The fewer the parts, the simpler the program
 - Separating from general to specific is simplifying
 - Simplicity is tantamount to brevity
