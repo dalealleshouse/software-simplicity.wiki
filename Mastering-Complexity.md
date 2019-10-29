@@ -72,7 +72,9 @@ Complexity is not a monotonic function
     is monotonic  
     ![monotonic function](./images/monotonic.png)
 
-It's difficult to 
+It's difficult to access the amount of complexity being added to a system.
+Developers should be vigilant when they see complexity to address with
+intelligent refactoring.
 - A healthy complexity progression looks more like
     ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
     ![COS](./images/cos.png)
