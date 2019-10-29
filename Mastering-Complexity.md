@@ -45,6 +45,8 @@ short cut. However, I can offer a few avenues to obtain expertise.
         recognizing complexity?
 - Read other people's code 
     * Contribute to open source
+    * People who write more code than they read tend to write _questionable_
+        code
 - Talk to people who consume your code
     * Develop empathy for your consumers
     * If a consumer says your code is difficult to understand, it is, accept it
