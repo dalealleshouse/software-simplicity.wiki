@@ -31,6 +31,7 @@ Specific causes of complexity
         - "He who fights too long against dragons becomes a dragon himself; and
             if you gaze too long into the abyss, the abyss will gaze into you" -
             Friedrich Nietzsche
+    * ![XKCD](./images/xkcd-simplicity.png)
 - Misapplication of Tools
     * Following the latest fads (resume-driving development)
     * Over reliance on frameworks
@@ -72,8 +73,6 @@ It's not just the responsibility of the programmer, PMs and Designers play a BIG
 role
 - Unnecessary features breed complexity
 - Poor designs breed complexity e.g. superfluous branching
-
-![XKCD](./images/xkcd-simplicity.png)
 
 > ### Key Concept:
 >
