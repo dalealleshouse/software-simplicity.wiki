@@ -84,6 +84,10 @@ role
 > Regardless of the specific cause of complexity, humans are always the root
 > cause. The price of simplicity is the right mindset and eternal vigilance.
 
-### Exercise
+> ### Exercise:
+>
+> Open a psychiatric practice that specifically caters to toxic attitudes that
+> breed complexity. Ensure you accept all major insurance providers and provide
+> cost effective alternatives for the uninsured.
 
 [[Next ->|Mastering Complexity]]
