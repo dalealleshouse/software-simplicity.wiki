@@ -118,6 +118,10 @@ consumer is forced to understand implementation details
 **NOTE**: This section is sparse due to time constraints, there is much more
 that could be said
 
+There are two types of dependencies:
+1. Dependencies between modules in the system
+1. External dependencies on frameworks and libraries
+
 A critical component of global complexity is the number of dependencies;
 concisely stated, fewer dependencies is always better.
 - Every dependency has the potential of unpredictable side effects
@@ -128,10 +132,6 @@ concisely stated, fewer dependencies is always better.
     Software Design_ by John Ousterhout
 - **Dependencies should should never be added unless the net effect is reduced
     global complexity**
-
-There are two types of dependencies:
-1. Dependencies between modules in the system
-1. External dependencies on frameworks and libraries
 
 > ### Key Concept
 >
