@@ -70,7 +70,6 @@ Toxic attitudes that breed complexity
 - Narcissism 
     * Lack of empathy or awareness of developers using your code
     * Writing more code than you read
-        - Contributing to open source builds empathy
 - Zealotry
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
@@ -96,7 +95,8 @@ role
 > ### Key Concept:
 >
 > Regardless of the specific cause of complexity, humans are always the root
-> cause. The price of simplicity is the right mindset and eternal vigilance.
+> cause. The price of simplicity is the right mindset, commitment to continuous
+> improvement, and eternal vigilance.
 
 > ### Exercise:
 >
