@@ -78,7 +78,7 @@ opposite of toxic? Hygienic?)
     * Understanding that there are no good or bad solutions; just trade-offs
         that make certain approaches superior in specific contexts
 
-# Complexity Progression
+## Complexity Progression
 A common stumbling block is that developers feel as if they have failed when
 complexity finds it's way into a project. 
 - Waxing and waning complexity is a natural progression
