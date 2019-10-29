@@ -41,7 +41,7 @@ Anna Karenina
         - Information is power and the power should reside with those who have
             the information
 
-## Humans are ALWAYS the root cause of complexity
+## Dale's Law of Software Entropy
 Regardless of the specific cause, humans are always the root cause of complexity
 
 **Dale's law of software entropy**: if you have a ball of mud, it's not the
