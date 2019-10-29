@@ -73,8 +73,6 @@ short cut. However, I can offer a few avenues to obtain expertise.
 
 Complexity isn't a linear progression
 
-Reading list - Charlie Munger quote about reading
-
 - The fewer the parts, the simpler the program
 - Separating from general to specific is simplifying
 - Simplicity is tantamount to brevity
@@ -125,6 +123,27 @@ Common sense
 
 As Satre says, "existence precedes essence"
 The essence of the code should exist before writing it
+
+> ### Quiz:
+>
+> How much did you love the humor?
+> a. It was amazing, my elated smile will never again leave my face as long as I
+>     draw breath. I've never known such joy.
+> b. It changed my entire outlook on life. I was a nihilist at the beginning of
+>     the workshop, now I'm filled with hope and zeal for life.
+> c. It reconfigured my DNA to make me smarter and more attractive. Additionally,
+>     it lengthen my life and engorged my bank account with cold hard cash. Thank
+>     you! Thank you so so so so so much!!
+> d. All of the above
+
+> ### Discussion Questions:
+>
+> 1. What was the most important concept you learned in this workshop (assuming
+>    you learned something)?
+>
+> 1. What was the least relevant concept you learned today?
+>
+> 1. What topic do you wish had been covered by wasn't?
 
 
 [[Next ->|Wrap it Up]]  
