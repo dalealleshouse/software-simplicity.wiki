@@ -47,7 +47,8 @@ Regardless of the specific cause, humans are always the root cause of complexity
 **Dale's law of software entropy**: if you have a ball of mud, it's not the
 fault of the tools, it's the fault of the team
 - When complexity gets out of hand, it's tempting to try attempt a re-write
-    using different tools. This **NEVER** works.  
+    using different tools. This NEVER works, for the love of all that is good in
+    the world, don't do this!  
     ![I've done it again](./images/done_it_again.jpg)
 
 ## Attitudes
@@ -55,10 +56,8 @@ Toxic attitudes that breed complexity
 - Hubris
     * I can write an all-encompassing, future proof system that will meet every
         need
-        - This NEVER works, for the love of all that is good in the world, don't
-            do this!
-        - Huge upfront design
     * _Second System Effect_ - concept popularized by Fred Brooks
+    * Huge upfront design
 - Narcissism 
     * Lack of empathy or awareness of developers using your code
     * Writing more code than you read
