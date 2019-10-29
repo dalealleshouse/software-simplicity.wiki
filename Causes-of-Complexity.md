@@ -28,8 +28,8 @@ Anna Karenina
     * Using a design pattern when one is NOT warranted
     * Solving problems you don't have (trying to predict the future)
     * ![XKCD](./images/xkcd-simplicity.png)
-        - What you actually need will ALWAYS be something different than you
-            first envision
+    * What you actually need will ALWAYS be something different than what you
+        first envision
     * Oddly enough, trying to manage complexity often leads to rampant
         over-engineering
         - "He who fights too long against dragons becomes a dragon himself; and
