@@ -43,8 +43,9 @@ Anna Karenina
 
 ## Humans are ALWAYS the root cause of complexity
 Regardless of the specific cause, humans are always the root cause of complexity
-- Dale's law of software entropy - if you have a ball of mud, it's not the fault
-    of the tools, it's the fault of the team
+
+**Dale's law of software entropy**: if you have a ball of mud, it's not the
+fault of the tools, it's the fault of the team
 
 ## Attitudes
 Toxic attitudes that breed complexity
