@@ -65,6 +65,11 @@ short cut. However, I can offer a few avenues to obtain expertise.
         tolerate and even enjoy the experience
 - Participate in a mentorship program
 
+# Complexity Progression
+Complexity is not a monotonic function
+- A monotonic function always progresses in the same direction
+    ![monotonic function](./images/monotonic.png)
+
 
 
 
