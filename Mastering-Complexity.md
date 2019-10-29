@@ -13,7 +13,7 @@ Hygienic (!toxic) attitudes the breed simplicity
     * It's impossible to improve when you already have the answer
     * Understand that _your stack_ may be not be the _only stack_ or even the
         _most appropriate stack_
-- Low Level Expertise (is that an attitude? Who wrote this content?)
+- Low Level Expertise (is that an even attitude? Who wrote this content?)
     * As a rule of thumb, it's desirable to have comprehension below the layer
         of abstraction in which you work
         - React programmers should understand JavaScript
