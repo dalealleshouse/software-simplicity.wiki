@@ -39,6 +39,10 @@ Hygienic (!toxic) attitudes the breed simplicity
 A topic that has been beaten to death in this workshop is the importance of
 **experience derived from deliberate practice**. Unfortunately, there is no
 short cut. However, I can offer a few avenues to obtain expertise.
+- Critical self examination
+    * Do you posses any of the toxic attitudes that breed complexity?
+    * Are you a victim of any of the psychological blocks that prevent
+        recognizing complexity?
 - Read other people's code 
     * Contribute to an open source
 - Talk to people who consume your code
@@ -54,6 +58,7 @@ short cut. However, I can offer a few avenues to obtain expertise.
     * "In my whole life, I have known no wise person (over a broad subject area)
         who didn't read all the time - none, zero." _Poor Charlie's Almanac: The
         Wit and Wisdom of Charles T. Munger_ by Charles T. Munger
+- Participate in a mentorship program
 
 
 
