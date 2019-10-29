@@ -26,12 +26,12 @@ Specific causes of complexity
 - Over-Engineering
     * Using a design pattern when one is NOT warranted
     * Solving problems you don't have (trying to predict the future)
+    * ![XKCD](./images/xkcd-simplicity.png)
     * Oddly enough, trying to manage complexity often leads to rampant
         over-engineering
         - "He who fights too long against dragons becomes a dragon himself; and
             if you gaze too long into the abyss, the abyss will gaze into you" -
             Friedrich Nietzsche
-    * ![XKCD](./images/xkcd-simplicity.png)
 - Misapplication of Tools
     * Following the latest fads (resume-driving development)
     * Over reliance on frameworks
