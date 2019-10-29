@@ -16,7 +16,7 @@ Heuristics for identifying complexity
         task, or what information a developer must have to carry out a task
     * These are by far the worst
 
-In spite of all the unfavorable outcomes, developers rarely recognize complexity
+In spite of all the unfavorable outcomes, developers seldom recognize complexity
 they have created. I've rarely spoken to a developer whom, despite the state of
 their code, believed that they lacked profundity with complexity and how to
 prevent it.
@@ -24,11 +24,11 @@ prevent it.
 Why is complexity difficult to recognize?
 - Avoiding complexity seems simple, so it is often approached with hubris
 - Identifying complexity requires a certain amount of experience and there is no
-    shortcut to experience. (recall the Dreyfus model)
+    shortcut to experience (recall the Dreyfus model)
 - Familiarity is often conflated with simplicity
+    * "Mere-Exposure Effect" (clinical psychology term) People tend to
+        pugnaciously defend technologies for which they are familiar.
     * See _Simple Made Easy_ by Rick Hickey for full treatment
-    * "Mere-Exposure Effect" People tend to pugnaciously defend technologies for
-        which they are familiar.
 - Cognitive Dissonance - mental discomfort experienced by a person who holds two
     or more contradictory ideas which is triggered when a belief clashes with
     evidence
