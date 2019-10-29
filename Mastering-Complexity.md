@@ -1,5 +1,18 @@
-The attitude that breeds simplicity
-Pragmatism
+Hygienic (!toxic) attitudes the breed simplicity
+- Desire
+    * People who care write simple code
+- Continuous Improvement
+    * Relentless pursuit of better ways
+- Inquisitiveness
+    * Constantly questioning the underlying reasons why the code is the way it
+        is
+    * Understanding a domain from various angles spawns simple solutions
+        - Familiarity with both functional and Object Oriented program will
+            often produce superior solutions e.g. LINQ
+- Humility
+    * It's impossible to improve when you already have the answer
+    * Understand that _your stack_ may be not be the _only stack_
+- Pragmatism
 
 
 
