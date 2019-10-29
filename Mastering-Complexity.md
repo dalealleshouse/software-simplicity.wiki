@@ -4,27 +4,26 @@ Hygienic (!toxic) attitudes the breed simplicity
     * People who care write simple code
 - Continuous Improvement
     * Relentless pursuit of better ways
-    * Constantly questioning the underlying reasons why the code is the way it
-        is
-- Polymath
-    * Understanding a domain from various angles spawns simple solutions
-    - Familiarity with several coding paradigms will often produce superior
-        solutions
+    * Constantly questioning underlying reasoning
 - Humility
-    * It's impossible to improve when you already have the answer
-    * Understand that _your stack_ may be not be the _only stack_ or even the
-        _most appropriate stack_
-- Low Level Expertise (is that an even attitude? Who wrote this content?)
+    * It's impossible to improve when you already know everything
+    * Understand that _your stack_ of choice may be not be the _only stack_ or
+        even the _most appropriate stack_
+- Low Level Expertise (is that even an attitude? Who wrote this content?)
     * As a rule of thumb, it's desirable to have comprehension below the layer
         of abstraction in which you work
         - React programmers should understand JavaScript
         - Java programmers should understand the Java VM
-        - C programmers should understand assembly language
+        - C programmers should understand assembly
         - All programmers should understand computation
         - Astronauts should understand rocket propulsion
         - Electricians should understand electron theory
     * "People who have a deep understanding of technology write simple code"
         _Understanding Software_ by Max Kanat-Alexander
+- Polymath/Polyglot
+    * Understanding a domain from various angles stimulates simple solutions
+    - Familiarity with several coding paradigms will often produce superior
+        solutions
 - **Pragmatism** (bold font denotes importance)
     * Understand that code has no value other then the utility it provides to a
         user
@@ -35,6 +34,31 @@ Hygienic (!toxic) attitudes the breed simplicity
         - Ability to comfortably operate in the "grey areas"
     * Understanding that there are no good or bad solutions; just trade-offs
         that make certain approaches superior in specific contexts
+
+# Complexity Progression
+A common stumbling block is that developers feel as if they have failed when
+complexity finds it's way into a project. 
+- Waxing and waning complexity is a natural progression
+- You will undoubtedly discover more simple solutions as you progress
+
+Complexity is not a monotonic function
+- A monotonic function always progresses in the same direction.
+- For instance, ![g(x) = x^3](https://latex.codecogs.com/gif.latex?g(x)=x^{3})
+    is monotonic  
+    ![monotonic function](./images/monotonic.png)
+
+It's difficult to access the amount of complexity being added to a system on a
+story by story basis. Development teams should be vigilant when they see
+complexity to address with intelligent refactoring.
+- A healthy complexity progression looks more like
+    ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
+    ![COS](./images/cos.png)
+- It's common for levels of complexity to be somewhat erratic, the key is to
+    remain ever watchful
+    
+When complexity goes unbounded for a long period of time, it becomes more and
+more difficult to mitigate.
+
 
 ## Experience
 A topic that has been beaten to death in this workshop is the importance of
@@ -65,25 +89,6 @@ short cut. However, I can offer a few avenues to obtain expertise.
     * Read points of view that cause you cognitive dissonance and learn to
         tolerate and even enjoy the experience
 - Participate in a mentorship program
-
-# Complexity Progression
-Complexity is not a monotonic function
-- A monotonic function always progresses in the same direction.
-- For instance, ![g(x) = x^3](https://latex.codecogs.com/gif.latex?g(x)=x^{3})
-    is monotonic  
-    ![monotonic function](./images/monotonic.png)
-
-It's difficult to access the amount of complexity being added to a system on a
-story by story basis. Development teams should be vigilant when they see
-complexity to address with intelligent refactoring.
-- A healthy complexity progression looks more like
-    ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
-    ![COS](./images/cos.png)
-- It's common for levels of complexity to be somewhat erratic, the key is to
-    remain ever watchful
-    
-When complexity goes unbounded for a long period of time, it becomes more and
-more difficult to mitigate.
 
 
 
