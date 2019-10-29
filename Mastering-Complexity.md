@@ -69,7 +69,7 @@ short cut. However, I can offer a few avenues to obtain expertise.
 Complexity is not a monotonic function
 - A monotonic function always progresses in the same direction.
 - For instance, ![g(x) = x^3](https://latex.codecogs.com/gif.latex?g(x)=x^{3})
-    is monotonic
+    is monotonic  
     ![monotonic function](./images/monotonic.png)
 
 
