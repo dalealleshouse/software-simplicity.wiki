@@ -59,8 +59,11 @@ Toxic attitudes that breed complexity
 - Zealotry
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
-    * My stack is the ONLY stack!
-    * Procrustian bed
+    * My stack is the ONLY stack! (Procrustian bed)
+        - Procrustes was a son of Poseidon who would offer travelers a free bed
+            for the evening. If they were too short for the bed, he would
+            stretch them on a rack. If they were too tall, he would chop off
+            their feet.
 - Minifelia (person who is obsessed with decreasing key strokes)
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
