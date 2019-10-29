@@ -129,11 +129,14 @@ The essence of the code should exist before writing it
 > How much did you love the humor?
 > 1. It was amazing, my elated smile will never again leave my face as long as I
 >    draw breath. I've never known such joy.
+>
 > 1. It changed my entire outlook on life. I was a nihilist at the beginning of
 >    the workshop, now I'm filled with hope and zeal for life.
+>
 > 1. It reconfigured my DNA to make me smarter and more attractive.
 >    Additionally, it lengthen my life and engorged my bank account with cold
 >    hard cash. Thank you! Thank you so so so so so much!!
+>
 > 1. All of the above
 
 > ### Discussion Questions:
