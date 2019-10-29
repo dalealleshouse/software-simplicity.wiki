@@ -1,7 +1,7 @@
 At this point, it should be obvious that there isn't a recipe for mastering
 complexity. Every guideline must be tempered with wisdom and applied to a
 context. Managing complexity is about:
-- Commitment to create the _simplest_ solution that meets the _current_ need
+- Commitment to createing the _simplest_ solution that meets the _current_ need
 - Eliminating superfluous dependencies
 - Jettison any source of complexity that does not contribute directly to the end
     product
