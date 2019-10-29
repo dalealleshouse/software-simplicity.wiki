@@ -26,17 +26,20 @@ Why is complexity difficult to recognize?
 - Identifying complexity requires a certain amount of experience and there is no
     shortcut to experience (recall the Dreyfus model)
 - Familiarity is often conflated with simplicity
-    * "Mere-Exposure Effect" (clinical psychology term) People tend to
-        pugnaciously defend technologies for which they are familiar.
+    * "Mere-Exposure Effect" (clinical psychology term): People tend to
+        pugnaciously defend technologies for which they are familiar
     * See _Simple Made Easy_ by Rick Hickey for full treatment
 - Cognitive Dissonance - mental discomfort experienced by a person who holds two
     or more contradictory ideas which is triggered when a belief clashes with
     evidence
     * "I have mastered complexity" vs evidence of complex code
-- "People tend to hold overly favorable views of their abilities in many social
-    and intellectual domains." - Dunning-Kruger Effect
-    * _Second Order Incompetence_ - condition of being unskilled and unaware of
+- Dunning-Kruger Effect: "People tend to hold overly favorable views of their
+    abilities in many social and intellectual domains."
+    * _Second Order Incompetence_  condition of being unskilled and unaware of
         it
+    * _Unskilled and Unaware of It: How Difficulties in Recognizing One's Own
+        Incompetence Lead to Inflated Self-Assessments_ by, Justin Kruger and
+        David Dunning
 
 <details>
     <summary>Supplementary</summary>
