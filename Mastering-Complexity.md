@@ -45,6 +45,7 @@ short cut. However, I can offer a few avenues to obtain expertise.
     * Develop empathy for your consumers
     * If a consumer says your code is difficult to understand, it is; accept it
 - Understand first principals 
+    * Personal projects at a level below your typical layer of abstraction
     * Expertise is not cultivated via rote memorization
         - If you understand the underlying concepts you get the details for free
     * Time spent learning underlying technologies is superior to time spent
