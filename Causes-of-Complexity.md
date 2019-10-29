@@ -9,6 +9,7 @@ Anna Karenina
 - Poor Dependency Management
     * Dependencies that add more complexity than they mitigate
     * Unneeded dependencies
+    * Ineffective bounded contexts
 - Poor module decomposition
     * For more info, read _On the Criteria to be Used in Decomposing Systems
         into Modules_ by David Parnas
@@ -27,8 +28,8 @@ Anna Karenina
     * Using a design pattern when one is NOT warranted
     * Solving problems you don't have (trying to predict the future)
     * ![XKCD](./images/xkcd-simplicity.png)
-        - What you actually will ALWAYS be something different than you first
-            envision
+        - What you actually need will ALWAYS be something different than you
+            first envision
     * Oddly enough, trying to manage complexity often leads to rampant
         over-engineering
         - "He who fights too long against dragons becomes a dragon himself; and
