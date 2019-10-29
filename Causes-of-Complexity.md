@@ -8,7 +8,7 @@ Anna Karenina
 ## Specific Causes of Complexity
 - Poor Dependency Management
     * Dependencies that add more complexity than they mitigate
-    * Unneeded dependencies
+    * Extraneous dependencies
     * Ineffective bounded contexts
 - Poor module decomposition
     * For more info, read _On the Criteria to be Used in Decomposing Systems
