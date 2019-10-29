@@ -44,7 +44,7 @@ short cut. However, I can offer a few avenues to obtain expertise.
     * Are you a victim of any of the psychological blocks that prevent
         recognizing complexity?
 - Read other people's code 
-    * Contribute to an open source
+    * Contribute to open source
 - Talk to people who consume your code
     * Develop empathy for your consumers
     * If a consumer says your code is difficult to understand, it is, accept it
