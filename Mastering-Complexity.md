@@ -1,5 +1,48 @@
+At this point, it should be obvious that there isn't a recipe for mastering
+complexity. Every guideline must be tempered with wisdom and applied to a
+context. Managing complexity is about:
+- Commitment to create the _simplest_ solution that meets the _current_ need
+- Eliminating superfluous dependencies
+- Jettison any source of complexity that does not contribute directly to the end
+    product
+- Use automated complexity measures as "canary" metrics
+- Mitigate local complexity to make code more readable and testable
+- Mitigate global complexity to keep the software soft (malleable)
+- Cultivate expertise through deliberate practice in order to apply wisdom
+
+There is no short cut to expertise; however, I can offer a few avenues
+opportunities for deliberate practice.
+- Critical self examination
+    * Do you posses any of the toxic attitudes that breed complexity? (see
+        below)
+    * Are you a victim of any of the psychological blocks that prevent
+        recognizing complexity?
+- Read other people's code 
+    * Contribute to open source
+    * People who write more code than they read tend to write _questionable_
+        code
+- Talk to people who consume your code
+    * Develop empathy for your consumers
+    * If a consumer says your code is difficult to understand, it is, accept it
+- Understand first principals 
+    * Focus more on understanding underlying technologies and less on frameworks
+        and tools
+    * Create personal projects at a level below your typical layer of
+        abstraction
+    * Expertise is not cultivated via rote memorization; if you understand the
+        underlying concepts you get the details for free
+- Read a wide range of material
+    * "In my whole life, I have known no wise person (over a broad subject area)
+        who didn't read all the time - none, zero." _Poor Charlie's Almanac_ by
+        Charles T. Munger
+    * Read points of view that cause you cognitive dissonance and learn to
+        tolerate and even enjoy the experience
+- Participate in a mentorship program
+
 ## Attitudes
-Hygienic (!toxic) attitudes the breed simplicity
+A large part of mastering complexity is simply cultivating the right attitude;
+that is the opposite of the toxic attitudes mentioned earlier (what's the
+opposite of toxic? Hygienic?)
 - Desire
     * People who care write simple code
 - Continuous Improvement
@@ -60,35 +103,6 @@ When complexity goes unbounded for a long period of time, it becomes more and
 more difficult to mitigate.
 
 
-## Experience
-A topic that has been beaten to death in this workshop is the importance of
-**experience derived from deliberate practice**. Unfortunately, there is no
-short cut. However, I can offer a few avenues to obtain expertise.
-- Critical self examination
-    * Do you posses any of the toxic attitudes that breed complexity?
-    * Are you a victim of any of the psychological blocks that prevent
-        recognizing complexity?
-- Read other people's code 
-    * Contribute to open source
-    * People who write more code than they read tend to write _questionable_
-        code
-- Talk to people who consume your code
-    * Develop empathy for your consumers
-    * If a consumer says your code is difficult to understand, it is, accept it
-- Understand first principals 
-    * Focus more on understanding underlying technologies and less on frameworks
-        and tools
-    * Create personal projects at a level below your typical layer of
-        abstraction
-    * Expertise is not cultivated via rote memorization; if you understand the
-        underlying concepts you get the details for free
-- Read a wide range of material
-    * "In my whole life, I have known no wise person (over a broad subject area)
-        who didn't read all the time - none, zero." _Poor Charlie's Almanac: The
-        Wit and Wisdom of Charles T. Munger_ by Charles T. Munger
-    * Read points of view that cause you cognitive dissonance and learn to
-        tolerate and even enjoy the experience
-- Participate in a mentorship program
 
 
 
@@ -137,6 +151,11 @@ Common sense
 
 As Satre says, "existence precedes essence"
 The essence of the code should exist before writing it
+
+Mastering complexity requires:
+- Building expertise through deliberate practice
+- A commitment to pragmatism
+- Cultivating a felicitous attitude
 
 > ### Quiz:
 >
