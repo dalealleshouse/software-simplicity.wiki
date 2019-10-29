@@ -9,10 +9,10 @@ Anna Karenina
 - Poor Dependency Management
     * Dependencies that add more complexity than they mitigate
     * Extraneous dependencies
-    * Ineffective bounded contexts
 - Poor module decomposition
     * For more info, read _On the Criteria to be Used in Decomposing Systems
         into Modules_ by David Parnas
+    * Ineffective bounded contexts
 - Obscurity
     * Important information is not obvious
     * Inconsistency often contributes to obscurity
