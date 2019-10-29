@@ -3,9 +3,9 @@ Hygienic (!toxic) attitudes the breed simplicity
     * People who care write simple code
 - Continuous Improvement
     * Relentless pursuit of better ways
-- Inquisitiveness
     * Constantly questioning the underlying reasons why the code is the way it
         is
+- Inquisitiveness
     * Understanding a domain from various angles spawns simple solutions
         - e.g. Familiarity with both functional and Object Oriented program will
             often produce superior solutions
