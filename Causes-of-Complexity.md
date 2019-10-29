@@ -50,6 +50,10 @@ fault of the tools, it's the fault of the team
     using different tools. This NEVER works, for the love of all that is good in
     the world, don't do this!  
     ![I've done it again](./images/done_it_again.jpg)
+- It's typically best to address the complexity iteratively whenever possible
+- In extreme cases, some protracted chores to address it. Suck it up PMs...
+    * Obviously, keep each chore as short as possible to mitigate risk.
+        Sometimes short just isn't an option.
 
 ## Attitudes
 Toxic attitudes that breed complexity
