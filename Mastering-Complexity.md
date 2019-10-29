@@ -12,7 +12,26 @@ Hygienic (!toxic) attitudes the breed simplicity
 - Humility
     * It's impossible to improve when you already have the answer
     * Understand that _your stack_ may be not be the _only stack_
+- Low Level Expertise
+    * As a rule of thumb, it's desirable to have comprehension below the layer
+        of abstraction in which you work
+        - React programmers should understand JavaScript
+        - Java programmers should understand the Java VM
+        - C programmers should understand assembly language
+        - All programmers should understand computation
+        - Astronauts should understand rocket propulsion
+        - Electricians should understand electron theory
+    * "People who have a deep understanding of technology write simple code"
+        _Understanding Software_ by Max Kanat-Alexander
+    * If you have to think to much, you need to study more
+    * If you find yourself trying random options to see what works, you don't
+        understand the tech
+- Experience
+    * Derived from deliberate practice
 - Pragmatism
+    * Understand that code has no value other then the utility it provides to a
+        user
+    * Unyielding commitment to providing value
 
 
 
@@ -49,11 +68,6 @@ The key to identifying and reducing accidental complexity is pragmatism
 - Talk to people who consume your code
 - Understand first principals and stop with the rote memorization 
 
-- People who have a deep understanding of technology write simple code. - Max
-    Kant Alexander
-    * If you have to think to much, you need to study more
-    * If you find yourself trying random options to see what works, you don't
-        understand the tech
 
 - Don't go to far, the reader has some responsibility for understanding
     * Your responsibility is writing clear code with the expectation that the
