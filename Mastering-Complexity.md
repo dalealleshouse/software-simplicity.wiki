@@ -33,6 +33,7 @@ Hygienic (!toxic) attitudes the breed simplicity
         - Continually revising thinking based on observations
         - Ability to comfortably operate in the "grey areas"
 
+## Experience
 
 
 
