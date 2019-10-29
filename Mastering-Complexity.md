@@ -72,7 +72,8 @@ Complexity is not a monotonic function
     is monotonic  
     ![monotonic function](./images/monotonic.png)
 
-
+It's difficult to 
+    ![COS](./images/cos.png)
 
 
 
