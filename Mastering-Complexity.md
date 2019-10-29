@@ -43,7 +43,7 @@ short cut. However, I can offer a few avenues to obtain expertise.
     * Contribute to an open source
 - Talk to people who consume your code
     * Develop empathy for your consumers
-    * If a consumer says your code is difficult to understand, it is; accept it
+    * If a consumer says your code is difficult to understand, it is, accept it
 - Understand first principals 
     * Personal projects at a level below your typical layer of abstraction
     * Expertise is not cultivated via rote memorization
