@@ -56,7 +56,10 @@ Toxic attitudes that breed complexity
 - Hubris
     * I can write an all-encompassing, future proof system that will meet every
         need
-    * _Second System Effect_ - concept popularized by Fred Brooks
+    * _Second System Effect_ "is the tendency of small, elegant, and successful
+        systems, to be succeeded by over-engineered, bloated systems, due to
+        inflated expectations and overconfidence" _The Mythical Man-Month:
+        Essays on Software Engineering, Anniversary Edition_ by Fred Brooks
     * Huge upfront design
 - Narcissism 
     * Lack of empathy or awareness of developers using your code

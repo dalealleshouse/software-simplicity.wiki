@@ -76,3 +76,6 @@
     (https://www.amazon.com/dp/B075RR1XVG/ref=cm_sw_em_r_mt_dp_U_AHWTDb55N0F0Y)
 - Critical Thinking Development: A Stage Theory, by Linda Paul and Richard Elder
     (https://www.criticalthinking.org/pages/critical-thinking-development-a-stage-theory/483)
+- The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition,
+    Fred Brooks
+    (https://www.amazon.com/dp/B00B8USS14/ref=cm_sw_em_r_mt_dp_U_A5jUDb7P56VTV)
