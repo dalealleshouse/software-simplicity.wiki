@@ -36,11 +36,25 @@ Hygienic (!toxic) attitudes the breed simplicity
         that make certain approaches superior in specific contexts
 
 ## Experience
+A topic that has been beaten to death in this workshop is the importance of
+**experience derived from deliberate practice**. Unfortunately, there is no
+short cut. However, I can offer a few avenues to obtain expertise.
+- Read other people's code 
+    * Contribute to an open source
+- Talk to people who consume your code
+    * Develop empathy for your consumers
+    * If a consumer says your code is difficult to understand, it is; accept it
+- Understand first principals 
+    * Expertise is not cultivated via rote memorization
+        - If you understand the underlying concepts you get the details for free
+    * Time spent learning underlying technologies is superior to time spent
+        learning frameworks
+- Read a wide range of material
+    * "In my whole life, I have known no wise person (over a broad subject area)
+        who didn't read all the time - none, zero." _Poor Charlie's Almanac: The
+        Wit and Wisdom of Charles T. Munger_ by Charles T. Munger
 
 
-
-- Experience
-    * Derived from deliberate practice
 
 
 
@@ -73,9 +87,6 @@ The key to identifying and reducing accidental complexity is pragmatism
 - Avoid any code that solves a problem you don't have
 - Do NOT try to engineer for the future (XP Concept)
 
-- Read other people's code - contribute to an open source project
-- Talk to people who consume your code
-- Understand first principals and stop with the rote memorization 
 
 
 - Don't go to far, the reader has some responsibility for understanding
