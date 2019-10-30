@@ -8,7 +8,7 @@ software, originates in the mathematics domain.
 
 In order to understand elegance, one must first understand _symmetry_. Humans
 have an almost inexplicable obsession with symmetry.
-- Life on this plant evolved with bilateral symmetry, which may account for
+- Life on this planet evolved with bilateral symmetry, which may account for
     the preoccupation
 - Research indicates that the symmetry is highly correlated to perceived beauty
     (Psychology Today)
