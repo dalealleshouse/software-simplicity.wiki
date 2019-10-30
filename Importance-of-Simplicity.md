@@ -40,8 +40,8 @@ in order to be become a _10X Engineer_**.
 dedication and perseverance.
 - "It's impossible for simplicity to spring from simple thinking" _No Silver
     Bullet_ by Fred Brooks
-- "Simplicity is the most intensely intellectual of the XP values" XP Explained
-    by Kent Beck
+- "Simplicity is the most intensely intellectual of the XP values" _XP
+    Explained_ by Kent Beck
 - "I would have written a shorter letter, but I did not have the time" Blaise
     Pascal (many authors have been attributed with this quote, feel free to pick
     your favorite)
