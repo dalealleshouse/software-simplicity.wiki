@@ -6,7 +6,8 @@ context. Managing complexity is about:
 - Do not attempt to predict the future (unless of course you have a crystal ball
     and a bohemian headband)
 - Eliminating superfluous dependencies
-- Smart architecture, framework, and tool choices
+- Smart architecture appropriate to the applied context
+- Choosing appropriate frameworks and tools
 - Use automated complexity measures as "canary" metrics
 - Mitigate local complexity to make code readable and testable
 - Mitigate global complexity to keep the software soft (malleable)
