@@ -50,8 +50,7 @@ Summary of Key Concepts
     practice, maintaining a felicitous attitude, and committing oneself to
     pragmatism.
 
-### Check out the [[Bibliography]] for links to all the suggested reading
-    materials.
+### Check out the [[Bibliography]] for links to all the suggested reading materials.
 
 > ### Discussion Questions:
 >
