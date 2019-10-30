@@ -12,8 +12,8 @@ context. Managing complexity is about:
 - Mitigate global complexity to keep the software soft (malleable)
 - Cultivate expertise through deliberate practice
 
-There is no short cut to expertise; however, I can offer a few avenues
-opportunities for deliberate practice.
+There is no short cut to expertise; however, I can offer a few avenues for
+pursuing deliberate practice.
 - Critical self examination
     * Do you posses any of the toxic attitudes that breed complexity? 
     * Are you a victim of any of the psychological blocks that prevent
