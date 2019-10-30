@@ -34,7 +34,7 @@ Why is complexity difficult to recognize?
     * "I have mastered complexity" vs evidence of complex code
 - Dunning-Kruger Effect: "People tend to hold overly favorable views of their
     abilities in many social and intellectual domains."
-    * _Second Order Incompetence_  condition of being unskilled and unaware of
+    * _Second Order Incompetence_: condition of being unskilled and unaware of
         it
     * _Unskilled and Unaware of It: How Difficulties in Recognizing One's Own
         Incompetence Lead to Inflated Self-Assessments_ by, Justin Kruger and
