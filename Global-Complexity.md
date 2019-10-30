@@ -81,8 +81,9 @@ implementation details
 
 Again, a simple formula illustrates the concept concisely
 - ![G](https://latex.codecogs.com/gif.latex?G) = Global complexity  
-    ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of part  
-    ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per part  
+    ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of
+    component  
+    ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per component  
     ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{p}&space;c_{p}t_{p})
 
 The opposite of Information Hiding is _Abstraction Leakage_ which occurs when a
