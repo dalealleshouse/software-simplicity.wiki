@@ -4,6 +4,7 @@ Heuristics for identifying complexity
     * Angst associated with working on it
 - Change amplification
     * A simple change requires many code modifications
+    * A single change requires navigating many files
 - Cognitive load
    * APIs with many methods, global variables, inconsistencies, dependencies
        between modules
