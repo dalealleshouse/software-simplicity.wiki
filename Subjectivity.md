@@ -121,7 +121,7 @@ philosophy: the existence of objective truth
 > complexity requires a data aware, pragmatic approach with an empathises on
 > ascetics. Mastering a craft requires skill.
 
-> ### Discussion Question
+> ### Discussion Question:
 >
 > 1. How do you define elegance as it applies to software?
 >
