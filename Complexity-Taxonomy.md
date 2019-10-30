@@ -1,5 +1,5 @@
 ### Alleshouse Software Complexity Taxonomy
-![Alleshouse Software Complexity Taxonomy](./images/taxonomy2.png)
+![Alleshouse Software Complexity Taxonomy](./images/taxonomy.png)
 
 > ### Exercises:
 >
