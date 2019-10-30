@@ -54,7 +54,7 @@ Potter identifies pornography: "I know it when I see it".
 
 ### Is software complexity an art?
 - "Art, particularly beautiful art, is purposiveness without purpose" _Critique
-    of Judgment_, Immanuel Kant 
+    of Judgment_ by Immanuel Kant 
 - The departure between art and software
     * **art has intrinsic value in and of itself** 
     * **software's only value is the utility it provides to users**
