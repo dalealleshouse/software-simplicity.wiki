@@ -88,11 +88,6 @@ Toxic attitudes that breed complexity
     * **Quite possibly the most pernicious problem is software development
         today**
 
-It's not just the responsibility of the programmer, PMs and Designers play a BIG
-role
-- Unnecessary features breed complexity
-- Poor designs breed complexity e.g. superfluous branching
-
 > ### Key Concept:
 >
 > Regardless of the specific cause of complexity, humans are always the root
