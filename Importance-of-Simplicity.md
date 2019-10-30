@@ -51,7 +51,7 @@ dedication and perseverance.
 
 Take heart, dear friends, nothing worth doing is easy; hardship and joy have an
 osmotic relationship.
-- "The demon that you can swallow give you its power, and the greater life's
+- "The demon that you can swallow gives you its power, and the greater life's
     pain, the greater life's reply" _The Power of Myth_ by Joseph Campbell
 - "What if pleasure and displeasure were so tied together that whoever wanted to
     have as much as possible of one must also have as much as possible of the
