@@ -60,8 +60,8 @@ The concept is best illustrated via a simple formula
         complexity  
     ![C sub f](https://latex.codecogs.com/gif.latex?C_{f}) = Complexity of
         functionality  
-    ![V = C sub i / C sub
-        f](https://latex.codecogs.com/gif.latex?V=\frac{C_{i}}{C_{f}})
+    ![V = C sub i - C sub
+        f](https://latex.codecogs.com/gif.latex?V=C_{i}-{C_{f})
 
 > ### Key Concept:
 >
