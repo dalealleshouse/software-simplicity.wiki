@@ -18,13 +18,12 @@ mean it's completely subjective?
 It's established that there is a subjective aspect to software complexity; the
 question remains, just how subjective is it?
 
-### Subjectivity Continuum
-![Subjectivity Continuum](./images/subjectivity.png)
-
 > ### Discussion Question:
 >
 > Before reading ahead, where would you place software complexity on the
 > subjectivity continuum shown above?
+>
+> ![Subjectivity Continuum](./images/subjectivity.png)
 
 ### Is software complexity a science?
 - "The word "science" is derived from the Latin word scientia, which is
