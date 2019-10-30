@@ -7,8 +7,6 @@ Heuristics for identifying complexity
 - Cognitive load
    * APIs with many methods, global variables, inconsistencies, dependencies
        between modules
-   * Sometimes an approach that requires more lines of code is simpler because
-       it reduces cognitive load
     * The need for extensive documentation is a sign that your design is too
         obscure
 - Opacity
