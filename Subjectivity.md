@@ -82,6 +82,9 @@ the utility it provides to users.
     * Utilizes as much data as possible
     * Makes qualitative judgements based on observations
     * Commitment to ascetics
+        - Ascetics do not contribute to the value of the software; however, it
+            may make it easier to maintain which does add value in the form of
+            lower cost
     * Implies a measure of **pragmatism**
 - Craftsmanship requires **skill earned through experience** (more on this
     later)
