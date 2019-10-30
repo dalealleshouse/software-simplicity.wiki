@@ -78,8 +78,7 @@ Toxic attitudes that breed complexity
     * Procrustes was a son of Poseidon who would offer travelers a free bed for
         the evening. If they were too short for the bed, he would stretch them
         on a rack. If they were too tall, he would chop off their feet.
-    * If you pick a stack before you understand the inherit essential complexity,
-       you're most likely a zealot
+    * Specifying a stack before understanding the inherit essential complexity
 - Minifelia (person who is obsessed with decreasing key strokes)
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
