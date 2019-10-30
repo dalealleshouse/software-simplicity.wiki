@@ -31,8 +31,6 @@ pursuing deliberate practice.
         and tools
     * Create personal projects at a level below your typical layer of
         abstraction
-    * Expertise is not cultivated via rote memorization; if you understand the
-        underlying concepts you get the details for free
 - Read a wide range of material
     * "In my whole life, I have known no wise person (over a broad subject area)
         who didn't read all the time - none, zero." _Poor Charlie's Almanac_ by
