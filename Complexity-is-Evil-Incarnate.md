@@ -56,8 +56,6 @@ Simplicity defies demonstration
     demonstrate salient concepts
 - Demonstrating advanced techniques with simple examples encourages pupils to
     overcomplicate simple code
-- Simplicity is more of a philosophical concept
-
 
 > ### Key Concept:
 >
