@@ -15,7 +15,7 @@ coming posthaste.
 
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
-    * holistic: "characterized by comprehension of the parts of something as
+    * Holistic: "characterized by comprehension of the parts of something as
         intimately interconnected and explicable only by reference to the
         whole." Merriam-Webster Dictionary
     * Understanding each classification in the taxonomy provides synergistic
