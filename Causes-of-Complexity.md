@@ -78,6 +78,10 @@ Toxic attitudes that breed complexity
             for the evening. If they were too short for the bed, he would
             stretch them on a rack. If they were too tall, he would chop off
             their feet.
+- One Trick Ponies
+   * If you pick a stack before you understand the inherit essential complexity,
+       you're most likely a zealot
+   * Tools are not architecture
 - Minifelia (person who is obsessed with decreasing key strokes)
     - Reducing key strokes is NOT removing complexity!
     - Obfuscation is a much bigger problem than verbose code
