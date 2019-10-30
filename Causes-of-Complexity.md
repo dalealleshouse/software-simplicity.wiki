@@ -33,8 +33,8 @@ vigilance.
     * Oddly enough, trying to manage complexity often leads to rampant
         over-engineering
         - "He who fights too long against dragons becomes a dragon himself; and
-            if you gaze too long into the abyss, the abyss will gaze into you" -
-            Friedrich Nietzsche
+            if you gaze too long into the abyss, the abyss will gaze into you"
+            _Beyond Good and Evil_ by Friedrich Nietzsche
 - Misapplication of Tools
     * Following the latest fads (resume-driving development)
     * Over reliance on frameworks
