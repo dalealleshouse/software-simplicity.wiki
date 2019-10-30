@@ -21,7 +21,7 @@ question remains, just how subjective is it?
 > ### Discussion Question:
 >
 > Before reading ahead, where would you place software complexity on the
-> subjectivity continuum shown above?
+> subjectivity continuum shown above? Why?
 >
 > ![Subjectivity Continuum](./images/subjectivity.png)
 
