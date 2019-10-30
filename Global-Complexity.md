@@ -81,7 +81,7 @@ implementation details
 
 Again, a simple formula illustrates the concept concisely
 - ![G](https://latex.codecogs.com/gif.latex?G) = Global complexity  
-    ![c](https://latex.codecogs.com/gif.latex?c_{p}) = Component
+    ![c](https://latex.codecogs.com/gif.latex?c) = Component  
     ![C_{c}](https://latex.codecogs.com/gif.latex?C_{c}) = Complexity of
     component  
     ![T_{c}](https://latex.codecogs.com/gif.latex?T_{c}) = Time per component  
