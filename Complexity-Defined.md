@@ -15,11 +15,11 @@ Fred Brooks introduced the concept of complexity bifurcation. He postulated that
 there are two types: essential and accidental. Ben Moseley and Peter Marks
 expanded the concept. 
 
-- *Essential Complexity* - "is inherit in, and the essence of, the problem (as
+- *Essential Complexity*: "is inherit in, and the essence of, the problem (as
     seen by the user)" _Out of the Tar Pit_ by Ben Moseley and Peter Marks
     * Amortization algorithm
     * Flight plan algorithm
-- *Accidental Complexity* - "Complexity with which the development team would
+- *Accidental Complexity*: "Complexity with which the development team would
     not have to deal in the ideal world (complexity arising from performance
     issues and from suboptimal language and infrastructure)" _Out of the Tar
     Pit_ by Ben Moseley and Peter Marks
