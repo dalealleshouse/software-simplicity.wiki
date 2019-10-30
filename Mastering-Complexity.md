@@ -8,10 +8,10 @@ context. Managing complexity is about:
 - Eliminating superfluous dependencies
 - Smart architecture appropriate to the applied context
 - Choosing appropriate frameworks and tools
-- Use automated complexity measures as "canary" metrics
-- Mitigate local complexity to make code readable and testable
-- Mitigate global complexity to keep the software soft (malleable)
-- Cultivate expertise through deliberate practice
+- Using automated complexity measures as "canary" metrics
+- Mitigating local complexity to make code readable and testable
+- Mitigating global complexity to keep the software soft (malleable)
+- Cultivating expertise through deliberate practice
 
 There is no short cut to expertise; however, I can offer a few avenues for
 pursuing deliberate practice.
