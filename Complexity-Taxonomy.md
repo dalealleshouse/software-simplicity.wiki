@@ -15,12 +15,13 @@ coming posthaste.
 
 The taxonomy was designed for two specific purposes
 - Provide a _holistic_ conception of software complexity
-    * "characterized by comprehension of the parts of something as intimately
-        interconnected and explicable only by reference to the whole."
-        Merriam-Webster Dictionary
+    * holistic: "characterized by comprehension of the parts of something as
+        intimately interconnected and explicable only by reference to the
+        whole." Merriam-Webster Dictionary
     * Understanding each classification in the taxonomy provides synergistic
         insight into the concept as a whole
 - Act as a forcing function to move adherents along the Dreyfus model continuum
+    by providing salient mental models
 
 The taxonomy maps cleanly to the Dreyfus Model
 - Novices can apply _automated complexity_ mitigation techniques with little to
