@@ -1,9 +1,9 @@
+All [simple software] is alike; each [ball of mud] is [complex] is its own way -
+Anna Karenina
+
 Complexity is never caused by a single catastrophic oversight. It accumulates
 slowly like filth in a floor crack. The path to simplicity is one of determined
 vigilance.
-
-All [simple software] is alike; each [ball of mud] is [complex] is its own way -
-Anna Karenina
 
 ## Specific Causes of Complexity
 - Poor Dependency Management
