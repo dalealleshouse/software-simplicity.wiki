@@ -86,9 +86,8 @@ by assiduously writing clean code.
 - Waxing and waning complexity is a natural progression
 
 Complexity is not a monotonic function
-- A monotonic function always progresses in the same direction.
-- For instance, ![g(x) = x^3](https://latex.codecogs.com/gif.latex?g(x)=x^{3})
-    is monotonic  
+- A monotonic function always progresses in the same direction. e.g.  ![g(x) =
+    x^3](https://latex.codecogs.com/gif.latex?g(x)=x^{3}) is monotonic  
     ![monotonic function](./images/monotonic.png)
 - A healthy complexity progression looks more like
     ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
