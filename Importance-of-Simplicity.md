@@ -35,6 +35,9 @@ in order to be become a _10X Engineer_**.
     access the applicant's grasp of engineering with a focus on simplicity
 - Concisely stated, competency in software simplicity will make you a **highly
     sought after software professional**.
+- Every improvement I've made at KREL was associated with reducing complexity.
+    * The React State Management work shop was ostensibly about state management
+        tools, in reality, it was about eliminating complexity
 
 **Fair warning**: taming the complexity beast is not an easy task. It requires
 dedication and perseverance.
