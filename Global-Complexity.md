@@ -81,10 +81,11 @@ implementation details
 
 Again, a simple formula illustrates the concept concisely
 - ![G](https://latex.codecogs.com/gif.latex?G) = Global complexity  
-    ![c_{p}](https://latex.codecogs.com/gif.latex?c_{p}) = Complexity of
+    ![c](https://latex.codecogs.com/gif.latex?c_{p}) = Component
+    ![C_{c}](https://latex.codecogs.com/gif.latex?C_{c}) = Complexity of
     component  
-    ![t_{p}](https://latex.codecogs.com/gif.latex?t_{p}) = Time per component  
-    ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{p}&space;c_{p}t_{p})
+    ![T_{c}](https://latex.codecogs.com/gif.latex?T_{c}) = Time per component  
+    ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{c}&space;C_{c}T_{c})
 
 The opposite of Information Hiding is _Abstraction Leakage_ which occurs when a
 consumer is forced to understand implementation details
