@@ -84,7 +84,6 @@ by assiduously writing clean code.
 - The inability to recognize complexity from its onset is not a failure;
     refusing to address it after identifying it is
 - Waxing and waning complexity is a natural progression
-- You will undoubtedly discover more simple solutions as you progress
 
 Complexity is not a monotonic function
 - A monotonic function always progresses in the same direction.
