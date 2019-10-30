@@ -132,7 +132,7 @@ philosophy: the existence of objective truth
 > ### Crafts:
 >
 > Using construction paper, crayons, barbed wire, concrete, natural herbs,
-> iowaska, latex, aardvarks, breakfast cereal, and glue create a software
-> complexity diorama that captures the very essence of the concept.
+> iowaska, latex, aardvarks, breakfast cereal, and a glue stick create a
+> software complexity diorama that captures the very essence of the concept.
 
 [[Next ->|Elegance]]
