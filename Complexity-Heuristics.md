@@ -11,9 +11,9 @@ Heuristics for identifying complexity
     * The need for extensive documentation is a sign that your design is too
         obscure
 - Opacity
-    * It is not obvious which pieces of code must be modified to complete a
-        task, or what information a developer must have to carry out a task
-    * These are by far the worst
+    * It is not obvious which pieces of code must be modified to complete a task
+    * Information required to complete a task is difficult to find
+    * Many frameworks are NOTORIOUS for this
 
 In spite of all the unfavorable outcomes, developers seldom recognize complexity
 they have created. I've rarely spoken to a developer whom, despite the state of
