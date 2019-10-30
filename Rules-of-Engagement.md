@@ -1,3 +1,5 @@
+Welcome to the KREL workshop pièce de résistance!
+
 ## Informal and Fun
 This is a _fairly_ informal workshop. Feel free to stop the facilitator to ask
 questions at any time.
