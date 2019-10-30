@@ -58,8 +58,8 @@ The concept is best illustrated via a simple formula
 - ![V](https://latex.codecogs.com/gif.latex?V) = Component value  
     ![C sub i](https://latex.codecogs.com/gif.latex?C_{i}) = Interface
         complexity  
-    ![C sub f](https://latex.codecogs.com/gif.latex?C_{f}) = Complexity of
-        functionality  
+    ![C sub f](https://latex.codecogs.com/gif.latex?C_{f}) = Complexity hidden
+    behind the interface   
     ![V = C sub i - C sub
         f](https://latex.codecogs.com/gif.latex?V=C_{f}-C_{i})
 
