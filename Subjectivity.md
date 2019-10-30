@@ -64,6 +64,8 @@ Potter identifies pornography: "I know it when I see it".
 - Many sources place a high degree of value on ascetics (an absolutely
     fascinating branch of philosophy) in software which seems to imply a shared
     kinship with art.
+    * Ascetics do not contribute to the value of the software; however, they may
+        make it easier to maintain which lowers cost
 - For a full treatment of this topic, read _Geek Sublime: The Beauty of Code,
     the Code of Beauty_ by Vikram Chandra
 
@@ -81,8 +83,6 @@ the utility it provides to users.
     * Utilizes as much data as possible
     * Makes qualitative judgements based on observations
     * Commitment to ascetics
-        - Ascetics do not contribute to the value of the software; however, they
-            may make it easier to maintain which lowers cost
     * Implies a measure of **pragmatism**
 - Craftsmanship requires **skill earned through experience** (more on this
     later)
