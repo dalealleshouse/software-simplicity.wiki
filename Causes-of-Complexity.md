@@ -36,6 +36,7 @@ vigilance.
             if you gaze too long into the abyss, the abyss will gaze into you"
             _Beyond Good and Evil_ by Friedrich Nietzsche
 - Misapplication of Tools
+    * Choosing the wrong tools for the job
     * Following the latest fads (resume-driving development)
     * Over reliance on frameworks
     * Tools chosen by authorities that aren't close enough to daily development
