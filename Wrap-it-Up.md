@@ -50,8 +50,6 @@ Summary of Key Concepts
     practice, maintaining a felicitous attitude, and committing oneself to
     pragmatism.
 
-### Check out the [[Bibliography]] for links to all the suggested reading materials.
-
 > ### Discussion Questions:
 >
 > 1. What was the most important concept you learned in this workshop (assuming
@@ -60,5 +58,7 @@ Summary of Key Concepts
 > 1. What was the least relevant concept you learned today?
 >
 > 1. What topic do you wish had been covered by wasn't?
+
+### Check out the [[Bibliography]] for links to all the suggested reading materials.
 
 [[Next ->|Thank You]]
