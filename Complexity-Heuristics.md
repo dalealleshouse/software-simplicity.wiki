@@ -46,14 +46,13 @@ Why is complexity difficult to recognize?
 Dunning-Kruger really isn't a new revelation. It's been well known for thousands
 of years.
 
-- Charles Darwin said, "Ignorance more frequently begets confidence than does
-    knowledge"
-- William Shakespeare said, "The fool doth think he is wise, but the wise man
-    knows himself to be a fool."
-- Plato's Socrates said "although I do not suppose that either of us knows
-    anything really beautiful and good, I am better off than he is – for he
-    knows nothing, and thinks that he knows. I neither know nor think that I
-    know"
+- "Ignorance more frequently begets confidence than does knowledge" _The Decent
+    of Man_ by Charles Darwin
+- "The fool doth think he is wise, but the wise man knows himself to be a fool."
+    _As You Like It_ by William Shakespeare
+- "although I do not suppose that either of us knows anything really beautiful
+    and good, I am better off than he is – for he knows nothing, and thinks that
+    he knows. I neither know nor think that I know" _Apology_ by Plato
 
 </details>
 
