@@ -15,7 +15,7 @@ vigilance.
     * Ineffective bounded contexts
 - Obscurity
     * Important information is not obvious
-    * Inconsistency often contributes to obscurity
+    * Inconsistency
 - Lack of Architectural Congruence
     * Competing factions
     * Switching pairs too frequently
