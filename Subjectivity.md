@@ -10,7 +10,7 @@ mean it's completely subjective?
 - For any given code you want to write, there are likely multiple way to write
     it, and not a lot of wisdom about which one to choose.
     * Too many choices cause anxiety _Paradox of Choice_ by Barry Schwartz
-    * e.g. "Exercises in Programming Style" by Cristina Videira Lopes shows how
+    * e.g. _Exercises in Programming Style_ by Cristina Videira Lopes shows how
         to write a valid program using 33 different styles in Python
 - If complexity is completely subjective, how is it any different from
     gnosticism?
