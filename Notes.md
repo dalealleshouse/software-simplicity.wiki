@@ -87,3 +87,30 @@ https://www.simplethread.com/software-complexity-killing-us/
 The goal of this workshop is to push participants toward the expert end of the
 Dreyfus Model spectrum.
 
+    * Fisher's Fundamental Theorem - that the better adapted a system is to a
+        particular environment, the less adaptable it is to new environments.
+
+- Don't go to far, the reader has some responsibility for understanding
+    * Your responsibility is writing clear code with the expectation that the
+        future programmer reading your code understand the basics of programming
+
+Keep data together is easy to understand
+
+Two Approaches
+1. Make code simpler and more obvious
+1. Encapsulate it so that programmers can work on a system without being exposed
+   to all the complexity at once
+
+Making code too generic - if you are tempted to cut and paste code, made
+something on as generic as required for that single case
+
+Many code bases are full of "solutions" to "bugs" that are actually just guesses
+and these "solutions" are a significant source of complexity in the codebase.
+- Actual debugging is accomplished by gathering data until you understand the
+    cause of the problem
+
+Common sense 
+
+As Satre says, "existence precedes essence"
+The essence of the code should exist before writing it
+

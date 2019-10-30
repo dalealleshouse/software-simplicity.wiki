@@ -3,6 +3,8 @@ complexity. Every guideline must be tempered with wisdom and applied to a
 context. Managing complexity is about:
 - **Commitment to creating the _simplest_ solution that meets the _current_
     need**
+- Do not event attempt to predict the future (unless of course you have a
+    crystal ball and bohemian headband)
 - Eliminating superfluous dependencies
 - Smart architecture, framework, and tool choices
 - Use automated complexity measures as "canary" metrics
@@ -98,60 +100,11 @@ Complexity is not a monotonic function
 As a side note, when complexity goes unbounded for a long period of time, it
 becomes more and more difficult to mitigate.
 
-
-
-
-
-
-
-
-# Notes
-
-- The fewer the parts, the simpler the program
-- Separating from general to specific is simplifying
-- Simplicity is tantamount to brevity
-
-Move from specific to general
-    * Fisher's Fundamental Theorem - that the better adapted a system is to a
-        particular environment, the less adaptable it is to new environments.
-
-The goal is to remove accidental complexity via smart architecture and choice of
-tools
-
-- Eliminate all sources of complexity that do not directly contribute to the end
-    purpose of the system
-
-- Avoid any code that solves a problem you don't have
-- Do NOT try to engineer for the future (XP Concept)
-
-- Don't go to far, the reader has some responsibility for understanding
-    * Your responsibility is writing clear code with the expectation that the
-        future programmer reading your code understand the basics of programming
-
-Keep data together is easy to understand
-
-Two Approaches
-1. Make code simpler and more obvious
-1. Encapsulate it so that programmers can work on a system without being exposed
-   to all the complexity at once
-
-Making code too generic - if you are tempted to cut and paste code, made
-something on as generic as required for that single case
-
-Many code bases are full of "solutions" to "bugs" that are actually just guesses
-and these "solutions" are a significant source of complexity in the codebase.
-- Actual debugging is accomplished by gathering data until you understand the
-    cause of the problem
-
-Common sense 
-
-As Satre says, "existence precedes essence"
-The essence of the code should exist before writing it
-
-Mastering complexity requires:
-- Building expertise through deliberate practice
-- A commitment to pragmatism
-- Cultivating a felicitous attitude
+> ### Key Concept:
+>
+> Mastering complexity requires cultivating expertise through deliberate
+> practice, maintaining a felicitous attitude, and committing oneself to
+> pragmatism.
 
 > ### Quiz:
 >
@@ -176,6 +129,5 @@ Mastering complexity requires:
 > 1. What was the least relevant concept you learned today?
 >
 > 1. What topic do you wish had been covered by wasn't?
-
 
 [[Next ->|Wrap it Up]]  
