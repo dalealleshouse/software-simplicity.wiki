@@ -121,13 +121,4 @@ becomes more and more difficult to mitigate.
 >
 > 1. All of the above
 
-> ### Discussion Questions:
->
-> 1. What was the most important concept you learned in this workshop (assuming
->    you learned something)?
->
-> 1. What was the least relevant concept you learned today?
->
-> 1. What topic do you wish had been covered by wasn't?
-
 [[Next ->|Wrap it Up]]  
