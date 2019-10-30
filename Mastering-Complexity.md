@@ -1,24 +1,23 @@
 At this point, it should be obvious that there isn't a recipe for mastering
 complexity. Every guideline must be tempered with wisdom and applied to a
 context. Managing complexity is about:
-- Commitment to createing the _simplest_ solution that meets the _current_ need
+- **Commitment to creating the _simplest_ solution that meets the _current_
+    need**
 - Eliminating superfluous dependencies
-- Jettison any source of complexity that does not contribute directly to the end
-    product
+- Smart architecture, framework, and tool choices
 - Use automated complexity measures as "canary" metrics
-- Mitigate local complexity to make code more readable and testable
+- Mitigate local complexity to make code readable and testable
 - Mitigate global complexity to keep the software soft (malleable)
-- Cultivate expertise through deliberate practice in order to apply wisdom
+- Cultivate expertise through deliberate practice
 
 There is no short cut to expertise; however, I can offer a few avenues
 opportunities for deliberate practice.
 - Critical self examination
-    * Do you posses any of the toxic attitudes that breed complexity? (see
-        below)
+    * Do you posses any of the toxic attitudes that breed complexity? 
     * Are you a victim of any of the psychological blocks that prevent
         recognizing complexity?
 - Read other people's code 
-    * Contribute to open source
+    * Contribute to open source (at a bare minimum examine open source code)
     * People who write more code than they read tend to write _questionable_
         code
 - Talk to people who consume your code
@@ -35,13 +34,13 @@ opportunities for deliberate practice.
     * "In my whole life, I have known no wise person (over a broad subject area)
         who didn't read all the time - none, zero." _Poor Charlie's Almanac_ by
         Charles T. Munger
-    * Read points of view that cause you cognitive dissonance and learn to
+    * Read perspectives that cause you cognitive dissonance and learn to
         tolerate and even enjoy the experience
 - Participate in a mentorship program
 
 ## Attitudes
 A large part of mastering complexity is simply cultivating the right attitude;
-that is the opposite of the toxic attitudes mentioned earlier (what's the
+that is, the opposite of the toxic attitudes mentioned earlier (what's the
 opposite of toxic? Hygienic?)
 - Desire
     * People who care write simple code
@@ -67,7 +66,7 @@ opposite of toxic? Hygienic?)
     * Understanding a domain from various angles stimulates simple solutions
     - Familiarity with several coding paradigms will often produce superior
         solutions
-- **Pragmatism** (bold font denotes importance)
+- **Pragmatism** (the bold font denotes importance)
     * Understand that code has no value other then the utility it provides to a
         user
     * Unyielding commitment to providing value
@@ -79,8 +78,11 @@ opposite of toxic? Hygienic?)
         that make certain approaches superior in specific contexts
 
 ## Complexity Progression
-A common stumbling block is that developers feel as if they have failed when
-complexity finds it's way into a project. 
+A common misconception is that one can totally prevent any accidental complexity
+by assiduously writing clean code.
+- This is unequivocally false; complexity creeps up you without warning
+- The inability to recognize complexity from its onset is not a failure;
+    refusing to address it after identifying it is
 - Waxing and waning complexity is a natural progression
 - You will undoubtedly discover more simple solutions as you progress
 
@@ -89,18 +91,14 @@ Complexity is not a monotonic function
 - For instance, ![g(x) = x^3](https://latex.codecogs.com/gif.latex?g(x)=x^{3})
     is monotonic  
     ![monotonic function](./images/monotonic.png)
-
-It's difficult to access the amount of complexity being added to a system on a
-story by story basis. Development teams should be vigilant when they see
-complexity to address with intelligent refactoring.
 - A healthy complexity progression looks more like
     ![cos](https://latex.codecogs.com/gif.latex?g(x)=\cos(x))  
     ![COS](./images/cos.png)
 - It's common for levels of complexity to be somewhat erratic, the key is to
     remain ever watchful
-    
-When complexity goes unbounded for a long period of time, it becomes more and
-more difficult to mitigate.
+
+As a side note, when complexity goes unbounded for a long period of time, it
+becomes more and more difficult to mitigate.
 
 
 
