@@ -85,7 +85,7 @@ Again, a simple formula illustrates the concept concisely
     ![C_{c}](https://latex.codecogs.com/gif.latex?C_{c}) = Complexity of
     component  
     ![T_{c}](https://latex.codecogs.com/gif.latex?T_{c}) = Time per component  
-    ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{c}&space;C_{c}T_{c})
+    ![Complexity](https://latex.codecogs.com/gif.latex?G=&space;\sum_{|c|}&space;C_{c}T_{c})
 
 The opposite of Information Hiding is _Abstraction Leakage_ which occurs when a
 consumer is forced to understand implementation details
