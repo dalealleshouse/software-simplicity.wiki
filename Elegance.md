@@ -106,4 +106,4 @@ here are some amazing sources:
 > the simplest possible way. It's not possible to remove any constructs without
 > sacrificing correctness.
 
-[[Next ->|Intermission]]
+[[Next ->|Dreyfus Model]]

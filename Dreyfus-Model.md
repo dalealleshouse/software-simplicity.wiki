@@ -67,4 +67,4 @@ For a more accessible source, try this excellent blog post:
 >
 > Where you surprised by where you fall on the continuum?
 
-[[Next ->|Complexity Taxonomy]]
+[[Next ->|Intermission]]
