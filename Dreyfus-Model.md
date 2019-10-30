@@ -31,6 +31,7 @@ The Dreyfus model does not have a normal distribution.
 According _The Cambridge Handbook of Expertise and Expert Performance_,
 achieving expertise requires 10 years of **deliberate practice**
 - It's possible to have 50 years of benign experience and still be a beginner
+    * You can have one year of experience fifty times over
 - Requires constantly "pushing the envelope" and evaluating feedback
 - Mentors are highly recommended
 - Malcolm Gladwell's 10,000 hour rule is another popular source who says
