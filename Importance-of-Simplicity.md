@@ -49,7 +49,7 @@ dedication and perseverance.
     Pascal (many authors have been attributed with this quote, feel free to pick
     your favorite)
 
-Take heart, dear friends, nothing worth doing is easy; hardship and joy have a
+Take heart, dear friends, nothing worth doing is easy; hardship and joy have an
 osmotic relationship.
 - "The demon that you can swallow give you its power, and the greater life's
     pain, the greater life's reply" _The Power of Myth_ by Joseph Campbell
