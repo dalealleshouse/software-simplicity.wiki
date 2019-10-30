@@ -33,9 +33,8 @@ in order to be become a _10X Engineer_**.
     due to a focus on simplicity
 - Interview processes for big name software companies ask probing questions to
     access the applicant's grasp of engineering with a focus on simplicity
- 
-Concisely stated, competency in software simplicity will make you a **highly
-sought after software professional**.
+- Concisely stated, competency in software simplicity will make you a **highly
+    sought after software professional**.
 
 **Fair warning**: taming the complexity beast is not an easy task. It requires
 dedication and perseverance.
