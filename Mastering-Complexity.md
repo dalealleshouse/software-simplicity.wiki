@@ -3,8 +3,8 @@ complexity. Every guideline must be tempered with wisdom and applied to a
 context. Managing complexity is about:
 - **Commitment to creating the _simplest_ solution that meets the _current_
     need**
-- Do not event attempt to predict the future (unless of course you have a
-    crystal ball and a bohemian headband)
+- Do not attempt to predict the future (unless of course you have a crystal ball
+    and a bohemian headband)
 - Eliminating superfluous dependencies
 - Smart architecture, framework, and tool choices
 - Use automated complexity measures as "canary" metrics
