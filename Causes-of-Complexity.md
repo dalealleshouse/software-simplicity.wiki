@@ -74,12 +74,10 @@ Toxic attitudes that breed complexity
     * Espousing a **RIGHT** way to build software
     * Blindly following rules (DRY, SOLID, etc...)
     * My stack is the ONLY stack!
-- One Trick Ponies
-    * Procrustian bed
-        - Procrustes was a son of Poseidon who would offer travelers a free bed
-            for the evening. If they were too short for the bed, he would
-            stretch them on a rack. If they were too tall, he would chop off
-            their feet.
+- Procrustian Complex
+    * Procrustes was a son of Poseidon who would offer travelers a free bed for
+        the evening. If they were too short for the bed, he would stretch them
+        on a rack. If they were too tall, he would chop off their feet.
     * If you pick a stack before you understand the inherit essential complexity,
        you're most likely a zealot
 - Minifelia (person who is obsessed with decreasing key strokes)
