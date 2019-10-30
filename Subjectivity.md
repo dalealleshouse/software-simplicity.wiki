@@ -62,7 +62,7 @@ Potter identifies pornography: "I know it when I see it".
     * Invoke emotions
     * Illuminate societal attitudes
     * Convey political perspectives
-- Many sources place a high degree of value on ascetics (a absolutely
+- Many sources place a high degree of value on ascetics (an absolutely
     fascinating branch of philosophy) in software which seems to imply a shared
     kinship with art.
 - For a full treatment of this topic, read _Geek Sublime: The Beauty of Code,
