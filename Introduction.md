@@ -40,7 +40,7 @@ For the purposes of this workshop:
         the facilitator)
 
 > ### Exercise
-
+>
 > Take 3-5 minutes to clique up and introduce yourselves to your partners in
 > crime.
 
