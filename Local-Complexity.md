@@ -184,6 +184,6 @@ A few examples of **MISAPPLICATION**:
 > ### Exercise:
 >
 > Communicate the concept of Global complexity via the ubiquitous language of
-> beauty and expression known as interruptive dance.
+> beauty and expression known as interpretive dance.
 
 [[Next ->|Global Complexity]]
