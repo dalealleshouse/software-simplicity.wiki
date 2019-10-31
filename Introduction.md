@@ -14,6 +14,10 @@ One year assignment at KREL
 - Twitter: @HumpbackFreak
 - Blog: http://www.hideoushumpbackfreak.com
 
+# Who is this other guy?
+Howie Reith  
+Software Engineer on Marauder  
+
 > ### Group Exercise:
 >
 > Rate yourself on the following 5 point Likert scale:
