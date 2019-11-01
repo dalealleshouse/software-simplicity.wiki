@@ -15,7 +15,7 @@ Summary of Key Concepts
 - On a subjectivity continuum with art at one end and science at the other,
     software complexity sits between the two in the category of craft.
     Controlling complexity requires a data aware, pragmatic approach with an
-    empathises on ascetics. Mastering a craft requires skill.
+    empathises on aesthetics. Mastering a craft requires skill.
  - Elegant software has congruence with its intended purpose and is expressed in
      the simplest possible way. It's not possible to remove any constructs
      without sacrificing correctness.

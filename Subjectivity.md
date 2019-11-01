@@ -61,7 +61,7 @@ Potter identifies pornography: "I know it when I see it".
     * Invoke emotions
     * Illuminate societal attitudes
     * Convey political perspectives
-- Many sources place a high degree of value on ascetics (an absolutely
+- Many sources place a high degree of value on aesthetics (an absolutely
     fascinating branch of philosophy) in software which seems to imply a shared
     kinship with art.
     * Ascetics do not contribute to the value of the software; however, they may
@@ -82,7 +82,7 @@ the utility it provides to users.
 - Craft sits somewhere between the two extremes
     * Utilizes as much data as possible
     * Makes qualitative judgements based on observations
-    * Commitment to ascetics
+    * Commitment to aesthetics
     * Implies a measure of **pragmatism**
 - Craftsmanship requires **skill earned through experience** (more on this
     later)
@@ -118,7 +118,7 @@ philosophy: the existence of objective truth
 > On a subjectivity continuum with art at one end and science at the other,
 > software complexity sits between the two in the category of craft. Controlling
 > complexity requires a data aware, pragmatic approach with an empathises on
-> ascetics. Mastering a craft requires skill.
+> aesthetics. Mastering a craft requires skill.
 
 > ### Discussion Question:
 >
