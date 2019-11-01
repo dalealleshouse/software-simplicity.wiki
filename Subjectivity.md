@@ -64,7 +64,7 @@ Potter identifies pornography: "I know it when I see it".
 - Many sources place a high degree of value on aesthetics (an absolutely
     fascinating branch of philosophy) in software which seems to imply a shared
     kinship with art.
-    * Ascetics do not contribute to the value of the software; however, they may
+    * Aesthetics do not contribute to the value of the software; however, they may
         make it easier to maintain which lowers cost
 - For a full treatment of this topic, read _Geek Sublime: The Beauty of Code,
     the Code of Beauty_ by Vikram Chandra
