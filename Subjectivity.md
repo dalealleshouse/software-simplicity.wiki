@@ -54,6 +54,12 @@ Potter identifies pornography: "I know it when I see it".
 ### Is software complexity an art?
 - "Art, particularly beautiful art, is purposiveness without purpose" _Critique
     of Judgment_ by Immanuel Kant 
+- "The program construct, unlike the poet’s words, is real in the sense that it
+    moves and works, producing visible outputs separate from the construct
+    itself. … The magic of myth and legend has come true in our time. One types
+    the correct incantation on a keyboard, and a display screen comes to life,
+    showing things that never were nor could be." Problem with Software by Adam
+    Barr
 - The departure between art and software
     * **art has intrinsic value in and of itself** 
     * **software's only value is the utility it provides to users**

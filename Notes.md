@@ -114,3 +114,29 @@ Common sense
 As Satre says, "existence precedes essence"
 The essence of the code should exist before writing it
 
+---
+The Design of Design
+Frederick P. Jr. Brooks
+
+“Elegance” in a technical design demands that the basic structural concept of
+the design be plainly evident and, if not logically straightforward, easily
+explained.
+---
+
+"Computing machines have become so complex that we do not know how much trust we
+can place on them." - Computational Thinking (MIT Book)
+
+"“Elegance” in a technical design demands that the basic structural concept of
+the design be plainly evident and, if not logically straightforward, easily
+explained. - The Design of Design Frederick P. Jr. Brooks
+
+# Subjectivity
+- Add information about the debate about calling it a science from Computational
+    Thinking MIT book
+- Algorithmic Barriers Falling - Page 75
+- Find Donald Knuth Turing Award Lecture outlining the difference between
+    science and art
+
+"Managing complexity is the most important technical topic in software
+development. In my view, it's so important that Software's Primary Technical
+Imperative has to be managing complexity." Steve McConnell, Code Complete

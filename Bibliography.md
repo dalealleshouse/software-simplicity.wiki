@@ -79,3 +79,5 @@
 - The Mythical Man-Month: Essays on Software Engineering, Anniversary Edition,
     Fred Brooks
     (https://www.amazon.com/dp/B00B8USS14/ref=cm_sw_em_r_mt_dp_U_A5jUDb7P56VTV)
+- The Problem With Software: Why Smart Engineers Write Bad Code, Adam Barr
+    (https://www.amazon.com/dp/B07HYM9WFM/ref=cm_sw_em_r_mt_dp_U_lVzkEb35AFZ1M)
