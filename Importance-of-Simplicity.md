@@ -18,6 +18,7 @@ Pretty much every software engineering luminary espouses simplicity:
 - "Debugging is twice as hard as writing the code in the first place. Therefore,
     if you write the code as cleverly as possible, you are, by definition, not
     smart enough to debug it." Brian Kernighan
+- "...keeping the code simple is usually the key to correctness." Jon Bentley
  
 Lets I be accused of the _Appeal to Authority_ fallacy, allow me to add some
 personal observations:
