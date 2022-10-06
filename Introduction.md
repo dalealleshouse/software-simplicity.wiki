@@ -3,12 +3,12 @@ stand up to speak in public. - Sir George Jessel
 
 # Who is this guy?
 
-Dale Alleshouse
-Senior Member of Technical Staff
+Dale Alleshouse  
+Senior Member of Technical Staff  
 Carnegie Mellon University's Software Engineering Institute
 
-First professional programming job in 1994
-Illustrious career full of adventurous intrigue
+First professional programming job in 1994  
+Illustrious career full of adventurous intrigue  
 One year assignment at KREL
 
 - Twitter: @HumpbackFreak
@@ -18,8 +18,8 @@ One year assignment at KREL
 >
 > Rate yourself on the following 5 point Likert scale:
 >
-> 1 = Is software complexity even a real thing?
-> ...
+> 1 = Is software complexity even a real thing?  
+> ...  
 > 5 = I'm a software complexity expert and should be teaching this workshop.
 >
 > With everyone's eyes closed (those who peek will be prosecuted to the full
