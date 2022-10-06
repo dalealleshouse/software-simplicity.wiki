@@ -140,3 +140,6 @@ explained. - The Design of Design Frederick P. Jr. Brooks
 "Managing complexity is the most important technical topic in software
 development. In my view, it's so important that Software's Primary Technical
 Imperative has to be managing complexity." Steve McConnell, Code Complete
+
+# Simple Made Easy by Rich Hickey
+https://www.infoq.com/presentations/Simple-Made-Easy/
