@@ -20,7 +20,7 @@ Pretty much every software engineering luminary espouses simplicity:
     smart enough to debug it." Brian Kernighan
 - "...keeping the code simple is usually the key to correctness." Jon Bentley
  
-Lets I be accused of the _Appeal to Authority_ fallacy, allow me to add some
+Lest I be accused of the _Appeal to Authority_ fallacy, allow me to add some
 personal observations:
 - Every _enduring_ system that I've ever contributed to was developed with a
     incessant focus on simplicity
